@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-11-28T18:15:11.089784+00:00",
+  "updated_at": "2026-11-29T18:42:32.680171+00:00",
   "items": [
+    {
+      "id": "6956331364139459da17ecc0",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-29T15:16:42+00:00",
+      "collected_at": "2026-11-29T18:42:31.258509+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.17
+    },
+    {
+      "id": "8f1f3b7fb41dfad0140d52c2",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-29T14:20:29+00:00",
+      "collected_at": "2026-11-29T18:42:31.258926+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.3
+    },
+    {
+      "id": "e599356a345c7974f3aa7148",
+      "title": "Ataques de ransomware no Brasil lideram na América Latina - Diolinux",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XcEhhZ0REVVhnMVNhR2JXOWp1YXdqNUExa0Zyb1EySVFtMjZLeVpwM08tVGNIQjJjckRmT2xrbWZVdTlGSzNUT2FycVlHQkVlb0hPaDV5SjBYMmJQd3VDcmhoZk96eVRNZ2VRMHNsOEFsODB4RXpUdzhoTzI1Zw?oc=5",
+      "source": "Diolinux",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "collected_at": "2026-11-29T18:42:31.848083+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 44.17
+    },
+    {
+      "id": "0d95a1c7ea4b1d32d38d0c8f",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-29T08:30:58+00:00",
+      "collected_at": "2026-11-29T18:42:31.485464+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.04
+    },
+    {
+      "id": "2f9b6f3753365f2900b2a8e0",
+      "title": "Cibersegurança na OpenAI desafia Anthropic e Google em escala global - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0VxeTN2V1hKbGlyLUNHSXZ5a015S2lHYlhPcThIemVaQlA0T043OGJkY0RnVzVoR0o4UVhWWE5aYjNwd2RRWUFjYXRqV05ncWNRdTdYTlRFNmZnVTV6QThKRV9EbzJkcFVqZUtYbGpZS281cllHcDd1MEcwTjR4MUJ0VFpCX0JLb2FrUjlMS05mOC1xanoyS1JrRXBhenpn?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-11-29T04:45:22+00:00",
+      "collected_at": "2026-11-29T18:42:31.848519+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 37.07
+    },
     {
       "id": "913af9bc3629a6326b49c0d3",
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -34,6 +111,23 @@
       "score": 41.95
     },
     {
+      "id": "61c66f33fe67616f5456380e",
+      "title": "Brasil lidera ranking de ataques de ransomware - AJN1",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ndmt1Rk4zWnZwZGpoM1FPXzlZSmNGeUJvN09vSzBWMHFTZGNSbjlJMWF5VUM2QTRZWWxUT2xqdzBGdTZRYXRETmtLVjk1RUxFWF9DSzBQLVhqVXc4WEZJVDlUejl4enk4Nm40TW1wdndEelNoWlE?oc=5",
+      "source": "AJN1",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-11-28T13:36:08+00:00",
+      "collected_at": "2026-11-29T18:42:31.849429+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 34.68
+    },
+    {
       "id": "8dd470cf29f947d6b5a8136a",
       "title": "Senado recomenda criação de Agência Nacional de Cibersegurança - TV Sim Brasil",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmpURXM5N0tMazVqVkh6UDFwZ202TjNDbGFveEVoS0lRMmVCN0xVcGQ5cFAwM1o3Wmt6WGlfU3Q4Nm9Zc0o0RG9Mb2tpUkpXT2huVXg0d0pRclY2aS1DWnotZTJEZ0VaQm90MDd5MkxWQ0llM0xua2I4WnRJcFVWUjFQdm5mbURqaDdKSDRYa256b2NVSTlxZDlkd0stakFyVUhBc19ZYTVqYklOTURGLVln?oc=5",
@@ -48,6 +142,20 @@
         "ciber"
       ],
       "score": 40.45
+    },
+    {
+      "id": "5d7cb16f41b18c3cfb1598b7",
+      "title": "MEPs back new rules to encourage EU competitiveness in space | News - SAPO",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3lrczNpYUtkNmJaZ2N5X2d6THQ5bWdoRDZVdWRYVmNwSEtmLWZ2THZ1VjNTTXdncHFkZ2s5dy1nTkxFVkZvTFFuZ25TSXBoQm53R3N5N2xMZ1JCNmtHUjVxUGhkZlNVX3hNWFlyUDlwS19aWTdGdWdUS2RxbDZFOFFMblY0YXlJdk1WMXhWRExvak1XZ3Bfc0Vja1N6eXVTaVFSZDRaMm1OandSSzJNUGdSbm9fYmR4?oc=5",
+      "source": "SAPO",
+      "feed": "Google News — GRC",
+      "published_at": "2026-11-27T20:03:00+00:00",
+      "collected_at": "2026-11-29T18:42:32.204735+00:00",
+      "categories": [
+        "GRC"
+      ],
+      "tags": [],
+      "score": 22.85
     },
     {
       "id": "9cf1972aff1db126c29d15e2",
@@ -9119,120 +9227,6 @@
         "breach"
       ],
       "score": 39.63
-    },
-    {
-      "id": "fbb84542572210b36eaa0192",
-      "title": "Capcom confirms data breach affecting 11.7 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/capcom-confirms-data-breach-affecting-117-million-accounts/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-22T20:22:45+00:00",
-      "collected_at": "2026-10-23T15:05:14.899317+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 39.22
-    },
-    {
-      "id": "245cb5945c710ed934cd74cb",
-      "title": "Cisco corrige 34 vulnerabilidades em vários produtos",
-      "url": "https://www.cisoadvisor.com.br/cisco-corrige-34-vulnerabilidades-em-varios-produtos/",
-      "source": "CISO Advisor",
-      "feed": "CISO Advisor",
-      "published_at": "2026-10-22T20:21:27+00:00",
-      "collected_at": "2026-10-23T15:05:14.664992+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "vulnerabilidade"
-      ],
-      "score": 39.22
-    },
-    {
-      "id": "55028cb0c3da85eccf0d0b3d",
-      "title": "Arista corrige zero-day no VeloCloud explorado em ataques",
-      "url": "https://www.cisoadvisor.com.br/arista-corrige-zero-day-no-velocloud-explorado-em-ataques/",
-      "source": "CISO Advisor",
-      "feed": "CISO Advisor",
-      "published_at": "2026-10-22T19:26:33+00:00",
-      "collected_at": "2026-10-23T15:05:14.665603+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "zero-day"
-      ],
-      "score": 42.36
-    },
-    {
-      "id": "11245a01a876615b4a1e3034",
-      "title": "Pipeline do LiteLLM é invadido para distribuir malware",
-      "url": "https://www.cisoadvisor.com.br/pipeline-do-litellm-e-invadido-para-distribuir-malware/",
-      "source": "CISO Advisor",
-      "feed": "CISO Advisor",
-      "published_at": "2026-10-22T19:23:21+00:00",
-      "collected_at": "2026-10-23T15:05:14.666223+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 38.84
-    },
-    {
-      "id": "64880ccb5874d598e7d7430d",
-      "title": "LiteLLM release pipeline hacked to distribute info-stealer malware",
-      "url": "https://www.bleepingcomputer.com/news/security/litellm-release-pipeline-hacked-to-distribute-info-stealer-malware/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-22T19:12:51+00:00",
-      "collected_at": "2026-10-23T15:05:14.899778+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 36.77
-    },
-    {
-      "id": "844f64dcb8a9d12535f703cd",
-      "title": "Falha global de cibersegurança do PHP tira sistemas do governo brasileiro e de cortes de Justiça do ar - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPS2kyVmZTcm9OX0V4NkNuSFZialFQZE9VOE9yX3JweTNQajlRMmRndTFSYWhzajdDWDgwS3hvUHZ5dGVkOE5fME9aeHd5TkRDcTFES2NEdUhxa1RNQ01OWk56UWlRRGNVUVRPLUZjaXJVcWlBRGFYdExtUWRMMFFvR2t4VFhDbHNmY1NVMkdTN3Q2c21GZWV5ZHlOWWNyMXhhbmRkTEVpa1E2QTV4SWUtVXRaeHdSejctRnhJYmhrYjNkZTFfbG91MjZjZ2ROb3pjT1BsRXYta09MVE0wZ2ZMWGc0LXdiN0dzMjZjTVpfUlBIWFhTWGk5MVJaZzRmRFlFVnfSAZACQVVfeXFMUDhJU1hYMjhFZ25RMWQtM1QyaHdPUUxZejM1ZUJGbEd3bXJFZTdsSmVRRlp1LUVSZU1yNEZsTXkyQ1lQZmtUNFpfVFlvQWlYcld4N0dnUGp6UGJjYkg5ODhoc0ZmWWFkd3pmbEh6LTRJQlFuSDg3RDhwQ0hhWEp0Y1dJZHJyUVBvcTYzY05SYXBQTDVkVzM5aWtTekMwRHhIRTFkQzl0X19CNktpSHRzZjVjeFVkVmRrNFR6djNjeVFCdE01OWxZdklubldNMUY2NHpicTVEY2x6ZjRZdVRLN2dPbS1yOWo1THNNaWRoaHBFT0Rnd3o5Zk1lT3RERTZfYk1vV2cyUzJhQnc0Y1BFRzI?oc=5",
-      "source": "O GLOBO",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-10-22T18:00:37+00:00",
-      "collected_at": "2026-10-23T15:05:16.030109+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 34.3
-    },
-    {
-      "id": "dc59d00b5aac80aec2ce131f",
-      "title": "Arista patches new VeloCloud Orchestrator zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/arista-patches-new-velocloud-orchestrator-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-22T17:18:22+00:00",
-      "collected_at": "2026-10-23T15:05:14.900228+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 41.53
     }
   ]
 }
