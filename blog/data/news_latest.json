@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T18:42:32.680171+00:00",
+  "generated_at": "2026-11-30T23:24:53.687850+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 7,
+  "new_count": 17,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "name": "KrebsOnSecurity",
@@ -32,17 +32,17 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 5
+      "items": 7
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 12
+      "items": 4
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News — CISO",
@@ -52,13 +52,13 @@
   ],
   "items": [
     {
-      "id": "913af9bc3629a6326b49c0d3",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-28T17:45:59+00:00",
-      "collected_at": "2026-11-29T18:42:31.259325+00:00",
+      "id": "6445a1b0dca73744e65db52d",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-30T18:27:07+00:00",
+      "collected_at": "2026-11-30T23:24:52.495497+00:00",
       "categories": [
         "CISO",
         "Cyber"
@@ -67,7 +67,257 @@
         "board",
         "breach"
       ],
-      "score": 47.3
+      "score": 57.07
+    },
+    {
+      "id": "901217ee21bb130c6aa66af4",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T16:20:14+00:00",
+      "collected_at": "2026-11-30T23:24:52.265657+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "exploit"
+      ],
+      "score": 49.25
+    },
+    {
+      "id": "8fbe4e169890ff22b7a946c2",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-30T18:38:45+00:00",
+      "collected_at": "2026-11-30T23:24:52.494841+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 46.15
+    },
+    {
+      "id": "bf6d27e60e113fa352a49846",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T21:26:26+00:00",
+      "collected_at": "2026-11-30T23:24:52.264372+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.73
+    },
+    {
+      "id": "353b8e0148068b1dbd0f2974",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T20:18:59+00:00",
+      "collected_at": "2026-11-30T23:24:52.265031+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.3
+    },
+    {
+      "id": "f8dede277fe04ff82cdc32b8",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T23:16:29+00:00",
+      "collected_at": "2026-11-30T23:24:52.263691+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.95
+    },
+    {
+      "id": "2a30609a3a351415b12aa807",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T10:10:14+00:00",
+      "collected_at": "2026-11-30T23:24:52.268836+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.35
+    },
+    {
+      "id": "4ccbc42dafa9bd4b584b2c34",
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
+      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-30T10:02:45+00:00",
+      "collected_at": "2026-11-30T23:24:52.496992+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.3
+    },
+    {
+      "id": "2986452ceaf1b2491bc0aba5",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-30T18:55:41+00:00",
+      "collected_at": "2026-11-30T23:24:52.494100+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.26
+    },
+    {
+      "id": "da7c3f71386a298c0909a725",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T08:53:56+00:00",
+      "collected_at": "2026-11-30T23:24:52.269474+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.86
+    },
+    {
+      "id": "b1dce5fd7e24a8c9aeff7b37",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T13:08:08+00:00",
+      "collected_at": "2026-11-30T23:24:52.266939+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.5
+    },
+    {
+      "id": "8d3a0d86f8b13190a014a89f",
+      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "collected_at": "2026-11-30T23:24:52.496258+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.06
+    },
+    {
+      "id": "ea80655a9634f62442792016",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T15:01:11+00:00",
+      "collected_at": "2026-11-30T23:24:52.266308+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.74
+    },
+    {
+      "id": "f1c3fb0496d3e656feabe0a2",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T12:39:54+00:00",
+      "collected_at": "2026-11-30T23:24:52.267583+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.82
+    },
+    {
+      "id": "3773ad159489c4d95953728d",
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-11-30T08:22:53+00:00",
+      "collected_at": "2026-11-30T23:24:52.497723+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 38.65
+    },
+    {
+      "id": "5233f3965ffe5c27ecd72232",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-30T11:24:10+00:00",
+      "collected_at": "2026-11-30T23:24:52.268216+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.33
+    },
+    {
+      "id": "913af9bc3629a6326b49c0d3",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-11-28T17:45:59+00:00",
+      "collected_at": "2026-11-30T23:24:52.271358+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "board",
+        "breach"
+      ],
+      "score": 36.14
     },
     {
       "id": "6956331364139459da17ecc0",
@@ -76,14 +326,30 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-11-29T15:16:42+00:00",
-      "collected_at": "2026-11-29T18:42:31.258509+00:00",
+      "collected_at": "2026-11-30T23:24:52.270105+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.17
+      "score": 34.0
+    },
+    {
+      "id": "23833c9bbba67f4126fa88ea",
+      "title": "Gestão de viagens corporativas eleva padrões de cibersegurança com certificações globais - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakxDOFFMWlNZUEtpaVRPN2QwczFyV2ZpcWs3LVYzRE45MDVLUFllNnNHSXVockRlYlo1SWlOcGxNcl90bzJUZEluNEJ1M2NpNUZhYXAwT0tXMk1fcGZnQVQyYlFFNXdYc0xRekt0NDFWc3hNSzJoSEpvUVhnTWVFYnBJemIzU2I3V1hidGhQdGRwa1hqN0NjX0NLMl83b2ZvNWlRSzJxdjhxQ0ppVVczekJUWFprNmVoV2NN?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-11-30T00:25:07+00:00",
+      "collected_at": "2026-11-30T23:24:53.078204+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 33.56
     },
     {
       "id": "e599356a345c7974f3aa7148",
@@ -92,7 +358,7 @@
       "source": "Diolinux",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-11-29T14:00:00+00:00",
-      "collected_at": "2026-11-29T18:42:31.848083+00:00",
+      "collected_at": "2026-11-30T23:24:53.078878+00:00",
       "categories": [
         "Cyber"
       ],
@@ -100,7 +366,7 @@
         "ataque",
         "ransomware"
       ],
-      "score": 44.17
+      "score": 33.01
     },
     {
       "id": "8f1f3b7fb41dfad0140d52c2",
@@ -109,12 +375,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-11-29T14:20:29+00:00",
-      "collected_at": "2026-11-29T18:42:31.258926+00:00",
+      "collected_at": "2026-11-30T23:24:52.270724+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 41.3
+      "score": 30.14
     },
     {
       "id": "0d95a1c7ea4b1d32d38d0c8f",
@@ -123,12 +389,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-11-29T08:30:58+00:00",
-      "collected_at": "2026-11-29T18:42:31.485464+00:00",
+      "collected_at": "2026-11-30T23:24:52.498481+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 41.04
+      "score": 29.87
     },
     {
       "id": "2f9b6f3753365f2900b2a8e0",
@@ -137,31 +403,14 @@
       "source": "Brasil Inovador",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-11-29T04:45:22+00:00",
-      "collected_at": "2026-11-29T18:42:31.848519+00:00",
+      "collected_at": "2026-11-30T23:24:53.081355+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber"
       ],
-      "score": 37.07
-    },
-    {
-      "id": "61c66f33fe67616f5456380e",
-      "title": "Brasil lidera ranking de ataques de ransomware - AJN1",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ndmt1Rk4zWnZwZGpoM1FPXzlZSmNGeUJvN09vSzBWMHFTZGNSbjlJMWF5VUM2QTRZWWxUT2xqdzBGdTZRYXRETmtLVjk1RUxFWF9DSzBQLVhqVXc4WEZJVDlUejl4enk4Nm40TW1wdndEelNoWlE?oc=5",
-      "source": "AJN1",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-28T13:36:08+00:00",
-      "collected_at": "2026-11-29T18:42:31.849429+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 34.68
+      "score": 25.91
     },
     {
       "id": "7fb815572bc23a74419bd77b",
@@ -170,262 +419,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-11-28T15:32:49+00:00",
-      "collected_at": "2026-11-29T18:42:31.259724+00:00",
+      "collected_at": "2026-11-30T23:24:52.271991+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 32.44
-    },
-    {
-      "id": "8dd470cf29f947d6b5a8136a",
-      "title": "Senado recomenda criação de Agência Nacional de Cibersegurança - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmpURXM5N0tMazVqVkh6UDFwZ202TjNDbGFveEVoS0lRMmVCN0xVcGQ5cFAwM1o3Wmt6WGlfU3Q4Nm9Zc0o0RG9Mb2tpUkpXT2huVXg0d0pRclY2aS1DWnotZTJEZ0VaQm90MDd5MkxWQ0llM0xua2I4WnRJcFVWUjFQdm5mbURqaDdKSDRYa256b2NVSTlxZDlkd0stakFyVUhBc19ZYTVqYklOTURGLVln?oc=5",
-      "source": "TV Sim Brasil",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-28T12:58:39+00:00",
-      "collected_at": "2026-11-29T18:42:31.849925+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 30.94
-    },
-    {
-      "id": "92608e919543f5b69efbea12",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T18:57:42+00:00",
-      "collected_at": "2026-11-29T18:42:31.260508+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 27.93
-    },
-    {
-      "id": "deb1db1bedd5515f9568c5e6",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T17:06:13+00:00",
-      "collected_at": "2026-11-29T18:42:31.260887+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 27.21
-    },
-    {
-      "id": "db03e9c92ebe5d83dde4b5a9",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T15:09:40+00:00",
-      "collected_at": "2026-11-29T18:42:31.261266+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 26.45
-    },
-    {
-      "id": "9cf1972aff1db126c29d15e2",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T19:26:04+00:00",
-      "collected_at": "2026-11-29T18:42:31.260117+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 24.62
-    },
-    {
-      "id": "9540e4ee793196ff0b61959c",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T10:10:15+00:00",
-      "collected_at": "2026-11-29T18:42:31.262857+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 24.51
-    },
-    {
-      "id": "b4d6311f0e8e720c1d68cbc6",
-      "title": "Brasil registra maior número de vítimas de ransomware na América Latina - SITEPD",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkRLSzAyX3g1UnhpNWR4VXhnN2NEeDJpLU5mbjFLcFd5emoxR1hySVhhUVBKZUxZcXMzd3dkcFBwVG9xV2twMFFRR1JYT0N0V3c2WVRLMkp5bzB6OUZCTTdkOHpwa2JVRUpzQVBiS240THlwdDAta1pxWEZPb2VTcVFsdVdIRWh5ODE1OURGTnltdXFoMThWWFlhVVJhSWZYVjRvQzlWb3U?oc=5",
-      "source": "SITEPD",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-27T15:03:10+00:00",
-      "collected_at": "2026-11-29T18:42:31.848931+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 24.41
-    },
-    {
-      "id": "92afd7e75902a8b0995fa8a6",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T15:00:10+00:00",
-      "collected_at": "2026-11-29T18:42:31.261731+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "score": 24.39
-    },
-    {
-      "id": "d998ea23ff8ab1b3f965b886",
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-27T09:30:54+00:00",
-      "collected_at": "2026-11-29T18:42:31.486389+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 24.26
-    },
-    {
-      "id": "6e5448657b366f14b0d5caa7",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T14:22:06+00:00",
-      "collected_at": "2026-11-29T18:42:31.262110+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 24.15
-    },
-    {
-      "id": "4fe7d945c5a8658cf7153c99",
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-27T07:44:49+00:00",
-      "collected_at": "2026-11-29T18:42:31.486837+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 23.57
-    },
-    {
-      "id": "5d7cb16f41b18c3cfb1598b7",
-      "title": "MEPs back new rules to encourage EU competitiveness in space | News - SAPO",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3lrczNpYUtkNmJaZ2N5X2d6THQ5bWdoRDZVdWRYVmNwSEtmLWZ2THZ1VjNTTXdncHFkZ2s5dy1nTkxFVkZvTFFuZ25TSXBoQm53R3N5N2xMZ1JCNmtHUjVxUGhkZlNVX3hNWFlyUDlwS19aWTdGdWdUS2RxbDZFOFFMblY0YXlJdk1WMXhWRExvak1XZ3Bfc0Vja1N6eXVTaVFSZDRaMm1OandSSzJNUGdSbm9fYmR4?oc=5",
-      "source": "SAPO",
-      "feed": "Google News — GRC",
-      "published_at": "2026-11-27T20:03:00+00:00",
-      "collected_at": "2026-11-29T18:42:32.204735+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [],
-      "score": 22.85
-    },
-    {
-      "id": "df6cc5dd9ca379c1b7432e5e",
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-27T11:00:00+00:00",
-      "collected_at": "2026-11-29T18:42:31.485948+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 22.84
-    },
-    {
-      "id": "75fce52046a7bf5317ab1a66",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T09:08:16+00:00",
-      "collected_at": "2026-11-29T18:42:31.263677+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "cra"
-      ],
-      "score": 22.11
-    },
-    {
-      "id": "20428db878af8b171b975182",
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-27T07:36:14+00:00",
-      "collected_at": "2026-11-29T18:42:31.487260+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 21.51
-    },
-    {
-      "id": "0efdcfe0383dd5890074ec42",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-27T11:18:36+00:00",
-      "collected_at": "2026-11-29T18:42:31.262473+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 21.46
+      "score": 21.27
     }
   ]
 }

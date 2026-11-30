@@ -4,8 +4,110 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 29 Nov 2026 18:42:32 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 23:24:53 +0000</lastBuildDate>
 <item>
+<title>New Google Authenticator update locks iOS 27 users out of accounts</title>
+<link>https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/</link>
+<guid isPermaLink="false">f8dede277fe04ff82cdc32b8</guid>
+<pubDate>Mon, 30 Nov 2026 23:16:29 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Turnitin confirms student data exposed in education platform breach</title>
+<link>https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/</link>
+<guid isPermaLink="false">bf6d27e60e113fa352a49846</guid>
+<pubDate>Mon, 30 Nov 2026 21:26:26 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>German drugstore dm discloses Bazaarvoice customer data breach</title>
+<link>https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/</link>
+<guid isPermaLink="false">353b8e0148068b1dbd0f2974</guid>
+<pubDate>Mon, 30 Nov 2026 20:18:59 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>pCloud Says Hackers Accessed Encrypted Password Manager Data</title>
+<link>https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/</link>
+<guid isPermaLink="false">2986452ceaf1b2491bc0aba5</guid>
+<pubDate>Mon, 30 Nov 2026 18:55:41 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks</title>
+<link>https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/</link>
+<guid isPermaLink="false">8fbe4e169890ff22b7a946c2</guid>
+<pubDate>Mon, 30 Nov 2026 18:38:45 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>SAT Administrator College Board Breached in AI-Assisted Attack</title>
+<link>https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/</link>
+<guid isPermaLink="false">6445a1b0dca73744e65db52d</guid>
+<pubDate>Mon, 30 Nov 2026 18:27:07 +0000</pubDate>
+<description>Categorias: CISO, Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Hackers exploit critical WordPress WP Rocket flaw to breach sites</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/</link>
+<guid isPermaLink="false">901217ee21bb130c6aa66af4</guid>
+<pubDate>Mon, 30 Nov 2026 16:20:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>AI agents can cut security corners—and you wouldn’t even notice</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</link>
+<guid isPermaLink="false">ea80655a9634f62442792016</guid>
+<pubDate>Mon, 30 Nov 2026 15:01:11 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Insurance provider Pacific Blue Cross investigates cyberattack</title>
+<link>https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/</link>
+<guid isPermaLink="false">b1dce5fd7e24a8c9aeff7b37</guid>
+<pubDate>Mon, 30 Nov 2026 13:08:08 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>AI-powered React2Keys campaign steals secrets from 400 organizations</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</link>
+<guid isPermaLink="false">f1c3fb0496d3e656feabe0a2</guid>
+<pubDate>Mon, 30 Nov 2026 12:39:54 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask</title>
+<link>https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/</link>
+<guid isPermaLink="false">8d3a0d86f8b13190a014a89f</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Com group leader gets 14.5 years for blackmailing young girls</title>
+<link>https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/</link>
+<guid isPermaLink="false">5233f3965ffe5c27ecd72232</guid>
+<pubDate>Mon, 30 Nov 2026 11:24:10 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>RuneScape dev discloses breach, warns players to change passwords</title>
+<link>https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</link>
+<guid isPermaLink="false">2a30609a3a351415b12aa807</guid>
+<pubDate>Mon, 30 Nov 2026 10:10:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Boston Scientific Data Breach Exposes 177,000 People</title>
+<link>https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</link>
+<guid isPermaLink="false">4ccbc42dafa9bd4b584b2c34</guid>
+<pubDate>Mon, 30 Nov 2026 10:02:45 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>easyDNS data breach exposes customer personal info, AWS keys</title>
+<link>https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</link>
+<guid isPermaLink="false">da7c3f71386a298c0909a725</guid>
+<pubDate>Mon, 30 Nov 2026 08:53:56 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack</title>
+<link>https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/</link>
+<guid isPermaLink="false">3773ad159489c4d95953728d</guid>
+<pubDate>Mon, 30 Nov 2026 08:22:53 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Gestão de viagens corporativas eleva padrões de cibersegurança com certificações globais - Brasil Inovador</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakxDOFFMWlNZUEtpaVRPN2QwczFyV2ZpcWs3LVYzRE45MDVLUFllNnNHSXVockRlYlo1SWlOcGxNcl90bzJUZEluNEJ1M2NpNUZhYXAwT0tXMk1fcGZnQVQyYlFFNXdYc0xRekt0NDFWc3hNSzJoSEpvUVhnTWVFYnBJemIzU2I3V1hidGhQdGRwa1hqN0NjX0NLMl83b2ZvNWlRSzJxdjhxQ0ppVVczekJUWFprNmVoV2NN?oc=5</link>
+<guid isPermaLink="false">23833c9bbba67f4126fa88ea</guid>
+<pubDate>Mon, 30 Nov 2026 00:25:07 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
+</item><item>
 <title>New Balance Japan suffers breach exposing 3.7 million customer records</title>
 <link>https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</link>
 <guid isPermaLink="false">6956331364139459da17ecc0</guid>
@@ -143,107 +245,5 @@
 <guid isPermaLink="false">75fce52046a7bf5317ab1a66</guid>
 <pubDate>Fri, 27 Nov 2026 09:08:16 +0000</pubDate>
 <description>Categorias: GRC. Fonte: BleepingComputer.</description>
-</item><item>
-<title>New NFS2ROOT Linux flaw can let attackers gain root privileges</title>
-<link>https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/</link>
-<guid isPermaLink="false">5610bba272c6dea09485240f</guid>
-<pubDate>Fri, 27 Nov 2026 08:06:58 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Hex Package Manager Warns of Potential Data Breach</title>
-<link>https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/</link>
-<guid isPermaLink="false">4fe7d945c5a8658cf7153c99</guid>
-<pubDate>Fri, 27 Nov 2026 07:44:49 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>SAP Confirms Cyberattack, Source Code Reportedly Compromised</title>
-<link>https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</link>
-<guid isPermaLink="false">20428db878af8b171b975182</guid>
-<pubDate>Fri, 27 Nov 2026 07:36:14 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Parceria entre ClearFi e GoHacking mira mercado de cibersegurança de US$ 80 bilhões nos Estados Unidos - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUVqcDNzT1NoeFZYSWpDanVxYzExMXE3QkxHV0ZxR29GRVhNS2hGQXJXd0t4YXNkMHNRSXlWLTRadFE2dHFON1RIUjQ4clp1MGlFblhabEVVXzRYel9wX2h5ckV1ajBIWnZxVDByNy1lU3BPdnpKblpwSHJLWV9FM2tNTHdRY0tMVGZkdmY0WGdhbGg2bS1aUkwzZlB0Q1gtU0tFeER3bDZCTHN1UGZ6WHJDWFJObnd6WGRjMktBZjdSWHU2TlJKZjVsVTU?oc=5</link>
-<guid isPermaLink="false">8e36d71e6a970502e7a9e3d9</guid>
-<pubDate>Fri, 27 Nov 2026 07:05:08 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>Especialistas alertam: Criação de Agência Nacional de Cibersegurança é vital para fortalecer a soberania digital e proteger o Brasil de ataques cibernéticos. - Repórter Maceió</title>
-<link>https://news.google.com/rss/articles/CBMilAJBVV95cUxOcldLaEFNMGJnYmFqTjQ5T2tMTVZiVjBvS0RRYkhPdEV3NGhQTFhobUpwQ1BCUHN5Z3RUN2FGZzZfLTN4dkpCd0p4T0ozNW15QjB5bTBkc2pSYmlfdGtnbUNJQ3l4VkE1M1dKS2J3bmNKYzdtcFJvTktRMW1EOUdWRjNGNTlDTGJMNXMtUFo1ZXpvR0UyTzlqMVJ6UVMzNGJKZS0yRWFtWFZmd0pzeFJzVlpvak1zZU5ZQkZYaWxDQVVpYzBJYTBQRkp4OVc2N2ZPTzl2M25DVUdPQmpVazN2RWYxR2U4Z29OaHc2V2pVOFpUemFKdE80dDZJUWNiZ3lubUVPcGk3U2t4NVkwS2lWRTVIN0U?oc=5</link>
-<guid isPermaLink="false">356919a689820dbc3d44c8f9</guid>
-<pubDate>Thu, 26 Nov 2026 21:43:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Repórter Maceió.</description>
-</item><item>
-<title>OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug</title>
-<link>https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</link>
-<guid isPermaLink="false">8ca30bcf0a0c13534616a5ae</guid>
-<pubDate>Thu, 26 Nov 2026 21:06:22 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Brasil necessita de legislação específica para cibersegurança, avalia especialista - Tribuna do Sertão</title>
-<link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXczWksxLWZSanIxNEZSQjYtS0QtZ0ZxM19tb3AwbHNSTXZ1TTNuUk5FaWFYUjk1T2cyb041c3dXbGJoUlBNdnZpWUc5YTM3TzhlWTJ2WUJJMUFHRklCamdsR01wdzFOVmlmdnU0Vk5wemZWYjU1U0JxcHpvTVFCeFQ5WWdOQ2lfdzVfdVJBWUJWY3VwcXoxTUR0dVRtVWllZmxHRmludGxZNjFfcmxJUkdMbGYyRE5DODVaYUNGUVNYVThkemJzc3hoNEpkdERROURUNkQ2ZEc?oc=5</link>
-<guid isPermaLink="false">9202ec6cb84b102ee5864158</guid>
-<pubDate>Thu, 26 Nov 2026 18:44:55 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Tribuna do Sertão.</description>
-</item><item>
-<title>Brasil necessita de legislação específica para cibersegurança, avalia especialista - Tribuna do Agreste</title>
-<link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeEdQd1IxUHhFNVAxMXRwb1RTbmFHREJmLWNvVm9rdmFyOVZjQkY0NzAzdVZsSkVqZDgwdGlrelA2UlR3SHlaMkJnM3AxN0JGQTQzSV9vZFhNWHZoekJNVWtUWEdvLTM3WGpHQkRod1NvTW9UMXg2TElCazhRYThicE1MVDFyd3VNX05EOGJNZDcySlFvemctM0pBTHAtTFpsNG5HaHBBaGxwWF9mb0xJQkUyZjZJeUo3Z3ZEOGpWOGp1ZTlUTzdrNDFQRkd4VmZLTjJlS2p2ME8wQQ?oc=5</link>
-<guid isPermaLink="false">76832c8da65cc5da100736d3</guid>
-<pubDate>Thu, 26 Nov 2026 18:44:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Tribuna do Agreste.</description>
-</item><item>
-<title>NordVPN Black Friday Deal: Get 78% off VPN plans in 2026</title>
-<link>https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/</link>
-<guid isPermaLink="false">414c20407474efd1e8be3816</guid>
-<pubDate>Thu, 26 Nov 2026 17:58:42 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Fake paid expert interviews impersonate brands to steal Google logins</title>
-<link>https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/</link>
-<guid isPermaLink="false">419d56af58566508ab3581bf</guid>
-<pubDate>Thu, 26 Nov 2026 17:15:27 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’</title>
-<link>https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/</link>
-<guid isPermaLink="false">6f461d8a9123bf538f44d66b</guid>
-<pubDate>Thu, 26 Nov 2026 17:06:55 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Especialista critica formação e dependência em cibersegurança no Brasil - Tribuna do Agreste</title>
-<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxORVhRVTN1SV9QLW4zWVVyYU9qZFA3THV1TF93S3NpdmhrSDF3RUdLZnJrZDV3UTZNcldQbzNIcFlFUzllRjg5OUVsekZ1aHVSamVyYk1BcWprYmFuV3d6QWNqNnRVS0NrQnhuRWlsd3lxZmFqWmV0eTl5a1lnM2czTS0za0hwcTQ4NVk2YVVNdTNwLVUtektRbDFILWNON0diSk1SRXg5YWR2ZmtoUWJ0eDFEa3llM1p5eDJza3NvQzVlNk9oMmNLN3ZTQ3A?oc=5</link>
-<guid isPermaLink="false">3684c5a409a202c4ae60e14f</guid>
-<pubDate>Thu, 26 Nov 2026 17:04:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Tribuna do Agreste.</description>
-</item><item>
-<title>Remus malware steals Gmail messages via fake Google Sheets extension</title>
-<link>https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/</link>
-<guid isPermaLink="false">fde7acbfdcbd376a59241051</guid>
-<pubDate>Thu, 26 Nov 2026 15:23:28 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Ransomware agêntico e automação ofensiva redefinem riscos cibernéticos corporativos, aponta levantamento da Apura - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZlVHV1U0bUQwOGI3aktKMzd3WldUd2NNQ2NnZmhKLXZuZUNFYlRSRzhNTi1sUk5UQTJJVk5kOTFtR2haUzYtV0g5QlhTaExwVGdZTmJDTC1zU0xvTnd0Y3BoRjM5TE5oaExlNW81UDhzSGNTdnZ6ZW93cGlQRkV3dlIzQkpfeF9RNGpGSXpVUUU5dlVHUWpjZV9vY1hfRGpYVmgxZkd2WGZ1MER4bUJ3UFdGWU9SalE5eVNEME1EUzdCeTdfYlU1SHIzaGtSbkxXdm5keXNoVG1IQ1U?oc=5</link>
-<guid isPermaLink="false">66b7a71c85d3512972ff4df0</guid>
-<pubDate>Thu, 26 Nov 2026 13:30:05 +0000</pubDate>
-<description>Categorias: Cyber, GRC. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>Critical Juniper Session Smart Conductor Flaw Exploited in Attacks</title>
-<link>https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</link>
-<guid isPermaLink="false">0fa0bd26c50f3a76dacfaf85</guid>
-<pubDate>Thu, 26 Nov 2026 13:04:06 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Rockwell Automation estrutura estratégias de cibersegurança industrial para proteger sistemas legados e redes operacionais - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYTRPN0N6bnh3VDloSWExYW1CYVdlZ0pPYndPaHJld0hjOHVEZ3BqN3hYTzg5VVU2TG9HLXVQVHZZS3NPQ0lnRnhNWE1PSWJXQzdWSzlpQkF5Z2t2Ml84LTJFUFlNdUhBMWw2eUdlUGFVNHRYYWFoODdMSGFsNGdObkl0WU1fVFoweHFBTWZYTXE1X0RpRHlHVU9aeDNwNWlaSWZKeTg1VVlmT2g0b0gtbkxTVWU1NW5jaWVwdlJDNjN2UVBsOXA1TU1vclRDLWloSG1ibWMxWmVWRXAwTkRuVHNDOGFCdWF2?oc=5</link>
-<guid isPermaLink="false">d14b14e8ddaf56ec22a8abb8</guid>
-<pubDate>Thu, 26 Nov 2026 12:40:05 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>‘ChatGPT da polícia’: startup brasileira entra em programa restrito de cibersegurança da OpenAI - Times Brasil | CNBC</title>
-<link>https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTjdxZUhYcnJvSkcxeUhGQlVPVzVqeWJQenlURWdYMG1HRUk0dnVaNC1LYjM1SGt5WXRyV3ZmbEdiWDFwT0RpYTViQ21wcWdaSG82UDdISGZIdXg1NUNpMHhEMkZ1VHZUaUFyRmY0bzFrTFR6ZFBoVW9TYm9VQ1g1VWUxa0pCb0diYzFKaWNZVEdtR3lRaUNIcURyeXY4am9FWFVxR0R2VGxoZ25vbmpOWWV1S0ZCdzVxQlNfZzFQLVVOYnFIbF9wTEg4S1ZtYjM5WG1JNTlfMVJkaFN3eGJNeS1PdWVQSVBCN1djY2VjeElrS2NP?oc=5</link>
-<guid isPermaLink="false">5f582fcd3f8a4673bac2b8ac</guid>
-<pubDate>Thu, 26 Nov 2026 12:02:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Times Brasil | CNBC.</description>
 </item>
 </channel></rss>
