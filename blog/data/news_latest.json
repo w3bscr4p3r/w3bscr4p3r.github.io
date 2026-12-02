@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T23:24:53.687850+00:00",
+  "generated_at": "2026-12-02T07:59:39.312659+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 17,
+  "new_count": 20,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 14
+      "items": 15
     },
     {
       "name": "KrebsOnSecurity",
@@ -32,12 +32,12 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 7
+      "items": 10
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 4
+      "items": 0
     },
     {
       "name": "Google News — GRC",
@@ -52,39 +52,274 @@
   ],
   "items": [
     {
-      "id": "6445a1b0dca73744e65db52d",
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "id": "eb844bad0a5caaeaac34a477",
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
-      "published_at": "2026-11-30T18:27:07+00:00",
-      "collected_at": "2026-11-30T23:24:52.495497+00:00",
+      "published_at": "2026-12-01T10:59:57+00:00",
+      "collected_at": "2026-12-02T07:59:38.399056+00:00",
       "categories": [
-        "CISO",
         "Cyber"
       ],
       "tags": [
-        "board",
-        "breach"
+        "exploit",
+        "vulnerability"
       ],
-      "score": 57.07
+      "score": 41.84
     },
     {
-      "id": "901217ee21bb130c6aa66af4",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "id": "de40ece2ee8c59180e378e90",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-11-30T16:20:14+00:00",
-      "collected_at": "2026-11-30T23:24:52.265657+00:00",
+      "published_at": "2026-12-01T18:07:57+00:00",
+      "collected_at": "2026-12-02T07:59:38.214556+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "breach",
+        "breach"
+      ],
+      "score": 41.11
+    },
+    {
+      "id": "a8ac92e2b8df158f1c494a5a",
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T13:27:50+00:00",
+      "collected_at": "2026-12-02T07:59:38.396751+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 40.79
+    },
+    {
+      "id": "8a58d26c66e798b41766d736",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T19:59:41+00:00",
+      "collected_at": "2026-12-02T07:59:38.214065+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.83
+    },
+    {
+      "id": "975f0eaa95a8a018a52eb4f6",
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T13:37:38+00:00",
+      "collected_at": "2026-12-02T07:59:38.396162+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 39.36
+    },
+    {
+      "id": "c06f878723ef05922d0d51e5",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T21:59:05+00:00",
+      "collected_at": "2026-12-02T07:59:38.213034+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.11
+    },
+    {
+      "id": "d7a5bbf69413398c29cef486",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T20:35:25+00:00",
+      "collected_at": "2026-12-02T07:59:38.213568+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.57
+    },
+    {
+      "id": "94e9730a6dee69c557d2f07f",
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T11:22:16+00:00",
+      "collected_at": "2026-12-02T07:59:38.397886+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
         "exploit"
       ],
-      "score": 49.25
+      "score": 38.48
+    },
+    {
+      "id": "057258e74a1fb37991471806",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T15:01:11+00:00",
+      "collected_at": "2026-12-02T07:59:38.215992+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "identity"
+      ],
+      "score": 37.9
+    },
+    {
+      "id": "cbfbde558da97c5d11aca1eb",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T17:50:15+00:00",
+      "collected_at": "2026-12-02T07:59:38.215032+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.49
+    },
+    {
+      "id": "f7ef1c3132248075df521ef1",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T16:10:33+00:00",
+      "collected_at": "2026-12-02T07:59:38.215525+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.85
+    },
+    {
+      "id": "2d856bb1604317fdcf250385",
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T11:11:46+00:00",
+      "collected_at": "2026-12-02T07:59:38.398482+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 36.41
+    },
+    {
+      "id": "8056fa0e461fd77db5e85b37",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T14:18:36+00:00",
+      "collected_at": "2026-12-02T07:59:38.216460+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.12
+    },
+    {
+      "id": "43b2bfba5b88ac277ab4b234",
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T13:17:08+00:00",
+      "collected_at": "2026-12-02T07:59:38.397315+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.72
+    },
+    {
+      "id": "678018cae1e3f1bb8e559d5f",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T13:08:08+00:00",
+      "collected_at": "2026-12-02T07:59:38.216939+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.67
+    },
+    {
+      "id": "0cffcd4e81850b4be6e440e1",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T11:56:28+00:00",
+      "collected_at": "2026-12-02T07:59:38.217422+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.2
+    },
+    {
+      "id": "a523204c71770b64051679e7",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T10:47:28+00:00",
+      "collected_at": "2026-12-02T07:59:38.217892+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.75
+    },
+    {
+      "id": "55e67b073fde6feb0fa6ecfe",
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T09:01:01+00:00",
+      "collected_at": "2026-12-02T07:59:38.399626+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.06
     },
     {
       "id": "8fbe4e169890ff22b7a946c2",
@@ -93,7 +328,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-11-30T18:38:45+00:00",
-      "collected_at": "2026-11-30T23:24:52.494841+00:00",
+      "collected_at": "2026-12-02T07:59:38.401329+00:00",
       "categories": [
         "Cyber"
       ],
@@ -101,7 +336,35 @@
         "exploit",
         "vulnerability"
       ],
-      "score": 46.15
+      "score": 33.48
+    },
+    {
+      "id": "45f29444b2d97cfea8afdc90",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-01T07:00:00+00:00",
+      "collected_at": "2026-12-02T07:59:38.218361+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 33.28
+    },
+    {
+      "id": "cf8b849b415f89f0570d8be1",
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-01T06:56:20+00:00",
+      "collected_at": "2026-12-02T07:59:38.400196+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 33.26
     },
     {
       "id": "bf6d27e60e113fa352a49846",
@@ -110,14 +373,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-11-30T21:26:26+00:00",
-      "collected_at": "2026-11-30T23:24:52.264372+00:00",
+      "collected_at": "2026-12-02T07:59:38.219321+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.73
+      "score": 33.06
     },
     {
       "id": "353b8e0148068b1dbd0f2974",
@@ -126,14 +389,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-11-30T20:18:59+00:00",
-      "collected_at": "2026-11-30T23:24:52.265031+00:00",
+      "collected_at": "2026-12-02T07:59:38.219801+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.3
+      "score": 32.63
     },
     {
       "id": "f8dede277fe04ff82cdc32b8",
@@ -142,289 +405,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-11-30T23:16:29+00:00",
-      "collected_at": "2026-11-30T23:24:52.263691+00:00",
+      "collected_at": "2026-12-02T07:59:38.218846+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 42.95
-    },
-    {
-      "id": "2a30609a3a351415b12aa807",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-30T10:10:14+00:00",
-      "collected_at": "2026-11-30T23:24:52.268836+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 41.35
-    },
-    {
-      "id": "4ccbc42dafa9bd4b584b2c34",
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-30T10:02:45+00:00",
-      "collected_at": "2026-11-30T23:24:52.496992+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 41.3
-    },
-    {
-      "id": "2986452ceaf1b2491bc0aba5",
-      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-30T18:55:41+00:00",
-      "collected_at": "2026-11-30T23:24:52.494100+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.26
-    },
-    {
-      "id": "da7c3f71386a298c0909a725",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-30T08:53:56+00:00",
-      "collected_at": "2026-11-30T23:24:52.269474+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 40.86
-    },
-    {
-      "id": "b1dce5fd7e24a8c9aeff7b37",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-30T13:08:08+00:00",
-      "collected_at": "2026-11-30T23:24:52.266939+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 40.5
-    },
-    {
-      "id": "8d3a0d86f8b13190a014a89f",
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-30T12:00:00+00:00",
-      "collected_at": "2026-11-30T23:24:52.496258+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 40.06
-    },
-    {
-      "id": "ea80655a9634f62442792016",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-30T15:01:11+00:00",
-      "collected_at": "2026-11-30T23:24:52.266308+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.74
-    },
-    {
-      "id": "f1c3fb0496d3e656feabe0a2",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-30T12:39:54+00:00",
-      "collected_at": "2026-11-30T23:24:52.267583+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.82
-    },
-    {
-      "id": "3773ad159489c4d95953728d",
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-30T08:22:53+00:00",
-      "collected_at": "2026-11-30T23:24:52.497723+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 38.65
-    },
-    {
-      "id": "5233f3965ffe5c27ecd72232",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-30T11:24:10+00:00",
-      "collected_at": "2026-11-30T23:24:52.268216+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.33
-    },
-    {
-      "id": "913af9bc3629a6326b49c0d3",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-28T17:45:59+00:00",
-      "collected_at": "2026-11-30T23:24:52.271358+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "board",
-        "breach"
-      ],
-      "score": 36.14
-    },
-    {
-      "id": "6956331364139459da17ecc0",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-29T15:16:42+00:00",
-      "collected_at": "2026-11-30T23:24:52.270105+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 34.0
-    },
-    {
-      "id": "23833c9bbba67f4126fa88ea",
-      "title": "Gestão de viagens corporativas eleva padrões de cibersegurança com certificações globais - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakxDOFFMWlNZUEtpaVRPN2QwczFyV2ZpcWs3LVYzRE45MDVLUFllNnNHSXVockRlYlo1SWlOcGxNcl90bzJUZEluNEJ1M2NpNUZhYXAwT0tXMk1fcGZnQVQyYlFFNXdYc0xRekt0NDFWc3hNSzJoSEpvUVhnTWVFYnBJemIzU2I3V1hidGhQdGRwa1hqN0NjX0NLMl83b2ZvNWlRSzJxdjhxQ0ppVVczekJUWFprNmVoV2NN?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-30T00:25:07+00:00",
-      "collected_at": "2026-11-30T23:24:53.078204+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 33.56
-    },
-    {
-      "id": "e599356a345c7974f3aa7148",
-      "title": "Ataques de ransomware no Brasil lideram na América Latina - Diolinux",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XcEhhZ0REVVhnMVNhR2JXOWp1YXdqNUExa0Zyb1EySVFtMjZLeVpwM08tVGNIQjJjckRmT2xrbWZVdTlGSzNUT2FycVlHQkVlb0hPaDV5SjBYMmJQd3VDcmhoZk96eVRNZ2VRMHNsOEFsODB4RXpUdzhoTzI1Zw?oc=5",
-      "source": "Diolinux",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-29T14:00:00+00:00",
-      "collected_at": "2026-11-30T23:24:53.078878+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 33.01
-    },
-    {
-      "id": "8f1f3b7fb41dfad0140d52c2",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-29T14:20:29+00:00",
-      "collected_at": "2026-11-30T23:24:52.270724+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 30.14
-    },
-    {
-      "id": "0d95a1c7ea4b1d32d38d0c8f",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-29T08:30:58+00:00",
-      "collected_at": "2026-11-30T23:24:52.498481+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 29.87
-    },
-    {
-      "id": "2f9b6f3753365f2900b2a8e0",
-      "title": "Cibersegurança na OpenAI desafia Anthropic e Google em escala global - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0VxeTN2V1hKbGlyLUNHSXZ5a015S2lHYlhPcThIemVaQlA0T043OGJkY0RnVzVoR0o4UVhWWE5aYjNwd2RRWUFjYXRqV05ncWNRdTdYTlRFNmZnVTV6QThKRV9EbzJkcFVqZUtYbGpZS281cllHcDd1MEcwTjR4MUJ0VFpCX0JLb2FrUjlMS05mOC1xanoyS1JrRXBhenpn?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-29T04:45:22+00:00",
-      "collected_at": "2026-11-30T23:24:53.081355+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 25.91
-    },
-    {
-      "id": "7fb815572bc23a74419bd77b",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-28T15:32:49+00:00",
-      "collected_at": "2026-11-30T23:24:52.271991+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 21.27
+      "score": 30.28
     }
   ]
 }

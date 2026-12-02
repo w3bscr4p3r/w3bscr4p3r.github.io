@@ -4,8 +4,128 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Mon, 30 Nov 2026 23:24:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:59:39 +0000</lastBuildDate>
 <item>
+<title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
+<link>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</link>
+<guid isPermaLink="false">c06f878723ef05922d0d51e5</guid>
+<pubDate>Tue, 01 Dec 2026 21:59:05 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
+<link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
+<guid isPermaLink="false">d7a5bbf69413398c29cef486</guid>
+<pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>UK probes suspected AI-powered cyberattack on pensions department</title>
+<link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
+<guid isPermaLink="false">8a58d26c66e798b41766d736</guid>
+<pubDate>Tue, 01 Dec 2026 19:59:41 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Canada says AI-driven attack breached its export permit system</title>
+<link>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</link>
+<guid isPermaLink="false">de40ece2ee8c59180e378e90</guid>
+<pubDate>Tue, 01 Dec 2026 18:07:57 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
+<link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
+<guid isPermaLink="false">cbfbde558da97c5d11aca1eb</guid>
+<pubDate>Tue, 01 Dec 2026 17:50:15 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Google lets users opt out of AI training on Search activity without disabling Search history</title>
+<link>https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</link>
+<guid isPermaLink="false">f7ef1c3132248075df521ef1</guid>
+<pubDate>Tue, 01 Dec 2026 16:10:33 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Why the Service Desk Must Rethink Identity Verification</title>
+<link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
+<guid isPermaLink="false">057258e74a1fb37991471806</guid>
+<pubDate>Tue, 01 Dec 2026 15:01:11 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Japan&#x27;s largest power company JERA hacked, operations unaffected</title>
+<link>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</link>
+<guid isPermaLink="false">8056fa0e461fd77db5e85b37</guid>
+<pubDate>Tue, 01 Dec 2026 14:18:36 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>easyDNS Data Breach Impacts Customer Information</title>
+<link>https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</link>
+<guid isPermaLink="false">975f0eaa95a8a018a52eb4f6</guid>
+<pubDate>Tue, 01 Dec 2026 13:37:38 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Typo3 CMS Vulnerability Exploited in Attacks</title>
+<link>https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/</link>
+<guid isPermaLink="false">a8ac92e2b8df158f1c494a5a</guid>
+<pubDate>Tue, 01 Dec 2026 13:27:50 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC</title>
+<link>https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/</link>
+<guid isPermaLink="false">43b2bfba5b88ac277ab4b234</guid>
+<pubDate>Tue, 01 Dec 2026 13:17:08 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>CISA orders federal agencies to patch HFS servers by Thursday</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</link>
+<guid isPermaLink="false">678018cae1e3f1bb8e559d5f</guid>
+<pubDate>Tue, 01 Dec 2026 13:08:08 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Microsoft rolls out Entra ID MFA checks to block automated fraud</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</link>
+<guid isPermaLink="false">0cffcd4e81850b4be6e440e1</guid>
+<pubDate>Tue, 01 Dec 2026 11:56:28 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</title>
+<link>https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/</link>
+<guid isPermaLink="false">94e9730a6dee69c557d2f07f</guid>
+<pubDate>Tue, 01 Dec 2026 11:22:16 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline</title>
+<link>https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/</link>
+<guid isPermaLink="false">2d856bb1604317fdcf250385</guid>
+<pubDate>Tue, 01 Dec 2026 11:11:46 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Critical WordPress WP Rocket Vulnerability Exploited Days After Patching</title>
+<link>https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/</link>
+<guid isPermaLink="false">eb844bad0a5caaeaac34a477</guid>
+<pubDate>Tue, 01 Dec 2026 10:59:57 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>CISA warns of hackers using AI tools to target federal agencies</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</link>
+<guid isPermaLink="false">a523204c71770b64051679e7</guid>
+<pubDate>Tue, 01 Dec 2026 10:47:28 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Hackers Exfiltrate Data From Japanese Power Giant JERA</title>
+<link>https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/</link>
+<guid isPermaLink="false">55e67b073fde6feb0fa6ecfe</guid>
+<pubDate>Tue, 01 Dec 2026 09:01:01 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Xerox replacing UK printer QR labels after old domain serves porn</title>
+<link>https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</link>
+<guid isPermaLink="false">45f29444b2d97cfea8afdc90</guid>
+<pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns</title>
+<link>https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/</link>
+<guid isPermaLink="false">cf8b849b415f89f0570d8be1</guid>
+<pubDate>Tue, 01 Dec 2026 06:56:20 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
 <title>New Google Authenticator update locks iOS 27 users out of accounts</title>
 <link>https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/</link>
 <guid isPermaLink="false">f8dede277fe04ff82cdc32b8</guid>
@@ -125,125 +245,5 @@
 <guid isPermaLink="false">e599356a345c7974f3aa7148</guid>
 <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: Diolinux.</description>
-</item><item>
-<title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
-<link>https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</link>
-<guid isPermaLink="false">0d95a1c7ea4b1d32d38d0c8f</guid>
-<pubDate>Sun, 29 Nov 2026 08:30:58 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Cibersegurança na OpenAI desafia Anthropic e Google em escala global - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0VxeTN2V1hKbGlyLUNHSXZ5a015S2lHYlhPcThIemVaQlA0T043OGJkY0RnVzVoR0o4UVhWWE5aYjNwd2RRWUFjYXRqV05ncWNRdTdYTlRFNmZnVTV6QThKRV9EbzJkcFVqZUtYbGpZS281cllHcDd1MEcwTjR4MUJ0VFpCX0JLb2FrUjlMS05mOC1xanoyS1JrRXBhenpn?oc=5</link>
-<guid isPermaLink="false">2f9b6f3753365f2900b2a8e0</guid>
-<pubDate>Sun, 29 Nov 2026 04:45:22 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>College Board confirms data breach after unauthorized password changes</title>
-<link>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</link>
-<guid isPermaLink="false">913af9bc3629a6326b49c0d3</guid>
-<pubDate>Sat, 28 Nov 2026 17:45:59 +0000</pubDate>
-<description>Categorias: CISO, Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
-<link>https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</link>
-<guid isPermaLink="false">7fb815572bc23a74419bd77b</guid>
-<pubDate>Sat, 28 Nov 2026 15:32:49 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Brasil lidera ranking de ataques de ransomware - AJN1</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9ndmt1Rk4zWnZwZGpoM1FPXzlZSmNGeUJvN09vSzBWMHFTZGNSbjlJMWF5VUM2QTRZWWxUT2xqdzBGdTZRYXRETmtLVjk1RUxFWF9DSzBQLVhqVXc4WEZJVDlUejl4enk4Nm40TW1wdndEelNoWlE?oc=5</link>
-<guid isPermaLink="false">61c66f33fe67616f5456380e</guid>
-<pubDate>Sat, 28 Nov 2026 13:36:08 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: AJN1.</description>
-</item><item>
-<title>Senado recomenda criação de Agência Nacional de Cibersegurança - TV Sim Brasil</title>
-<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxONmpURXM5N0tMazVqVkh6UDFwZ202TjNDbGFveEVoS0lRMmVCN0xVcGQ5cFAwM1o3Wmt6WGlfU3Q4Nm9Zc0o0RG9Mb2tpUkpXT2huVXg0d0pRclY2aS1DWnotZTJEZ0VaQm90MDd5MkxWQ0llM0xua2I4WnRJcFVWUjFQdm5mbURqaDdKSDRYa256b2NVSTlxZDlkd0stakFyVUhBc19ZYTVqYklOTURGLVln?oc=5</link>
-<guid isPermaLink="false">8dd470cf29f947d6b5a8136a</guid>
-<pubDate>Sat, 28 Nov 2026 12:58:39 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: TV Sim Brasil.</description>
-</item><item>
-<title>MEPs back new rules to encourage EU competitiveness in space | News - SAPO</title>
-<link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3lrczNpYUtkNmJaZ2N5X2d6THQ5bWdoRDZVdWRYVmNwSEtmLWZ2THZ1VjNTTXdncHFkZ2s5dy1nTkxFVkZvTFFuZ25TSXBoQm53R3N5N2xMZ1JCNmtHUjVxUGhkZlNVX3hNWFlyUDlwS19aWTdGdWdUS2RxbDZFOFFMblY0YXlJdk1WMXhWRExvak1XZ3Bfc0Vja1N6eXVTaVFSZDRaMm1OandSSzJNUGdSbm9fYmR4?oc=5</link>
-<guid isPermaLink="false">5d7cb16f41b18c3cfb1598b7</guid>
-<pubDate>Fri, 27 Nov 2026 20:03:00 +0000</pubDate>
-<description>Categorias: GRC. Fonte: SAPO.</description>
-</item><item>
-<title>pCloud confirms password manager hack after suspicious login alerts</title>
-<link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/</link>
-<guid isPermaLink="false">9cf1972aff1db126c29d15e2</guid>
-<pubDate>Fri, 27 Nov 2026 19:26:04 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>New Boston Scientific data breach exposes personal, medical info</title>
-<link>https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</link>
-<guid isPermaLink="false">92608e919543f5b69efbea12</guid>
-<pubDate>Fri, 27 Nov 2026 18:57:42 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Unpatched Cacti zero-day with public PoC gives remote code execution</title>
-<link>https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/</link>
-<guid isPermaLink="false">deb1db1bedd5515f9568c5e6</guid>
-<pubDate>Fri, 27 Nov 2026 17:06:13 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>US Air Force cloud platform reportedly hacked in latest federal breach</title>
-<link>https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</link>
-<guid isPermaLink="false">db03e9c92ebe5d83dde4b5a9</guid>
-<pubDate>Fri, 27 Nov 2026 15:09:40 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Brasil registra maior número de vítimas de ransomware na América Latina - SITEPD</title>
-<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkRLSzAyX3g1UnhpNWR4VXhnN2NEeDJpLU5mbjFLcFd5emoxR1hySVhhUVBKZUxZcXMzd3dkcFBwVG9xV2twMFFRR1JYT0N0V3c2WVRLMkp5bzB6OUZCTTdkOHpwa2JVRUpzQVBiS240THlwdDAta1pxWEZPb2VTcVFsdVdIRWh5ODE1OURGTnltdXFoMThWWFlhVVJhSWZYVjRvQzlWb3U?oc=5</link>
-<guid isPermaLink="false">b4d6311f0e8e720c1d68cbc6</guid>
-<pubDate>Fri, 27 Nov 2026 15:03:10 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SITEPD.</description>
-</item><item>
-<title>Your Firewall Isn&#x27;t Enough: The Hidden Risk of Unmanaged VMs</title>
-<link>https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/</link>
-<guid isPermaLink="false">92afd7e75902a8b0995fa8a6</guid>
-<pubDate>Fri, 27 Nov 2026 15:00:10 +0000</pubDate>
-<description>Categorias: GRC. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Malwarebytes Antivirus: Get 50% off during Black Friday 2026</title>
-<link>https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/</link>
-<guid isPermaLink="false">6e5448657b366f14b0d5caa7</guid>
-<pubDate>Fri, 27 Nov 2026 14:22:06 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Microsoft removes WSUS server role in Windows Server 2028</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/</link>
-<guid isPermaLink="false">0efdcfe0383dd5890074ec42</guid>
-<pubDate>Fri, 27 Nov 2026 11:18:36 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities</title>
-<link>https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/</link>
-<guid isPermaLink="false">df6cc5dd9ca379c1b7432e5e</guid>
-<pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Drupal warns of new site takeover flaw exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/</link>
-<guid isPermaLink="false">9540e4ee793196ff0b61959c</guid>
-<pubDate>Fri, 27 Nov 2026 10:10:15 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>SAP confirms security incident after suspicious GitHub activity</title>
-<link>https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/</link>
-<guid isPermaLink="false">5970025390c750ccf208a081</guid>
-<pubDate>Fri, 27 Nov 2026 09:56:36 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>100,000 Potentially Impacted by Colorado Data Breach</title>
-<link>https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</link>
-<guid isPermaLink="false">d998ea23ff8ab1b3f965b886</guid>
-<pubDate>Fri, 27 Nov 2026 09:30:54 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Microsoft pushes emergency hotpatch to fix Windows Server crashes</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/</link>
-<guid isPermaLink="false">75fce52046a7bf5317ab1a66</guid>
-<pubDate>Fri, 27 Nov 2026 09:08:16 +0000</pubDate>
-<description>Categorias: GRC. Fonte: BleepingComputer.</description>
 </item>
 </channel></rss>
