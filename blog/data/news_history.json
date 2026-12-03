@@ -1,6 +1,369 @@
 {
-  "updated_at": "2026-12-02T07:59:39.312659+00:00",
+  "updated_at": "2026-12-03T12:38:09.143516+00:00",
   "items": [
+    {
+      "id": "c648e8932af287ae8c042e22",
+      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-03T12:23:15+00:00",
+      "collected_at": "2026-12-03T12:38:08.068476+00:00",
+      "categories": [
+        "CISO"
+      ],
+      "tags": [
+        "ciso"
+      ],
+      "score": 46.4
+    },
+    {
+      "id": "1bd4ed3c6cdcc9fe1135a4c1",
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-03T12:13:50+00:00",
+      "collected_at": "2026-12-03T12:38:08.068939+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.84
+    },
+    {
+      "id": "5610694f34a3b1900e2d86f7",
+      "title": "Ransomware no Brasil cresce 45,5% em 2026 e bate recorde histórico - tmc.com.br",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWnA1cE84MDVCaW45RWxiLWRpOWRrSE1DeWlNc0hST3F4V2ZwVTVOaFVTNFoxTk45bUNkOWtOWk9qZ18tQUtHX1loNG1sLXNwTGFaTTJ2OE0tYjJCSG9LUzJWSXhITHNjdzJrVHZUczNGSlF1UFV3?oc=5",
+      "source": "tmc.com.br",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-03T12:03:47+00:00",
+      "collected_at": "2026-12-03T12:38:08.570910+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 44.28
+    },
+    {
+      "id": "61841691d38fc66cc6869da3",
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-03T12:01:49+00:00",
+      "collected_at": "2026-12-03T12:38:08.069388+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 46.26
+    },
+    {
+      "id": "67bffb6fe775bb4bf0860c57",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T11:33:14+00:00",
+      "collected_at": "2026-12-03T12:38:07.832366+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 46.08
+    },
+    {
+      "id": "120c5aec6b405253b65eb0e2",
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-03T10:54:19+00:00",
+      "collected_at": "2026-12-03T12:38:08.069809+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 44.33
+    },
+    {
+      "id": "fdaa93ed1e17b5a56dc5016d",
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-03T10:32:11+00:00",
+      "collected_at": "2026-12-03T12:38:08.070250+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.18
+    },
+    {
+      "id": "aa609dea6dd574999083d941",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T10:20:08+00:00",
+      "collected_at": "2026-12-03T12:38:07.832773+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.11
+    },
+    {
+      "id": "b7a8a70d4c4d534a172118f6",
+      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-03T09:29:48+00:00",
+      "collected_at": "2026-12-03T12:38:08.070675+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.78
+    },
+    {
+      "id": "11042af06057f33c1f49ee3b",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T09:08:34+00:00",
+      "collected_at": "2026-12-03T12:38:07.833189+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "cyber"
+      ],
+      "score": 46.64
+    },
+    {
+      "id": "2e8519797df0ac1790b40930",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T07:25:58+00:00",
+      "collected_at": "2026-12-03T12:38:07.833571+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.98
+    },
+    {
+      "id": "a50d1463fa671368d2b1fcc1",
+      "title": "IPV7 e AWS terão parceria para cibersegurança e IA no Brasil - TELETIME News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2SjFnX1pfdFpNR3R1UFpwX1JNd0JmYTR6YUlFOUJNWVMyRVh3SmlaNEZqVTZrMnJLazhySFRJODg3TmlMOXFVNUoteE40UllDVVV5N1o5NFlrdURuQTNqell6Z3lMMnc?oc=5",
+      "source": "TELETIME News",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-03T00:01:12+00:00",
+      "collected_at": "2026-12-03T12:38:08.570465+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 37.59
+    },
+    {
+      "id": "06e413555e0aceb6e5176d3d",
+      "title": "Acordo entre ABCIS e GSI cria canal governamental para cibersegurança hospitalar - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3owM2tOVXZZdllhQkJBT1lUV21wYWgzZDcyMWQyWHFvUktNZmI3UDJqckYzblZ2TGI2czVPVmdOYXE2NUo4V05vUmtCRGdyT2d3Sm5kS2dhSXdnVHBDU1RyYVFBMWE1TkVwUmg4MmxoUVd2QW1wd1ZTYm12WXRKcldyMjhRcmY0VzlEUTQtaWFQNXREREtPTWY4c1RpX1dSUjZMREtsckNjTUZxWkRyUg?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-02T23:35:05+00:00",
+      "collected_at": "2026-12-03T12:38:08.571334+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 37.42
+    },
+    {
+      "id": "a90ef6c5336e4ef9572251a5",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T22:32:39+00:00",
+      "collected_at": "2026-12-03T12:38:07.833961+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.02
+    },
+    {
+      "id": "d3fbe8ed5823401ce5b1ff37",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T21:06:22+00:00",
+      "collected_at": "2026-12-03T12:38:07.834340+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.96
+    },
+    {
+      "id": "66fb25e18f9768b4c117872e",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T20:57:23+00:00",
+      "collected_at": "2026-12-03T12:38:07.834707+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 38.4
+    },
+    {
+      "id": "93c8abf8721ee03aaa45ed3a",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T19:30:57+00:00",
+      "collected_at": "2026-12-03T12:38:07.835145+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 39.84
+    },
+    {
+      "id": "c701598258b6f3d68816078a",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T19:28:48+00:00",
+      "collected_at": "2026-12-03T12:38:07.835520+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 39.83
+    },
+    {
+      "id": "f88c3e09854bcfe6a27b58e2",
+      "title": "ISACA lança nova certificação em cibersegurança para profissionais em início de carreira, visando reduzir a lacuna entre o conhecimento teórico e a prontidão para o mercado de trabalho - Portal UAI",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeTdnbVAzX1BrZ3FZZFRWd3VuTnlyejNiN3ZTTFBvUGltUFdKNXhEV0FSQUpPVWpMVGM0cWZfZEN3emlrbUtIQzU0MlB4NnhTNnpyeFNQZzNpbHVudUxYUUVCZDhXZDJBbVhOQ3h3OUFQZXEtenhtS2lwYlFsbUVhcTluY2Y4MU9MREw2RFJ2SzFCLWswZmVZWGtTam1rSlg1aDg1cE9rZk1xbVZNcmJCeUQxVWhJbngtZmRjb0ZBRnFqWGs1SnZjVnpUSGx2aE1TTXdhTWVPN3FXckdheGZuUUN2d2NXeFBwZUVmTXV1NVNJRGp4T0ZZLWx1dlEyVFBiZ25fa2p4S1NqUQ?oc=5",
+      "source": "Portal UAI",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-02T18:39:00+00:00",
+      "collected_at": "2026-12-03T12:38:08.903381+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 35.51
+    },
+    {
+      "id": "1a7d6d3669221549fbab98d1",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T17:18:56+00:00",
+      "collected_at": "2026-12-03T12:38:07.835892+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.49
+    },
+    {
+      "id": "a7d277910307334206c38002",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-02T16:06:23+00:00",
+      "collected_at": "2026-12-03T12:38:07.836257+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.02
+    },
+    {
+      "id": "bd41fc91d94ea5a7c504990f",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "KrebsOnSecurity",
+      "feed": "KrebsOnSecurity",
+      "published_at": "2026-12-02T15:17:48+00:00",
+      "collected_at": "2026-12-03T12:38:08.005736+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.7
+    },
+    {
+      "id": "7af045d378696a172edaa339",
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-02T14:40:38+00:00",
+      "collected_at": "2026-12-03T12:38:08.071127+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.46
+    },
+    {
+      "id": "5973f6903b4fcdc28c540c26",
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "collected_at": "2026-12-03T12:38:08.072008+00:00",
+      "categories": [
+        "CISO"
+      ],
+      "tags": [
+        "ciso"
+      ],
+      "score": 37.7
+    },
     {
       "id": "c06f878723ef05922d0d51e5",
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
@@ -8855,386 +9218,6 @@
         "vulnerability"
       ],
       "score": 41.62
-    },
-    {
-      "id": "9a2058b7879ce48e61bd447d",
-      "title": "CISA Warns of Node2Shell Exploitation as Honeypots Log Attack Attempts",
-      "url": "https://www.securityweek.com/cisa-warns-of-node2shell-exploitation-as-honeypots-log-attack-attempts/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T08:37:24+00:00",
-      "collected_at": "2026-10-28T16:38:42.186123+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 43.38
-    },
-    {
-      "id": "002034383704dde4fa985bcf",
-      "title": "Japan's GMO urges customers to shut down PCs amid ransomware threat",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-gmo-urges-customers-to-shut-down-pcs-amid-ransomware-threat/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T23:35:51+00:00",
-      "collected_at": "2026-10-28T16:38:41.787217+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware",
-        "threat"
-      ],
-      "score": 41.37
-    },
-    {
-      "id": "71e3f5ec9189acd9a4f1119c",
-      "title": "UNM Health ransomware attack disrupts patient care, surgeries",
-      "url": "https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T22:07:34+00:00",
-      "collected_at": "2026-10-28T16:38:41.788500+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 39.3
-    },
-    {
-      "id": "31b6c7acb506893504f0a0bb",
-      "title": "Hackers hijack Convertr analytics script to steal payment card data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-convertr-analytics-script-to-steal-payment-card-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T20:57:25+00:00",
-      "collected_at": "2026-10-28T16:38:41.789147+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ics"
-      ],
-      "score": 36.84
-    },
-    {
-      "id": "ce7aec241f51901e654e2415",
-      "title": "Cybersecurity Industrial: por que a conexão de fábricas aumentou o risco de ataques - Portal ERP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYV9GbGJpSTdNb0VIbWl6eEZWM2daSHltak9lZE80TEVlZFJSU3MyUldXVjZybjZHbEVTbUdZNEdTY1pQUC1nVmdRVmFuOThON1V0Y2ZGUXFPVVhBUlo0N2QwSVhoUmtGelhubFB4RmtRWFJWTGVXclViNUdwM3dZNzNfOElGVmxjVlVQTGcxQWZWY2NSSTVTZGlGLTVnREJMbTdMOXBxZ1BHNjR5SGVES2NwTkh6dw?oc=5",
-      "source": "Portal ERP",
-      "feed": "Google News — GRC",
-      "published_at": "2026-10-27T19:44:11+00:00",
-      "collected_at": "2026-10-28T16:38:43.141771+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ataque",
-        "cyber",
-        "risco"
-      ],
-      "score": 43.87
-    },
-    {
-      "id": "444bba41ce01f66248aa47e7",
-      "title": "Warp discloses breach exposing AI agent logs, user telemetry data",
-      "url": "https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T16:15:39+00:00",
-      "collected_at": "2026-10-28T16:38:41.790396+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 37.02
-    },
-    {
-      "id": "d2e75d3729499e4c9658e9d8",
-      "title": "Tailscale Rushes Patches After Uncoordinated Disclosure of ‘Tailworm’ Flaws",
-      "url": "https://www.securityweek.com/tailscale-rushes-patches-after-uncoordinated-disclosure-of-tailworm-flaws/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T15:26:12+00:00",
-      "collected_at": "2026-10-27T15:53:41.279270+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.82
-    },
-    {
-      "id": "70ba3ce348971e3362d98b1a",
-      "title": "Tailscale warns of SSH flaws allowing root privilege escalation",
-      "url": "https://www.bleepingcomputer.com/news/security/tailscale-warns-of-serious-ssh-flaws-allowing-root-privilege-escalation/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T14:09:46+00:00",
-      "collected_at": "2026-10-27T15:53:40.902037+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.33
-    },
-    {
-      "id": "04c1428e267f58a812060e28",
-      "title": "The Huntress Tragic Quadrant: Ranking Threats Hitting Businesses Hardest",
-      "url": "https://www.bleepingcomputer.com/news/security/the-huntress-tragic-quadrant-ranking-threats-hitting-businesses-hardest/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T14:01:11+00:00",
-      "collected_at": "2026-10-27T15:53:40.902532+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "threat"
-      ],
-      "score": 43.77
-    },
-    {
-      "id": "7c3feab248975d525c35b9c5",
-      "title": "Vendor Key Leak Puts Data of 238,000 Denver Health Plan Members at Risk",
-      "url": "https://www.securityweek.com/vendor-key-leak-puts-data-of-238000-denver-health-plan-members-at-risk/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T13:30:28+00:00",
-      "collected_at": "2026-10-27T15:53:41.279949+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "score": 43.57
-    },
-    {
-      "id": "ed924135f6e2d06b6b27030e",
-      "title": "HPE Patches Dozens of Critical Flaws in Networking Products",
-      "url": "https://www.securityweek.com/hpe-patches-dozens-of-critical-flaws-in-networking-products/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T13:13:58+00:00",
-      "collected_at": "2026-10-27T15:53:41.280483+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 43.96
-    },
-    {
-      "id": "db23fa2558434d7f2542e047",
-      "title": "Unexplained DreamHost Incident Prompts Email, FTP Password Resets",
-      "url": "https://www.securityweek.com/unexplained-dreamhost-incident-prompts-email-ftp-password-resets/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T12:02:06+00:00",
-      "collected_at": "2026-10-27T15:53:41.281025+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.5
-    },
-    {
-      "id": "43ed4e54a867cad3250f08da",
-      "title": "Design Tenets for Agent Identity Management Systems",
-      "url": "https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems",
-      "source": "NIST Cybersecurity Insights",
-      "feed": "NIST Cybersecurity Insights",
-      "published_at": "2026-10-27T12:00:00+00:00",
-      "collected_at": "2026-10-27T15:53:40.705180+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "identity"
-      ],
-      "score": 44.99
-    },
-    {
-      "id": "ddc0a516a31ed6c0065bacfd",
-      "title": "iOS, macOS 27.2 Patch 286 Bugs; Fix for Exploited Flaw Backported to iOS 18",
-      "url": "https://www.securityweek.com/ios-macos-27-2-patch-286-bugs-fix-for-exploited-flaw-backported-to-ios-18/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T11:49:57+00:00",
-      "collected_at": "2026-10-27T15:53:41.281550+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 44.92
-    },
-    {
-      "id": "813e09d2b6456194c6a02c9d",
-      "title": "Risks Spelled Out for Anthropic Investors Include Possible Harms From Runaway AI",
-      "url": "https://www.securityweek.com/risks-spelled-out-for-anthropic-investors-include-possible-harms-from-runaway-ai/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T10:44:20+00:00",
-      "collected_at": "2026-10-27T15:53:41.282191+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "score": 42.49
-    },
-    {
-      "id": "d08fb069fec5eef3b1eb7eba",
-      "title": "Apple backports CoreGraphics zero-day patches to older iPhones",
-      "url": "https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T10:36:12+00:00",
-      "collected_at": "2026-10-27T15:53:40.903008+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ics",
-        "zero-day"
-      ],
-      "score": 45.94
-    },
-    {
-      "id": "b1c6997d0211ff83ccd621bc",
-      "title": "This is Fine: What NetScaler Zero-Days Tell Us About the New Normal",
-      "url": "https://www.securityweek.com/this-is-fine-what-netscaler-zero-days-tell-us-about-the-new-normal/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T10:02:24+00:00",
-      "collected_at": "2026-10-27T15:53:41.282737+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 44.22
-    },
-    {
-      "id": "c91d3f89a27d4e6471094d0f",
-      "title": "Dead Popcorn Time Updater Put Millions of Computers at Risk of Takeover",
-      "url": "https://www.securityweek.com/dead-popcorn-time-updater-put-millions-of-computers-at-risk-of-takeover/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T09:44:50+00:00",
-      "collected_at": "2026-10-27T15:53:41.283357+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "score": 42.11
-    },
-    {
-      "id": "c6856c48795522d33d88c839",
-      "title": "Energy giant ENGIE discloses data breach affecting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/energy-giant-engie-discloses-data-breach-affecting-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T09:25:50+00:00",
-      "collected_at": "2026-10-27T15:53:40.903459+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 43.99
-    },
-    {
-      "id": "c36850b2ae9bb5e02c1eab20",
-      "title": "CISA confirms PHP2Shell vulnerabilities now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-php2shell-vulnerabilities-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-27T08:20:54+00:00",
-      "collected_at": "2026-10-27T15:53:40.903916+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 43.57
-    },
-    {
-      "id": "b006f69cf310f27625606c41",
-      "title": "Maritime Coalition Launches Free Vulnerability Database for Ship and Port Systems",
-      "url": "https://www.securityweek.com/maritime-coalition-launches-free-vulnerability-database-for-ship-and-port-systems/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T07:14:27+00:00",
-      "collected_at": "2026-10-27T15:53:41.283888+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "vulnerability"
-      ],
-      "score": 41.13
-    },
-    {
-      "id": "744f2ab6fb24267f9c97903f",
-      "title": "Cybersecurity Issue Forces a Major New Mexico Hospital to Divert Patients and Close Clinics",
-      "url": "https://www.securityweek.com/cybersecurity-issue-forces-a-major-new-mexico-hospital-to-divert-patients-and-close-clinics/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-27T01:30:00+00:00",
-      "collected_at": "2026-10-27T15:53:41.284419+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber",
-        "ics"
-      ],
-      "score": 40.4
-    },
-    {
-      "id": "4abc87e876a939f03088e601",
-      "title": "University of Copenhagen data breach exposes data of 525,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/university-of-copenhagen-data-breach-exposes-data-of-525-000-people/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-26T22:20:36+00:00",
-      "collected_at": "2026-10-27T15:53:40.904365+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 39.67
-    },
-    {
-      "id": "0dde6e96ac0bda07621584bd",
-      "title": "Former pentester used ARTEX AI to steal 8.2 million data records",
-      "url": "https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-26T21:08:28+00:00",
-      "collected_at": "2026-10-27T15:53:40.904822+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 35.71
     }
   ]
 }
