@@ -1,6 +1,382 @@
 {
-  "updated_at": "2026-12-03T12:38:09.143516+00:00",
+  "updated_at": "2026-12-04T19:04:42.666479+00:00",
   "items": [
+    {
+      "id": "d56deea1bc8cfca9f8af1987",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T18:09:49+00:00",
+      "collected_at": "2026-12-04T19:04:40.931446+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.64
+    },
+    {
+      "id": "58aecda40639eee36121803d",
+      "title": "Ransomware agêntico e automação de ataques com inteligência artificial desafiam a segurança corporativa - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRmRFbXZaMEFIVnhHTGtJb1doc1B5czdyMER0Zjc3ME9fMFlIa2JiR1BxckgtaHFtUE01VkRwaDFiX3ViRXZBUWxIR2x2UWlPTF83UlNzOUVwWnoxTy1hS0dRSE0tOGpkVUJvZ2tjYjdMYlg1a0NvYU1Genlvb3JWd1JnZGNSUk5kRVdNTEhKeFBWMmRhaUIweHUwdEpKLWV0UHF3TU05bzVubEduUHJxcTVrYU9xc2J1S1VvQTdEemNFQ3BhRElsWXNMS3F3SDA?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-04T17:50:04+00:00",
+      "collected_at": "2026-12-04T19:04:41.825022+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 45.52
+    },
+    {
+      "id": "ff4b9b144c82891e157a2150",
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T15:13:53+00:00",
+      "collected_at": "2026-12-04T19:04:41.280286+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 45.0
+    },
+    {
+      "id": "5982dc80c12db3ee3c06e4cc",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T15:00:10+00:00",
+      "collected_at": "2026-12-04T19:04:40.932015+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.42
+    },
+    {
+      "id": "9c576f4f8272cc065ac58a4c",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T14:15:23+00:00",
+      "collected_at": "2026-12-04T19:04:40.932566+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 42.62
+    },
+    {
+      "id": "e6f5057f2ba0e3cb2d30eed8",
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T13:18:36+00:00",
+      "collected_at": "2026-12-04T19:04:41.281003+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.76
+    },
+    {
+      "id": "f3378e0430fdd30615c85a53",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T13:05:24+00:00",
+      "collected_at": "2026-12-04T19:04:40.933091+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 44.17
+    },
+    {
+      "id": "9b5a45c9f1da3b20c9a70fcb",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T11:50:11+00:00",
+      "collected_at": "2026-12-04T19:04:41.281641+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.18
+    },
+    {
+      "id": "3ea4686362887096b9cb87b2",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T11:34:01+00:00",
+      "collected_at": "2026-12-04T19:04:41.282242+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "breach",
+        "risk"
+      ],
+      "score": 52.08
+    },
+    {
+      "id": "e2ee7c299b73f9bb9bdafc1b",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T10:51:24+00:00",
+      "collected_at": "2026-12-04T19:04:41.282852+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 44.8
+    },
+    {
+      "id": "bd4aaae062fa52c1e7d79750",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T10:50:25+00:00",
+      "collected_at": "2026-12-04T19:04:40.933626+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 45.3
+    },
+    {
+      "id": "b155e52d76d22cacfbca5358",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T10:42:06+00:00",
+      "collected_at": "2026-12-04T19:04:41.283453+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 43.24
+    },
+    {
+      "id": "1e5d74e08cff3ff01a73ff4a",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T09:44:22+00:00",
+      "collected_at": "2026-12-04T19:04:40.934157+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.37
+    },
+    {
+      "id": "d982130ad415505c3222bda4",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T08:54:17+00:00",
+      "collected_at": "2026-12-04T19:04:41.284066+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.04
+    },
+    {
+      "id": "8cbef40208687648b5d4533a",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T08:38:40+00:00",
+      "collected_at": "2026-12-04T19:04:40.934691+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.44
+    },
+    {
+      "id": "5a5c00f8c69f210b4cc7c22f",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-04T08:02:45+00:00",
+      "collected_at": "2026-12-04T19:04:41.284753+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 45.71
+    },
+    {
+      "id": "3a40d73acd708b09ca5b5cd5",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T07:37:14+00:00",
+      "collected_at": "2026-12-04T19:04:40.935214+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 43.54
+    },
+    {
+      "id": "ffc19a6f1ce954be76359581",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T01:08:48+00:00",
+      "collected_at": "2026-12-04T19:04:40.935749+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "cyber"
+      ],
+      "score": 41.03
+    },
+    {
+      "id": "1bf4e64b0c5087297bd6543d",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T22:14:03+00:00",
+      "collected_at": "2026-12-04T19:04:40.936283+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.89
+    },
+    {
+      "id": "731a6cd48c460e3f09864fe2",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T21:39:06+00:00",
+      "collected_at": "2026-12-04T19:04:40.936819+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber",
+        "soc"
+      ],
+      "score": 37.67
+    },
+    {
+      "id": "585bc32b42db2453c081c095",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T21:04:26+00:00",
+      "collected_at": "2026-12-04T19:04:40.937363+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.44
+    },
+    {
+      "id": "25689a3e47c16524e273651b",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-03T19:21:39+00:00",
+      "collected_at": "2026-12-04T19:04:40.937903+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.78
+    },
+    {
+      "id": "0938d256896d70dd58d56fdb",
+      "title": "Brasil lidera detecções de ataques sem marco legal de cibersegurança - Jornal de Brasília",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUHIyYWpaWldweS16a3g4VElVVkZNZWtqYk43cHJvcW1IR19iWjNJQjNmaTQzZk9aMGljVU15RGJlNlBpY2tPVjF0em5qLVZmNnU0V3JhVmNZMmI1eEZWRE1pSlZnQzRudkhNT3FQTHhOR1pJREVId0s1SzhJZEhEbUVzbzZGanlmUmJ5Yk11Qkd0THcyYW9qcDN2T2NzVmxIY1VlUGtDT0FaeG9MT3JBMmdDZVh4QmY0OWtER00zc3FBRkVja2psNnBsY005UQ?oc=5",
+      "source": "Jornal de Brasília",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-03T18:48:13+00:00",
+      "collected_at": "2026-12-04T19:04:41.828005+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ciber"
+      ],
+      "score": 34.56
+    },
+    {
+      "id": "a872ac7a17069f339400f191",
+      "title": "Vulnerabilidades e expansão econômica colocam o mercado corporativo brasileiro na mira do ransomware - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMXNwYldXVF9zZldSYVpnMXAwZThEb1VsMVJrTmdDMVV3UEdZajdUT2pFd0FoNjB4RWJWUjZraHdjalRFc1ZuTGtlRGJSb243eXp5Q0VhRXhGY2NKUmdrTzNHVGU0QjZBT0RJSHlvUEhJOXg2bnpKaVdIN05DM0dsZE4yOV9UNzlsMGhOYnFKX0ZwUGp5U01BZjRvTlpHX1Naa19SajF5eExsXzV1T2dMRGhLVUZKN0hTNVZiQWVsTVcxREVONHZNMDFnNA?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-03T12:50:05+00:00",
+      "collected_at": "2026-12-04T19:04:41.828727+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware",
+        "vulnerabilidade"
+      ],
+      "score": 34.24
+    },
     {
       "id": "c648e8932af287ae8c042e22",
       "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
@@ -8847,377 +9223,6 @@
         "zero-day"
       ],
       "score": 55.75
-    },
-    {
-      "id": "a64b23d916a278ece7f56d49",
-      "title": "Hackers Steal 2.6 Million Records From Sony’s Japanese ISP So-net",
-      "url": "https://www.securityweek.com/hackers-steal-2-6-million-records-from-sonys-japanese-isp-so-net/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T11:00:00+00:00",
-      "collected_at": "2026-10-29T16:56:39.804021+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.69
-    },
-    {
-      "id": "a48efb0495803767a33c91b6",
-      "title": "Cisco SD-WAN Zero-Day Exploitation Tied to Volt Typhoon’s ‘Silent Train’ Network",
-      "url": "https://www.securityweek.com/cisco-sd-wan-zero-day-exploitation-tied-to-volt-typhoons-silent-train-network/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T10:29:25+00:00",
-      "collected_at": "2026-10-29T16:56:39.804806+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 47.49
-    },
-    {
-      "id": "1cabfaa995f1bc640167c540",
-      "title": "Attackers Exploit Second Cisco Firewall VPN Zero-Day Since August",
-      "url": "https://www.securityweek.com/attackers-exploit-second-cisco-firewall-vpn-zero-day-since-august/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T09:47:10+00:00",
-      "collected_at": "2026-10-29T16:56:39.805550+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 47.22
-    },
-    {
-      "id": "622a85e99919765056551d91",
-      "title": "Cibersegurança preemptiva impulsionada por inteligência artificial redefine proteção corporativa contra ameaças digitais - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc2V3bThrSFZnN3d2Mnc1ZDE4VUhCRnAzV0FlaER1Q05pM1pWMm1fbzdyX212dnZhcXFSbHBWMXg0ZHppdW16czNNZDZFejc1UHpXbW5oYmk2V1Z4REJMUGUtTVg1MkNLNlN6dkU5aHQtaDhTdWZVQm1vVHdoTXdwT3h4eVFULUs2WEwxaE9OaktjNzhyOW5nazNIZWdIc0E4VFZTNDQ1RkxtWUh2bzRwOTJnU2E1VFRqZTZzMkdXRzhMRXJiTnpMT1o3aGpWOWlPUGxJZEVsX0xkOUtUZ1ZqaDVjWGhLQQ?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-10-29T01:00:13+00:00",
-      "collected_at": "2026-10-29T16:56:40.446380+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ameaca",
-        "ciber"
-      ],
-      "score": 37.8
-    },
-    {
-      "id": "762df6dd46804710228c448a",
-      "title": "Brasil investe apenas 6,4% do orçamento de TI em cibersegurança - ConvergenciaDigital",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0pvbnNVeGxLVnlYWXNwV1J1VHhobENyV19JN3EyLS1HMGRKaDJZcWM1bEJDNVg3ZlR4RHFmLTc2T1FLZkR5T29ONnM1eXpLRmZHT1hNSTVUV0dMZE1Fb2dYVjRkWlpMcWQ1blgycVJpT0ppVWxTdDdkZkx5MTR4cUFmSzNCS1RNQ3JJYTRCeFRkZ2ctdDNtb0hVcW02eVFMZF92NHdKb0w?oc=5",
-      "source": "ConvergenciaDigital",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-10-28T17:55:48+00:00",
-      "collected_at": "2026-10-29T16:56:40.444175+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "ciber",
-        "orcamento"
-      ],
-      "score": 42.05
-    },
-    {
-      "id": "97448f4a665b1f2c561845bd",
-      "title": "Sony ISP subsidiary data breach exposes 2.5 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/sony-isp-subsidiary-data-breach-exposes-25-million-customer-records/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T16:45:47+00:00",
-      "collected_at": "2026-10-29T16:56:39.425821+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 37.1
-    },
-    {
-      "id": "82f86f87d696acb8c5f997da",
-      "title": "Brasil deve investir R$ 127 bi em cibersegurança até 2029 - TELETIME News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DTnBPNnBEN3pLUHl2U2hxa3JMWnFKX0NyX1E1N2xReXlEalZXYU95bXk5SEczVXZDdnlEZEJ5VWthdmFjekJTREFaRjc2b2U3UHVraV9vOGQ3ektmVjRNZkNoZzVmNmdpTmFZbWxCTHdiaE55dHh3Skc4bUFBdw?oc=5",
-      "source": "TELETIME News",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-10-28T16:23:46+00:00",
-      "collected_at": "2026-10-28T16:38:42.760497+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 42.4
-    },
-    {
-      "id": "fade4896e083dcb7d6c6ba7b",
-      "title": "Volt Typhoon hides zero-day attacks using 'Silent Train' framework",
-      "url": "https://www.bleepingcomputer.com/news/security/volt-typhoon-hides-zero-day-attacks-using-silent-train-framework/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T16:00:00+00:00",
-      "collected_at": "2026-10-28T16:38:41.782710+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 46.25
-    },
-    {
-      "id": "fa9ccd1ba8bb968e64bfffab",
-      "title": "Ukrainian Hive and Nefilim Ransomware Affiliate Gets 70 Months in US Prison",
-      "url": "https://www.securityweek.com/ukrainian-hive-and-nefilim-ransomware-affiliate-gets-70-months-in-us-prison/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T15:05:06+00:00",
-      "collected_at": "2026-10-28T16:38:42.179573+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 45.89
-    },
-    {
-      "id": "3cd9e9ff52aa41fa8f662658",
-      "title": "Microsoft urges Entra ID admins to migrate users to passkeys",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-entra-id-admins-to-migrate-users-to-passkeys/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T14:48:32+00:00",
-      "collected_at": "2026-10-28T16:38:41.783369+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.29
-    },
-    {
-      "id": "53d189c0586b3deef3af08ef",
-      "title": "InfraTrust report warns of exploited flaws in critical network infrastructure",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-report-warns-of-exploited-flaws-in-critical-network-infrastructure/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T14:00:00+00:00",
-      "collected_at": "2026-10-28T16:38:41.784037+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 47.47
-    },
-    {
-      "id": "e40d2be0d0349b3ac9a67872",
-      "title": "Upwind Security Raises $400 Million at $3.8 Billion Valuation",
-      "url": "https://www.securityweek.com/upwind-security-raises-400-million-at-3-8-billion-valuation/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T13:56:50+00:00",
-      "collected_at": "2026-10-28T16:38:42.180322+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.95
-    },
-    {
-      "id": "c101ce41e6767eacdf16b5c8",
-      "title": "Even after PHP2Shell, blast radius matters more than a CVSS score",
-      "url": "https://www.bleepingcomputer.com/news/security/even-after-php2shell-blast-radius-matters-more-than-a-cvss-score/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T13:50:59+00:00",
-      "collected_at": "2026-10-28T16:38:41.784693+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.91
-    },
-    {
-      "id": "22ebcdf2f0e08e3762b36f62",
-      "title": "Chrome and Firefox Updates Patch Over 200 Vulnerabilities",
-      "url": "https://www.securityweek.com/chrome-and-firefox-updates-patch-over-200-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T13:39:35+00:00",
-      "collected_at": "2026-10-28T16:38:42.181035+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.84
-    },
-    {
-      "id": "477a94acb93f7bffa25fa9af",
-      "title": "TLS Flaws Found in GoAhead Web Server Used in Hundreds of Millions of Devices",
-      "url": "https://www.securityweek.com/tls-flaws-found-in-goahead-web-server-used-in-hundreds-of-millions-of-devices/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T13:10:34+00:00",
-      "collected_at": "2026-10-28T16:38:42.181763+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.65
-    },
-    {
-      "id": "7384c9a638e7f8585d9e5106",
-      "title": "Empresa brasileira vai participar de competição de cibersegurança organizada pelo Exército do Equador - VEJA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVJtTUlQQmxuQVhXNU9tRUFmMVotbUFDZEV1Mno5cmhBc2tKRDQ4MnpZa0REbGFXanRLT3UxY3VBXzRzdER4cEV0U1F2Ti1kM2QzSmYxbml0dklHTFRBTUoyV1R1eGpMdDBkU0pDWnA0NDlsYmQ0NExZX2Fid2JpLWRyX1FlLWFLdGJLR2tSMlpCSnVhR0RqQ1RVOHc2cnlJSGI1Rnl0bUlxUGt4TkdJa29raGxkbE1MZmdqMFZoUlZVTXNiTWhrZWtSenVCenpm?oc=5",
-      "source": "VEJA",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-10-28T12:30:44+00:00",
-      "collected_at": "2026-10-28T16:38:42.761205+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 40.89
-    },
-    {
-      "id": "0361f3e448c4ee60fe7dfeab",
-      "title": "Hackers now scanning systems for recently-patched Oracle flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T12:19:57+00:00",
-      "collected_at": "2026-10-28T16:38:41.785310+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.32
-    },
-    {
-      "id": "4ec06df9966613a96dd66c66",
-      "title": "China-Linked Hackers Exploit PHP2Shell to Root Firewalls",
-      "url": "https://www.securityweek.com/china-linked-hackers-exploit-php2shell-to-root-firewalls/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T12:00:59+00:00",
-      "collected_at": "2026-10-28T16:38:42.182457+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 44.7
-    },
-    {
-      "id": "9bfe23ac6d59524fcf319ec1",
-      "title": "Long-Hidden Flaws Patched in EPICS Research Facility Control Software",
-      "url": "https://www.securityweek.com/long-hidden-flaws-patched-in-epics-research-facility-control-software/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T10:48:00+00:00",
-      "collected_at": "2026-10-28T16:38:42.183177+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ics"
-      ],
-      "score": 42.23
-    },
-    {
-      "id": "4f1a514d67e52e36f91a5750",
-      "title": "CISA warns of hackers now exploiting critical Node2Shell flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-now-exploiting-critical-node2shell-flaw/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T10:46:23+00:00",
-      "collected_at": "2026-10-28T16:38:41.785947+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 46.22
-    },
-    {
-      "id": "1ae19a85e855799cbe72f677",
-      "title": "Nobody Trusts the Security Questionnaire. We Rely on It Anyway.",
-      "url": "https://www.securityweek.com/nobody-trusts-the-security-questionnaire-we-rely-on-it-anyway/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T10:30:00+00:00",
-      "collected_at": "2026-10-28T16:38:42.183892+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.61
-    },
-    {
-      "id": "15b1831ca855175e5c4411e8",
-      "title": "Secrets Management Firm Infisical Valued at $600 Million After $40 Million Raise",
-      "url": "https://www.securityweek.com/secrets-management-firm-infisical-valued-at-600-million-after-40-million-raise/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T09:48:24+00:00",
-      "collected_at": "2026-10-28T16:38:42.184589+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.34
-    },
-    {
-      "id": "2a31a627e0e69442f894d55d",
-      "title": "Nefilim and Hive ransomware affiliate gets 70 months in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/nefilim-and-hive-ransomware-affiliate-gets-70-months-in-prison/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-28T09:43:15+00:00",
-      "collected_at": "2026-10-28T16:38:41.786570+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 43.81
-    },
-    {
-      "id": "b5311ac2dec2c4738a60082a",
-      "title": "Hackers Start Probing Fresh Oracle EBS Vulnerability",
-      "url": "https://www.securityweek.com/hackers-start-probing-fresh-oracle-ebs-vulnerability/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-28T09:14:23+00:00",
-      "collected_at": "2026-10-28T16:38:42.185385+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "vulnerability"
-      ],
-      "score": 41.62
     }
   ]
 }
