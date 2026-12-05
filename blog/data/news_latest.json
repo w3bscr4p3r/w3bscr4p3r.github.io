@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T19:04:42.666479+00:00",
+  "generated_at": "2026-12-05T18:47:47.406770+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 24,
+  "new_count": 6,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -27,7 +27,7 @@
     {
       "name": "KrebsOnSecurity",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "SecurityWeek",
@@ -37,20 +37,36 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 7
+      "items": 8
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "name": "Google News — CISO",
       "status": "ok",
-      "items": 0
+      "items": 1
     }
   ],
   "items": [
+    {
+      "id": "f8a4e559b426e32287b960cd",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T15:05:15+00:00",
+      "collected_at": "2026-12-05T18:47:45.864801+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.06
+    },
     {
       "id": "3ea4686362887096b9cb87b2",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
@@ -58,7 +74,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T11:34:01+00:00",
-      "collected_at": "2026-12-04T19:04:41.282242+00:00",
+      "collected_at": "2026-12-05T18:47:46.086779+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -67,7 +83,53 @@
         "breach",
         "risk"
       ],
-      "score": 52.08
+      "score": 42.86
+    },
+    {
+      "id": "7d924b870912e1208d674f43",
+      "title": "GOUVEIA: The Rock Cybersecurity acreditada pela ECSO como entidade emissora oficial do selo europeu “Cybersecurity Made in Europe” - SAPO",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkRKR0EzUmpvSEdmd24xMWI5Mk5BZ3hwQWVlaUZaZzRjaW1tdlFfNHYzbk5CMzdrRl9EaGZ6YV9MMnFxR0tFSURySEdtbzRXb1h2a3dSZVdadW15R0dKN3lFX1I0V2FPUDJsTTN5WmFEOGc5aVdoTG1WZGRrb19FMGVQQXhwek5sZElCREROcW9lT0kyMVFCNjVIdWJaM3hQeGFpYjVUMkdxVC1pRGdiVG5JMVA4X2FCb3B1dThpbDVsVFNva2hNZkVDMjRIR0l4WktVUmlfTEtCSXVvd2ZxVUZneWZ5LWF0RVIzX2lGYlotSG1DaEYzSHVhaFlZajRpUVRwbFRR?oc=5",
+      "source": "SAPO",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-05T15:36:00+00:00",
+      "collected_at": "2026-12-05T18:47:46.987766+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.26
+    },
+    {
+      "id": "9e3ef0876c9272f12863e818",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T14:10:19+00:00",
+      "collected_at": "2026-12-05T18:47:45.865237+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.2
+    },
+    {
+      "id": "44e1292c7eea37dbc6e8f865",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T19:18:19+00:00",
+      "collected_at": "2026-12-05T18:47:45.866013+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 39.36
     },
     {
       "id": "5a5c00f8c69f210b4cc7c22f",
@@ -76,7 +138,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T08:02:45+00:00",
-      "collected_at": "2026-12-04T19:04:41.284753+00:00",
+      "collected_at": "2026-12-05T18:47:46.088508+00:00",
       "categories": [
         "Cyber"
       ],
@@ -84,7 +146,23 @@
         "exploit",
         "zero-day"
       ],
-      "score": 45.71
+      "score": 36.49
+    },
+    {
+      "id": "bfed86037eafccc75acbbf8f",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T21:56:42+00:00",
+      "collected_at": "2026-12-05T18:47:45.865640+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 36.39
     },
     {
       "id": "58aecda40639eee36121803d",
@@ -93,7 +171,7 @@
       "source": "Brasil Inovador",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-04T17:50:04+00:00",
-      "collected_at": "2026-12-04T19:04:41.825022+00:00",
+      "collected_at": "2026-12-05T18:47:46.592231+00:00",
       "categories": [
         "Cyber"
       ],
@@ -101,7 +179,7 @@
         "ataque",
         "ransomware"
       ],
-      "score": 45.52
+      "score": 36.29
     },
     {
       "id": "bd4aaae062fa52c1e7d79750",
@@ -110,14 +188,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T10:50:25+00:00",
-      "collected_at": "2026-12-04T19:04:40.933626+00:00",
+      "collected_at": "2026-12-05T18:47:45.867889+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 45.3
+      "score": 36.07
     },
     {
       "id": "ff4b9b144c82891e157a2150",
@@ -126,14 +204,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T15:13:53+00:00",
-      "collected_at": "2026-12-04T19:04:41.280286+00:00",
+      "collected_at": "2026-12-05T18:47:46.085433+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 45.0
+      "score": 35.78
     },
     {
       "id": "e2ee7c299b73f9bb9bdafc1b",
@@ -142,7 +220,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T10:51:24+00:00",
-      "collected_at": "2026-12-04T19:04:41.282852+00:00",
+      "collected_at": "2026-12-05T18:47:46.087203+00:00",
       "categories": [
         "Cyber"
       ],
@@ -150,7 +228,7 @@
         "exploit",
         "vulnerability"
       ],
-      "score": 44.8
+      "score": 35.58
     },
     {
       "id": "f3378e0430fdd30615c85a53",
@@ -159,14 +237,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T13:05:24+00:00",
-      "collected_at": "2026-12-04T19:04:40.933091+00:00",
+      "collected_at": "2026-12-05T18:47:45.867514+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 44.17
+      "score": 34.95
     },
     {
       "id": "3a40d73acd708b09ca5b5cd5",
@@ -175,7 +253,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T07:37:14+00:00",
-      "collected_at": "2026-12-04T19:04:40.935214+00:00",
+      "collected_at": "2026-12-05T18:47:45.868985+00:00",
       "categories": [
         "Cyber"
       ],
@@ -183,7 +261,23 @@
         "exploit",
         "vulnerability"
       ],
-      "score": 43.54
+      "score": 34.32
+    },
+    {
+      "id": "1120919d7ba00a779ac8a590",
+      "title": "WatchGuard Red Cell divulga previsões de cibersegurança para 2027 - TI INSIDE Online",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazlwUTFJY0ZWZXpxeHRQUTVza1pOclVmUmQ4RGpBUEZtNXlnNmJJa3ZPMkUwSFFTV1FnM21waFQ3UGZtLVpVOTdDSGZJVDdDTDBGUGFKYW1zQm5PUGR0N2hlSWRlTlhEbjAzbm9IM2M4VlhxLVl3RHFCQ285aE9yZlp1b1NLVXBha2VEV3hvQUZzMWJ1X3h1TW9DM2VVWVY1LWxn?oc=5",
+      "source": "TI INSIDE Online",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-04T21:31:30+00:00",
+      "collected_at": "2026-12-05T18:47:47.404256+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 34.23
     },
     {
       "id": "b155e52d76d22cacfbca5358",
@@ -192,14 +286,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T10:42:06+00:00",
-      "collected_at": "2026-12-04T19:04:41.283453+00:00",
+      "collected_at": "2026-12-05T18:47:46.087665+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ransomware"
       ],
-      "score": 43.24
+      "score": 34.02
     },
     {
       "id": "d56deea1bc8cfca9f8af1987",
@@ -208,12 +302,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T18:09:49+00:00",
-      "collected_at": "2026-12-04T19:04:40.931446+00:00",
+      "collected_at": "2026-12-05T18:47:45.866381+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 42.64
+      "score": 33.42
     },
     {
       "id": "9c576f4f8272cc065ac58a4c",
@@ -222,14 +316,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T14:15:23+00:00",
-      "collected_at": "2026-12-04T19:04:40.932566+00:00",
+      "collected_at": "2026-12-05T18:47:45.867131+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "malware"
       ],
-      "score": 42.62
+      "score": 33.4
     },
     {
       "id": "8cbef40208687648b5d4533a",
@@ -238,14 +332,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T08:38:40+00:00",
-      "collected_at": "2026-12-04T19:04:40.934691+00:00",
+      "collected_at": "2026-12-05T18:47:45.868623+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 42.44
+      "score": 33.22
     },
     {
       "id": "5982dc80c12db3ee3c06e4cc",
@@ -254,12 +348,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T15:00:10+00:00",
-      "collected_at": "2026-12-04T19:04:40.932015+00:00",
+      "collected_at": "2026-12-05T18:47:45.866766+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 41.42
+      "score": 32.19
     },
     {
       "id": "ffc19a6f1ce954be76359581",
@@ -268,7 +362,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T01:08:48+00:00",
-      "collected_at": "2026-12-04T19:04:40.935749+00:00",
+      "collected_at": "2026-12-05T18:47:45.869345+00:00",
       "categories": [
         "Cyber"
       ],
@@ -276,7 +370,7 @@
         "breach",
         "cyber"
       ],
-      "score": 41.03
+      "score": 31.8
     },
     {
       "id": "e6f5057f2ba0e3cb2d30eed8",
@@ -285,12 +379,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T13:18:36+00:00",
-      "collected_at": "2026-12-04T19:04:41.281003+00:00",
+      "collected_at": "2026-12-05T18:47:46.085905+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 40.76
+      "score": 31.53
     },
     {
       "id": "9b5a45c9f1da3b20c9a70fcb",
@@ -299,12 +393,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T11:50:11+00:00",
-      "collected_at": "2026-12-04T19:04:41.281641+00:00",
+      "collected_at": "2026-12-05T18:47:46.086344+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 40.18
+      "score": 30.96
     },
     {
       "id": "1e5d74e08cff3ff01a73ff4a",
@@ -313,12 +407,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T09:44:22+00:00",
-      "collected_at": "2026-12-04T19:04:40.934157+00:00",
+      "collected_at": "2026-12-05T18:47:45.868249+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 39.37
+      "score": 30.14
     },
     {
       "id": "d982130ad415505c3222bda4",
@@ -327,105 +421,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T08:54:17+00:00",
-      "collected_at": "2026-12-04T19:04:41.284066+00:00",
+      "collected_at": "2026-12-05T18:47:46.088090+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 39.04
-    },
-    {
-      "id": "731a6cd48c460e3f09864fe2",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-03T21:39:06+00:00",
-      "collected_at": "2026-12-04T19:04:40.936819+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber",
-        "soc"
-      ],
-      "score": 37.67
-    },
-    {
-      "id": "585bc32b42db2453c081c095",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-03T21:04:26+00:00",
-      "collected_at": "2026-12-04T19:04:40.937363+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 36.44
-    },
-    {
-      "id": "25689a3e47c16524e273651b",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-03T19:21:39+00:00",
-      "collected_at": "2026-12-04T19:04:40.937903+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 35.78
-    },
-    {
-      "id": "1bf4e64b0c5087297bd6543d",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-03T22:14:03+00:00",
-      "collected_at": "2026-12-04T19:04:40.936283+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 34.89
-    },
-    {
-      "id": "0938d256896d70dd58d56fdb",
-      "title": "Brasil lidera detecções de ataques sem marco legal de cibersegurança - Jornal de Brasília",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUHIyYWpaWldweS16a3g4VElVVkZNZWtqYk43cHJvcW1IR19iWjNJQjNmaTQzZk9aMGljVU15RGJlNlBpY2tPVjF0em5qLVZmNnU0V3JhVmNZMmI1eEZWRE1pSlZnQzRudkhNT3FQTHhOR1pJREVId0s1SzhJZEhEbUVzbzZGanlmUmJ5Yk11Qkd0THcyYW9qcDN2T2NzVmxIY1VlUGtDT0FaeG9MT3JBMmdDZVh4QmY0OWtER00zc3FBRkVja2psNnBsY005UQ?oc=5",
-      "source": "Jornal de Brasília",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-03T18:48:13+00:00",
-      "collected_at": "2026-12-04T19:04:41.828005+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 34.56
-    },
-    {
-      "id": "a872ac7a17069f339400f191",
-      "title": "Vulnerabilidades e expansão econômica colocam o mercado corporativo brasileiro na mira do ransomware - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMXNwYldXVF9zZldSYVpnMXAwZThEb1VsMVJrTmdDMVV3UEdZajdUT2pFd0FoNjB4RWJWUjZraHdjalRFc1ZuTGtlRGJSb243eXp5Q0VhRXhGY2NKUmdrTzNHVGU0QjZBT0RJSHlvUEhJOXg2bnpKaVdIN05DM0dsZE4yOV9UNzlsMGhOYnFKX0ZwUGp5U01BZjRvTlpHX1Naa19SajF5eExsXzV1T2dMRGhLVUZKN0hTNVZiQWVsTVcxREVONHZNMDFnNA?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-03T12:50:05+00:00",
-      "collected_at": "2026-12-04T19:04:41.828727+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware",
-        "vulnerabilidade"
-      ],
-      "score": 34.24
+      "score": 29.82
     }
   ]
 }

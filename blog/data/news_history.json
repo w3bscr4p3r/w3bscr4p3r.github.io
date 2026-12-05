@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-04T19:04:42.666479+00:00",
+  "updated_at": "2026-12-05T18:47:47.406770+00:00",
   "items": [
+    {
+      "id": "7d924b870912e1208d674f43",
+      "title": "GOUVEIA: The Rock Cybersecurity acreditada pela ECSO como entidade emissora oficial do selo europeu “Cybersecurity Made in Europe” - SAPO",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkRKR0EzUmpvSEdmd24xMWI5Mk5BZ3hwQWVlaUZaZzRjaW1tdlFfNHYzbk5CMzdrRl9EaGZ6YV9MMnFxR0tFSURySEdtbzRXb1h2a3dSZVdadW15R0dKN3lFX1I0V2FPUDJsTTN5WmFEOGc5aVdoTG1WZGRrb19FMGVQQXhwek5sZElCREROcW9lT0kyMVFCNjVIdWJaM3hQeGFpYjVUMkdxVC1pRGdiVG5JMVA4X2FCb3B1dThpbDVsVFNva2hNZkVDMjRIR0l4WktVUmlfTEtCSXVvd2ZxVUZneWZ5LWF0RVIzX2lGYlotSG1DaEYzSHVhaFlZajRpUVRwbFRR?oc=5",
+      "source": "SAPO",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-05T15:36:00+00:00",
+      "collected_at": "2026-12-05T18:47:46.987766+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.26
+    },
+    {
+      "id": "f8a4e559b426e32287b960cd",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T15:05:15+00:00",
+      "collected_at": "2026-12-05T18:47:45.864801+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.06
+    },
+    {
+      "id": "9e3ef0876c9272f12863e818",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T14:10:19+00:00",
+      "collected_at": "2026-12-05T18:47:45.865237+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.2
+    },
+    {
+      "id": "bfed86037eafccc75acbbf8f",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T21:56:42+00:00",
+      "collected_at": "2026-12-05T18:47:45.865640+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 36.39
+    },
+    {
+      "id": "1120919d7ba00a779ac8a590",
+      "title": "WatchGuard Red Cell divulga previsões de cibersegurança para 2027 - TI INSIDE Online",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazlwUTFJY0ZWZXpxeHRQUTVza1pOclVmUmQ4RGpBUEZtNXlnNmJJa3ZPMkUwSFFTV1FnM21waFQ3UGZtLVpVOTdDSGZJVDdDTDBGUGFKYW1zQm5PUGR0N2hlSWRlTlhEbjAzbm9IM2M4VlhxLVl3RHFCQ285aE9yZlp1b1NLVXBha2VEV3hvQUZzMWJ1X3h1TW9DM2VVWVY1LWxn?oc=5",
+      "source": "TI INSIDE Online",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-04T21:31:30+00:00",
+      "collected_at": "2026-12-05T18:47:47.404256+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 34.23
+    },
+    {
+      "id": "44e1292c7eea37dbc6e8f865",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-04T19:18:19+00:00",
+      "collected_at": "2026-12-05T18:47:45.866013+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 39.36
+    },
     {
       "id": "d56deea1bc8cfca9f8af1987",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -9130,99 +9224,6 @@
       ],
       "tags": [],
       "score": 41.85
-    },
-    {
-      "id": "316f58e8411c0cf6974d5077",
-      "title": "Adobe, Veeam, Juniper Networks Patch Critical Vulnerabilities",
-      "url": "https://www.securityweek.com/adobe-veeam-juniper-networks-patch-critical-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T13:42:52+00:00",
-      "collected_at": "2026-10-29T16:56:39.801771+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 43.74
-    },
-    {
-      "id": "a40590e6575b0f033ecc4050",
-      "title": "BAE Says No Data Extracted in Incident Hitting Bankruptcy Courts",
-      "url": "https://www.securityweek.com/bae-says-no-data-extracted-in-incident-hitting-bankruptcy-courts/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T13:26:49+00:00",
-      "collected_at": "2026-10-29T16:56:39.802509+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.64
-    },
-    {
-      "id": "f2abb56564393624e5a0bd01",
-      "title": "Brasil destina apenas 6,4% do orçamento de TI à cibersegurança - SINDPD",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJS0R3WTV3YXRlOHVSVk1xcmFlaFBGUy1Iak9ZYzdZQ3FNbmRuQ2NoNXFoNXlmbnFVeWloYjNaR0JrMVFkMDh2QWI2SDFjZG40Q0hHaEZReTJnaHZUVXpMUnBOZWtjQnczQjVaRQ?oc=5",
-      "source": "SINDPD",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-10-29T13:10:45+00:00",
-      "collected_at": "2026-10-29T16:56:40.444937+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "ciber",
-        "orcamento"
-      ],
-      "score": 49.54
-    },
-    {
-      "id": "16910995afa76eae9d4e11c1",
-      "title": "Over 41,000 DHS Employee Records Leaked Online",
-      "url": "https://www.securityweek.com/over-41000-dhs-employee-records-leaked-online/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T12:54:14+00:00",
-      "collected_at": "2026-10-29T16:56:39.803258+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.43
-    },
-    {
-      "id": "e5d199b54000c0ea1f56a53c",
-      "title": "Windows 11 KB5127936 update released with 41 changes and fixes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127936-update-released-with-41-changes-and-fixes/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-29T12:00:07+00:00",
-      "collected_at": "2026-10-29T16:56:39.422542+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.08
-    },
-    {
-      "id": "b0a8c06b798f6cf46ac1bc9f",
-      "title": "New Cisco firewall zero-day exploited to crash SSL VPN devices",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-29T11:10:13+00:00",
-      "collected_at": "2026-10-29T16:56:39.423603+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "cra",
-        "exploit",
-        "zero-day"
-      ],
-      "score": 55.75
     }
   ]
 }
