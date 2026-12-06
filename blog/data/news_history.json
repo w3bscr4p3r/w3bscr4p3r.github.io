@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-05T18:47:47.406770+00:00",
+  "updated_at": "2026-12-06T18:44:16.026659+00:00",
   "items": [
+    {
+      "id": "dc45ba9d8a69896f619ffc0b",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T18:36:49+00:00",
+      "collected_at": "2026-12-06T18:44:14.095162+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 44.45
+    },
+    {
+      "id": "267f9f0f5ed5e4244088688a",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T17:23:14+00:00",
+      "collected_at": "2026-12-06T18:44:14.095851+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.97
+    },
+    {
+      "id": "cc2682299948b326f4b5c358",
+      "title": "Ameaça à criptografia faz ações de cibersegurança dispararem nos EUA - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUJvZ0w2WWVoZGtQTzZFaGxqVklBWjZVV0J2VXRXeFpKRXVWWU9CclBVMl9aNHlwU1AxbHB6eWtwSnBCLXJ6eDVXM0hCejg0dU9saVdpaHFBUlpvbXhpemR2VFZaZXdMUGZRSlNWZVRBcmF5UGh4RXh2eHA2dDZHaWo2R1pUT0VDc1RscXp3Q0p3TzNxMTZYbUlBbHhzbXJtS2dwX3NlUHJGV0tYM2c4TGZzR2d6RjM1akxOejV3?oc=5",
+      "source": "CNN Brasil",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-06T15:58:53+00:00",
+      "collected_at": "2026-12-06T18:44:15.002938+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ameaca",
+        "ciber"
+      ],
+      "score": 42.93
+    },
+    {
+      "id": "91eef2c18e98a72516bb1a9d",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T15:13:25+00:00",
+      "collected_at": "2026-12-06T18:44:14.096530+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.13
+    },
+    {
+      "id": "8b48ad36138cf1ff6d874978",
+      "title": "Oakmont Group e UFCSPA testam automação de SOC 3.0 em cibersegurança - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1gwR0dHSG1XUXhMVXFFMDVwYUlDM01hOHdxUDBGOFBwVHRsS3NoOTAxX2c5ZTdQemVxTkd6UlEycndGbXlPOUFLQzFQQ2tqUzVJM1FmVTFVV1ZDTXFiZFVwY1lBdUhkeDJXMHpfX1p3Z21EdGJ3Tzk5TDVpenlkdUNPQ3B1THBMTm1YQWY1aUYxOHhrX3JVUVRIT2xTWEcz?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-06T06:35:08+00:00",
+      "collected_at": "2026-12-06T18:44:15.003652+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber",
+        "soc"
+      ],
+      "score": 39.27
+    },
+    {
+      "id": "073d31a75300db8aed77c0cf",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T20:33:30+00:00",
+      "collected_at": "2026-12-06T18:44:14.097201+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 37.87
+    },
+    {
+      "id": "8b1d55cd8a9ca80dc5ad9de1",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T19:29:11+00:00",
+      "collected_at": "2026-12-06T18:44:14.097903+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 33.96
+    },
+    {
+      "id": "b9285875b1c1d414a06f5abb",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-05T18:48:22+00:00",
+      "collected_at": "2026-12-06T18:44:14.419422+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "cyber",
+        "risk"
+      ],
+      "score": 43.69
+    },
     {
       "id": "7d924b870912e1208d674f43",
       "title": "GOUVEIA: The Rock Cybersecurity acreditada pela ECSO como entidade emissora oficial do selo europeu “Cybersecurity Made in Europe” - SAPO",
@@ -78,6 +208,22 @@
         "ciber"
       ],
       "score": 34.23
+    },
+    {
+      "id": "1f6191188d642b3441afd917",
+      "title": "WatchGuard Red Cell divulga previsões de cibersegurança para 2027 - TI INSIDE Online",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzNoek9QRVByWGpRbXY3ajBsanpJelFLeU54U0l3U1NaVEcxR3hZSlhKeHRSdktrSTJlRUFNYTZCQUkyTG9vblE0bGpWTlVkOWJDWDR4NDB4a3gwS1I0dmFHOGk4UUxHQjNLT0UyTEo4TEVfZ2xWZG1ENVBWZnZKTHphMS0wU2hhTzlwRXVUbGxWVWx4blhPY2xoWi1HYXhxb256bnVsSQ?oc=5",
+      "source": "TI INSIDE Online",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-04T21:31:30+00:00",
+      "collected_at": "2026-12-06T18:44:16.023079+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 24.92
     },
     {
       "id": "44e1292c7eea37dbc6e8f865",
@@ -9086,144 +9232,6 @@
         "malware"
       ],
       "score": 39.42
-    },
-    {
-      "id": "1626e32b16e19fc0bb88ba05",
-      "title": "When Risk Becomes Personal: What Security Leaders Can Learn From a Cancer Diagnosis",
-      "url": "https://www.securityweek.com/when-risk-becomes-personal-what-security-leaders-can-learn-from-a-cancer-diagnosis/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T16:30:00+00:00",
-      "collected_at": "2026-10-29T16:56:39.798746+00:00",
-      "categories": [
-        "CISO",
-        "GRC"
-      ],
-      "tags": [
-        "risk",
-        "security leader"
-      ],
-      "score": 52.83
-    },
-    {
-      "id": "938d79490d7fddb323a31697",
-      "title": "Chrome extensions with 13.4 million installs caught hijacking searches",
-      "url": "https://www.bleepingcomputer.com/news/security/chrome-extensions-with-134-million-installs-caught-hijacking-searches/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-29T16:10:31+00:00",
-      "collected_at": "2026-10-29T16:56:39.417243+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.7
-    },
-    {
-      "id": "92d66f0762612b8adb25d7b4",
-      "title": "Google Touts Powerful Cybersecurity Capabilities in Gemini 4 Carbon Model",
-      "url": "https://www.securityweek.com/google-says-gemini-4-carbon-leads-in-finding-exploiting-and-fixing-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T15:01:00+00:00",
-      "collected_at": "2026-10-29T16:56:39.799515+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 43.75
-    },
-    {
-      "id": "5791b715923439561533c799",
-      "title": "How Secure Are US Elections? Voting Machine Risks and the Growing Threat of AI",
-      "url": "https://www.securityweek.com/how-secure-are-us-elections-voting-machine-risks-and-the-growing-threat-of-ai/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T15:00:00+00:00",
-      "collected_at": "2026-10-29T16:56:39.800277+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "risk",
-        "threat"
-      ],
-      "score": 52.24
-    },
-    {
-      "id": "b84f6d4f8de584571549f05a",
-      "title": "Microsoft fixes Remote Desktop failures caused by recent Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-remote-desktop-failures-caused-by-recent-windows-updates/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-29T14:35:40+00:00",
-      "collected_at": "2026-10-29T16:56:39.418656+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.09
-    },
-    {
-      "id": "aabbb2b958a312da95020a68",
-      "title": "Cisco Open Sources Quarry to Catch AI Agent Attacks Hidden in Harmless Steps",
-      "url": "https://www.securityweek.com/cisco-open-sources-quarry-to-catch-ai-agent-attacks-hidden-in-harmless-steps/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-10-29T14:18:03+00:00",
-      "collected_at": "2026-10-29T16:56:39.801029+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.97
-    },
-    {
-      "id": "999abec6a93d89dca21cb8aa",
-      "title": "Rockwell Automation amplia ferramentas de cybersecurity para fabricantes de máquinas - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY2tobDhNV1lkZ1VGM1ljYjRyNkhLdFFlRkp1Z0RyVTVMdTg5dHpTOWZIR21POTc1UEMyUmlPNjVuLWkxRXI0a1B3WTlrWm5tQUQ0ZF95aW9yRnF3aVBvbW1RRlNja1V4VWxfcXhjWDJKdjNvdlpLS1d3OGpoRWlINWt3YmhkWktMOUVWMVhqNTVpMml4OE5DVXRpcFNRdWFHcUNKR1NrY3djRnV5eUhIekRsSUI1aGlpeDRicXJMNEFadkFpUC1iclBRSEFaU1pnd1M4YjNRbw?oc=5",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "feed": "Google News — GRC",
-      "published_at": "2026-10-29T14:09:00+00:00",
-      "collected_at": "2026-10-29T16:56:40.891679+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 41.41
-    },
-    {
-      "id": "721f180de38cbe2edd4d7866",
-      "title": "3 Ways AI Agents Already Operate in Your Browser",
-      "url": "https://www.bleepingcomputer.com/news/security/3-ways-ai-agents-already-operate-in-your-browser/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-29T14:00:10+00:00",
-      "collected_at": "2026-10-29T16:56:39.419951+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.86
-    },
-    {
-      "id": "b967d82b2c5e1d40a8c11cc7",
-      "title": "CISA warns of Fragnesia Linux flaw chained in PHP2Shell attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-10-29T13:59:48+00:00",
-      "collected_at": "2026-10-29T16:56:39.421262+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.85
     }
   ]
 }

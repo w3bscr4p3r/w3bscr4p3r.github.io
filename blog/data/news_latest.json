@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T18:47:47.406770+00:00",
+  "generated_at": "2026-12-06T18:44:16.026659+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 6,
+  "new_count": 9,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -32,17 +32,17 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 10
+      "items": 9
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 8
+      "items": 4
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "Google News — CISO",
@@ -52,20 +52,150 @@
   ],
   "items": [
     {
-      "id": "f8a4e559b426e32287b960cd",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "id": "91eef2c18e98a72516bb1a9d",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-05T15:05:15+00:00",
-      "collected_at": "2026-12-05T18:47:45.864801+00:00",
+      "published_at": "2026-12-06T15:13:25+00:00",
+      "collected_at": "2026-12-06T18:44:14.096530+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.06
+      "score": 45.13
+    },
+    {
+      "id": "dc45ba9d8a69896f619ffc0b",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T18:36:49+00:00",
+      "collected_at": "2026-12-06T18:44:14.095162+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 44.45
+    },
+    {
+      "id": "267f9f0f5ed5e4244088688a",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T17:23:14+00:00",
+      "collected_at": "2026-12-06T18:44:14.095851+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.97
+    },
+    {
+      "id": "b9285875b1c1d414a06f5abb",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-05T18:48:22+00:00",
+      "collected_at": "2026-12-06T18:44:14.419422+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "cyber",
+        "risk"
+      ],
+      "score": 43.69
+    },
+    {
+      "id": "cc2682299948b326f4b5c358",
+      "title": "Ameaça à criptografia faz ações de cibersegurança dispararem nos EUA - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUJvZ0w2WWVoZGtQTzZFaGxqVklBWjZVV0J2VXRXeFpKRXVWWU9CclBVMl9aNHlwU1AxbHB6eWtwSnBCLXJ6eDVXM0hCejg0dU9saVdpaHFBUlpvbXhpemR2VFZaZXdMUGZRSlNWZVRBcmF5UGh4RXh2eHA2dDZHaWo2R1pUT0VDc1RscXp3Q0p3TzNxMTZYbUlBbHhzbXJtS2dwX3NlUHJGV0tYM2c4TGZzR2d6RjM1akxOejV3?oc=5",
+      "source": "CNN Brasil",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-06T15:58:53+00:00",
+      "collected_at": "2026-12-06T18:44:15.002938+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ameaca",
+        "ciber"
+      ],
+      "score": 42.93
+    },
+    {
+      "id": "8b48ad36138cf1ff6d874978",
+      "title": "Oakmont Group e UFCSPA testam automação de SOC 3.0 em cibersegurança - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1gwR0dHSG1XUXhMVXFFMDVwYUlDM01hOHdxUDBGOFBwVHRsS3NoOTAxX2c5ZTdQemVxTkd6UlEycndGbXlPOUFLQzFQQ2tqUzVJM1FmVTFVV1ZDTXFiZFVwY1lBdUhkeDJXMHpfX1p3Z21EdGJ3Tzk5TDVpenlkdUNPQ3B1THBMTm1YQWY1aUYxOHhrX3JVUVRIT2xTWEcz?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-06T06:35:08+00:00",
+      "collected_at": "2026-12-06T18:44:15.003652+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber",
+        "soc"
+      ],
+      "score": 39.27
+    },
+    {
+      "id": "073d31a75300db8aed77c0cf",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T20:33:30+00:00",
+      "collected_at": "2026-12-06T18:44:14.097201+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 37.87
+    },
+    {
+      "id": "f8a4e559b426e32287b960cd",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T15:05:15+00:00",
+      "collected_at": "2026-12-06T18:44:14.098558+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 35.75
+    },
+    {
+      "id": "8b1d55cd8a9ca80dc5ad9de1",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-05T19:29:11+00:00",
+      "collected_at": "2026-12-06T18:44:14.097903+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 33.96
     },
     {
       "id": "3ea4686362887096b9cb87b2",
@@ -74,7 +204,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T11:34:01+00:00",
-      "collected_at": "2026-12-05T18:47:46.086779+00:00",
+      "collected_at": "2026-12-06T18:44:14.422451+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -83,7 +213,7 @@
         "breach",
         "risk"
       ],
-      "score": 42.86
+      "score": 33.54
     },
     {
       "id": "7d924b870912e1208d674f43",
@@ -92,14 +222,14 @@
       "source": "SAPO",
       "feed": "Google News — GRC",
       "published_at": "2026-12-05T15:36:00+00:00",
-      "collected_at": "2026-12-05T18:47:46.987766+00:00",
+      "collected_at": "2026-12-06T18:44:15.399331+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 41.26
+      "score": 31.95
     },
     {
       "id": "9e3ef0876c9272f12863e818",
@@ -108,12 +238,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-05T14:10:19+00:00",
-      "collected_at": "2026-12-05T18:47:45.865237+00:00",
+      "collected_at": "2026-12-06T18:44:14.099228+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 41.2
+      "score": 31.89
     },
     {
       "id": "44e1292c7eea37dbc6e8f865",
@@ -122,14 +252,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T19:18:19+00:00",
-      "collected_at": "2026-12-05T18:47:45.866013+00:00",
+      "collected_at": "2026-12-06T18:44:14.100551+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 39.36
+      "score": 30.05
     },
     {
       "id": "5a5c00f8c69f210b4cc7c22f",
@@ -138,7 +268,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T08:02:45+00:00",
-      "collected_at": "2026-12-05T18:47:46.088508+00:00",
+      "collected_at": "2026-12-06T18:44:14.425360+00:00",
       "categories": [
         "Cyber"
       ],
@@ -146,7 +276,7 @@
         "exploit",
         "zero-day"
       ],
-      "score": 36.49
+      "score": 27.18
     },
     {
       "id": "bfed86037eafccc75acbbf8f",
@@ -155,14 +285,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T21:56:42+00:00",
-      "collected_at": "2026-12-05T18:47:45.865640+00:00",
+      "collected_at": "2026-12-06T18:44:14.099901+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "malware"
       ],
-      "score": 36.39
+      "score": 27.08
     },
     {
       "id": "58aecda40639eee36121803d",
@@ -171,7 +301,7 @@
       "source": "Brasil Inovador",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-04T17:50:04+00:00",
-      "collected_at": "2026-12-05T18:47:46.592231+00:00",
+      "collected_at": "2026-12-06T18:44:15.006349+00:00",
       "categories": [
         "Cyber"
       ],
@@ -179,7 +309,7 @@
         "ataque",
         "ransomware"
       ],
-      "score": 36.29
+      "score": 26.98
     },
     {
       "id": "bd4aaae062fa52c1e7d79750",
@@ -188,14 +318,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T10:50:25+00:00",
-      "collected_at": "2026-12-05T18:47:45.867889+00:00",
+      "collected_at": "2026-12-06T18:44:14.103764+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 36.07
+      "score": 26.76
     },
     {
       "id": "ff4b9b144c82891e157a2150",
@@ -204,14 +334,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T15:13:53+00:00",
-      "collected_at": "2026-12-05T18:47:46.085433+00:00",
+      "collected_at": "2026-12-06T18:44:14.420225+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 35.78
+      "score": 26.47
     },
     {
       "id": "e2ee7c299b73f9bb9bdafc1b",
@@ -220,7 +350,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T10:51:24+00:00",
-      "collected_at": "2026-12-05T18:47:46.087203+00:00",
+      "collected_at": "2026-12-06T18:44:14.423192+00:00",
       "categories": [
         "Cyber"
       ],
@@ -228,7 +358,7 @@
         "exploit",
         "vulnerability"
       ],
-      "score": 35.58
+      "score": 26.27
     },
     {
       "id": "f3378e0430fdd30615c85a53",
@@ -237,47 +367,30 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T13:05:24+00:00",
-      "collected_at": "2026-12-05T18:47:45.867514+00:00",
+      "collected_at": "2026-12-06T18:44:14.103134+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 34.95
+      "score": 25.64
     },
     {
-      "id": "3a40d73acd708b09ca5b5cd5",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T07:37:14+00:00",
-      "collected_at": "2026-12-05T18:47:45.868985+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 34.32
-    },
-    {
-      "id": "1120919d7ba00a779ac8a590",
+      "id": "1f6191188d642b3441afd917",
       "title": "WatchGuard Red Cell divulga previsões de cibersegurança para 2027 - TI INSIDE Online",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNazlwUTFJY0ZWZXpxeHRQUTVza1pOclVmUmQ4RGpBUEZtNXlnNmJJa3ZPMkUwSFFTV1FnM21waFQ3UGZtLVpVOTdDSGZJVDdDTDBGUGFKYW1zQm5PUGR0N2hlSWRlTlhEbjAzbm9IM2M4VlhxLVl3RHFCQ285aE9yZlp1b1NLVXBha2VEV3hvQUZzMWJ1X3h1TW9DM2VVWVY1LWxn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzNoek9QRVByWGpRbXY3ajBsanpJelFLeU54U0l3U1NaVEcxR3hZSlhKeHRSdktrSTJlRUFNYTZCQUkyTG9vblE0bGpWTlVkOWJDWDR4NDB4a3gwS1I0dmFHOGk4UUxHQjNLT0UyTEo4TEVfZ2xWZG1ENVBWZnZKTHphMS0wU2hhTzlwRXVUbGxWVWx4blhPY2xoWi1HYXhxb256bnVsSQ?oc=5",
       "source": "TI INSIDE Online",
       "feed": "Google News — CISO",
       "published_at": "2026-12-04T21:31:30+00:00",
-      "collected_at": "2026-12-05T18:47:47.404256+00:00",
+      "collected_at": "2026-12-06T18:44:16.023079+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber"
       ],
-      "score": 34.23
+      "score": 24.92
     },
     {
       "id": "b155e52d76d22cacfbca5358",
@@ -286,14 +399,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-04T10:42:06+00:00",
-      "collected_at": "2026-12-05T18:47:46.087665+00:00",
+      "collected_at": "2026-12-06T18:44:14.423920+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ransomware"
       ],
-      "score": 34.02
+      "score": 24.71
     },
     {
       "id": "d56deea1bc8cfca9f8af1987",
@@ -302,12 +415,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T18:09:49+00:00",
-      "collected_at": "2026-12-05T18:47:45.866381+00:00",
+      "collected_at": "2026-12-06T18:44:14.101216+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 33.42
+      "score": 24.11
     },
     {
       "id": "9c576f4f8272cc065ac58a4c",
@@ -316,117 +429,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-04T14:15:23+00:00",
-      "collected_at": "2026-12-05T18:47:45.867131+00:00",
+      "collected_at": "2026-12-06T18:44:14.102491+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "malware"
       ],
-      "score": 33.4
-    },
-    {
-      "id": "8cbef40208687648b5d4533a",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T08:38:40+00:00",
-      "collected_at": "2026-12-05T18:47:45.868623+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 33.22
-    },
-    {
-      "id": "5982dc80c12db3ee3c06e4cc",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T15:00:10+00:00",
-      "collected_at": "2026-12-05T18:47:45.866766+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 32.19
-    },
-    {
-      "id": "ffc19a6f1ce954be76359581",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T01:08:48+00:00",
-      "collected_at": "2026-12-05T18:47:45.869345+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach",
-        "cyber"
-      ],
-      "score": 31.8
-    },
-    {
-      "id": "e6f5057f2ba0e3cb2d30eed8",
-      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T13:18:36+00:00",
-      "collected_at": "2026-12-05T18:47:46.085905+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 31.53
-    },
-    {
-      "id": "9b5a45c9f1da3b20c9a70fcb",
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T11:50:11+00:00",
-      "collected_at": "2026-12-05T18:47:46.086344+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 30.96
-    },
-    {
-      "id": "1e5d74e08cff3ff01a73ff4a",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T09:44:22+00:00",
-      "collected_at": "2026-12-05T18:47:45.868249+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 30.14
-    },
-    {
-      "id": "d982130ad415505c3222bda4",
-      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T08:54:17+00:00",
-      "collected_at": "2026-12-05T18:47:46.088090+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 29.82
+      "score": 24.09
     }
   ]
 }
