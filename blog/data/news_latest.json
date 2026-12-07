@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T18:44:16.026659+00:00",
+  "generated_at": "2026-12-07T23:50:04.080136+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 9,
+  "new_count": 21,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -42,15 +42,343 @@
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News — CISO",
       "status": "ok",
-      "items": 1
+      "items": 0
     }
   ],
   "items": [
+    {
+      "id": "a8fcedfacebf128d91c0e5cd",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T22:15:18+00:00",
+      "collected_at": "2026-12-07T23:50:02.488726+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "exploit"
+      ],
+      "score": 49.39
+    },
+    {
+      "id": "1bd56ef2d091abfdae8fbcf5",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T18:25:28+00:00",
+      "collected_at": "2026-12-07T23:50:02.489512+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 44.4
+    },
+    {
+      "id": "01d3f6e5698223bc8fb2ea4f",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T08:30:41+00:00",
+      "collected_at": "2026-12-07T23:50:02.491784+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 44.04
+    },
+    {
+      "id": "481829b86e199db6ac304edd",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T07:48:45+00:00",
+      "collected_at": "2026-12-07T23:50:02.733759+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 43.77
+    },
+    {
+      "id": "51568ad14745f2f229707624",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T10:49:47+00:00",
+      "collected_at": "2026-12-07T23:50:02.732892+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 43.44
+    },
+    {
+      "id": "11258ecb78b24408a304243e",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T20:30:40+00:00",
+      "collected_at": "2026-12-07T23:50:02.489135+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.21
+    },
+    {
+      "id": "c32bf6b97771fc9f11af1c2e",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T11:03:36+00:00",
+      "collected_at": "2026-12-07T23:50:02.732475+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 43.03
+    },
+    {
+      "id": "ec926118774cf3295f72a731",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T22:32:02+00:00",
+      "collected_at": "2026-12-07T23:50:02.488312+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.49
+    },
+    {
+      "id": "53c1ac635f3b85dfdc447cf6",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T09:34:17+00:00",
+      "collected_at": "2026-12-07T23:50:02.491414+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 42.45
+    },
+    {
+      "id": "8fdf7c56a981102985770077",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T11:18:27+00:00",
+      "collected_at": "2026-12-07T23:50:02.491045+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.63
+    },
+    {
+      "id": "f7f7fa001474f3a268299b39",
+      "title": "ARX CYBER explica como medir a eficácia da cibersegurança - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYW1IOUlyTGpxek40Q0NTb2dJblBOdzIxZ243OEhaSEdyM0kzQVdEM2ZqQjB1UEJIMmpnd0xxc1JxamgzSmtsV1B4a2x3WEppVW9NWERTakZud1lZckpsb3RBUGVQb1l3MUpKVnZSQTJ1OS1kbVFpSktrdUVKLWpxVThvOU1hV1lfQzIyek5WMDhoZUhiZDROTjVKT2lrUHlwQlZHMk9UWDlYdHlxMjlhR002eUpfZVdTM1BQMHh5S0ptQXFE?oc=5",
+      "source": "O GLOBO",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-07T16:59:52+00:00",
+      "collected_at": "2026-12-07T23:50:03.280881+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber",
+        "cyber"
+      ],
+      "score": 41.34
+    },
+    {
+      "id": "78aa40e04094603106b6ea97",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T15:00:10+00:00",
+      "collected_at": "2026-12-07T23:50:02.489893+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.07
+    },
+    {
+      "id": "312c1084468e8f11af56d9a3",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T12:00:38+00:00",
+      "collected_at": "2026-12-07T23:50:02.732028+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.9
+    },
+    {
+      "id": "efa7449adfd9ac3aadb9c930",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T14:51:42+00:00",
+      "collected_at": "2026-12-07T23:50:02.490288+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.51
+    },
+    {
+      "id": "83956b45cc88a547fc168980",
+      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T14:26:42+00:00",
+      "collected_at": "2026-12-07T23:50:02.730679+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.35
+    },
+    {
+      "id": "4053e4e24a65b23d39b7911f",
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T13:25:47+00:00",
+      "collected_at": "2026-12-07T23:50:02.731149+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.95
+    },
+    {
+      "id": "15889b898b219535aab44db8",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T12:49:10+00:00",
+      "collected_at": "2026-12-07T23:50:02.731589+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.72
+    },
+    {
+      "id": "589ec3daa19d5dce0916973c",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-07T12:21:42+00:00",
+      "collected_at": "2026-12-07T23:50:02.490668+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.54
+    },
+    {
+      "id": "16712f8d66116eb82f242491",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-07T09:35:00+00:00",
+      "collected_at": "2026-12-07T23:50:02.733341+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.46
+    },
+    {
+      "id": "dfe1df6408740553756f068d",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T21:27:55+00:00",
+      "collected_at": "2026-12-07T23:50:02.492227+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 36.25
+    },
+    {
+      "id": "4e7f01f0c67fb19d6aa262f1",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-06T21:01:30+00:00",
+      "collected_at": "2026-12-07T23:50:02.492604+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 36.07
+    },
     {
       "id": "91eef2c18e98a72516bb1a9d",
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -58,14 +386,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-06T15:13:25+00:00",
-      "collected_at": "2026-12-06T18:44:14.096530+00:00",
+      "collected_at": "2026-12-07T23:50:02.493715+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.13
+      "score": 33.82
     },
     {
       "id": "dc45ba9d8a69896f619ffc0b",
@@ -74,30 +402,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-06T18:36:49+00:00",
-      "collected_at": "2026-12-06T18:44:14.095162+00:00",
+      "collected_at": "2026-12-07T23:50:02.492986+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 44.45
-    },
-    {
-      "id": "267f9f0f5ed5e4244088688a",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-06T17:23:14+00:00",
-      "collected_at": "2026-12-06T18:44:14.095851+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 43.97
+      "score": 33.14
     },
     {
       "id": "b9285875b1c1d414a06f5abb",
@@ -106,7 +418,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-05T18:48:22+00:00",
-      "collected_at": "2026-12-06T18:44:14.419422+00:00",
+      "collected_at": "2026-12-07T23:50:02.734218+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -115,328 +427,7 @@
         "cyber",
         "risk"
       ],
-      "score": 43.69
-    },
-    {
-      "id": "cc2682299948b326f4b5c358",
-      "title": "Ameaça à criptografia faz ações de cibersegurança dispararem nos EUA - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUJvZ0w2WWVoZGtQTzZFaGxqVklBWjZVV0J2VXRXeFpKRXVWWU9CclBVMl9aNHlwU1AxbHB6eWtwSnBCLXJ6eDVXM0hCejg0dU9saVdpaHFBUlpvbXhpemR2VFZaZXdMUGZRSlNWZVRBcmF5UGh4RXh2eHA2dDZHaWo2R1pUT0VDc1RscXp3Q0p3TzNxMTZYbUlBbHhzbXJtS2dwX3NlUHJGV0tYM2c4TGZzR2d6RjM1akxOejV3?oc=5",
-      "source": "CNN Brasil",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-06T15:58:53+00:00",
-      "collected_at": "2026-12-06T18:44:15.002938+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ameaca",
-        "ciber"
-      ],
-      "score": 42.93
-    },
-    {
-      "id": "8b48ad36138cf1ff6d874978",
-      "title": "Oakmont Group e UFCSPA testam automação de SOC 3.0 em cibersegurança - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1gwR0dHSG1XUXhMVXFFMDVwYUlDM01hOHdxUDBGOFBwVHRsS3NoOTAxX2c5ZTdQemVxTkd6UlEycndGbXlPOUFLQzFQQ2tqUzVJM1FmVTFVV1ZDTXFiZFVwY1lBdUhkeDJXMHpfX1p3Z21EdGJ3Tzk5TDVpenlkdUNPQ3B1THBMTm1YQWY1aUYxOHhrX3JVUVRIT2xTWEcz?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-06T06:35:08+00:00",
-      "collected_at": "2026-12-06T18:44:15.003652+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber",
-        "soc"
-      ],
-      "score": 39.27
-    },
-    {
-      "id": "073d31a75300db8aed77c0cf",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-05T20:33:30+00:00",
-      "collected_at": "2026-12-06T18:44:14.097201+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 37.87
-    },
-    {
-      "id": "f8a4e559b426e32287b960cd",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-05T15:05:15+00:00",
-      "collected_at": "2026-12-06T18:44:14.098558+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 35.75
-    },
-    {
-      "id": "8b1d55cd8a9ca80dc5ad9de1",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-05T19:29:11+00:00",
-      "collected_at": "2026-12-06T18:44:14.097903+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 33.96
-    },
-    {
-      "id": "3ea4686362887096b9cb87b2",
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T11:34:01+00:00",
-      "collected_at": "2026-12-06T18:44:14.422451+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "breach",
-        "risk"
-      ],
-      "score": 33.54
-    },
-    {
-      "id": "7d924b870912e1208d674f43",
-      "title": "GOUVEIA: The Rock Cybersecurity acreditada pela ECSO como entidade emissora oficial do selo europeu “Cybersecurity Made in Europe” - SAPO",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkRKR0EzUmpvSEdmd24xMWI5Mk5BZ3hwQWVlaUZaZzRjaW1tdlFfNHYzbk5CMzdrRl9EaGZ6YV9MMnFxR0tFSURySEdtbzRXb1h2a3dSZVdadW15R0dKN3lFX1I0V2FPUDJsTTN5WmFEOGc5aVdoTG1WZGRrb19FMGVQQXhwek5sZElCREROcW9lT0kyMVFCNjVIdWJaM3hQeGFpYjVUMkdxVC1pRGdiVG5JMVA4X2FCb3B1dThpbDVsVFNva2hNZkVDMjRIR0l4WktVUmlfTEtCSXVvd2ZxVUZneWZ5LWF0RVIzX2lGYlotSG1DaEYzSHVhaFlZajRpUVRwbFRR?oc=5",
-      "source": "SAPO",
-      "feed": "Google News — GRC",
-      "published_at": "2026-12-05T15:36:00+00:00",
-      "collected_at": "2026-12-06T18:44:15.399331+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 31.95
-    },
-    {
-      "id": "9e3ef0876c9272f12863e818",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-05T14:10:19+00:00",
-      "collected_at": "2026-12-06T18:44:14.099228+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 31.89
-    },
-    {
-      "id": "44e1292c7eea37dbc6e8f865",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T19:18:19+00:00",
-      "collected_at": "2026-12-06T18:44:14.100551+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 30.05
-    },
-    {
-      "id": "5a5c00f8c69f210b4cc7c22f",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T08:02:45+00:00",
-      "collected_at": "2026-12-06T18:44:14.425360+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 27.18
-    },
-    {
-      "id": "bfed86037eafccc75acbbf8f",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T21:56:42+00:00",
-      "collected_at": "2026-12-06T18:44:14.099901+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 27.08
-    },
-    {
-      "id": "58aecda40639eee36121803d",
-      "title": "Ransomware agêntico e automação de ataques com inteligência artificial desafiam a segurança corporativa - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRmRFbXZaMEFIVnhHTGtJb1doc1B5czdyMER0Zjc3ME9fMFlIa2JiR1BxckgtaHFtUE01VkRwaDFiX3ViRXZBUWxIR2x2UWlPTF83UlNzOUVwWnoxTy1hS0dRSE0tOGpkVUJvZ2tjYjdMYlg1a0NvYU1Genlvb3JWd1JnZGNSUk5kRVdNTEhKeFBWMmRhaUIweHUwdEpKLWV0UHF3TU05bzVubEduUHJxcTVrYU9xc2J1S1VvQTdEemNFQ3BhRElsWXNMS3F3SDA?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-04T17:50:04+00:00",
-      "collected_at": "2026-12-06T18:44:15.006349+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 26.98
-    },
-    {
-      "id": "bd4aaae062fa52c1e7d79750",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T10:50:25+00:00",
-      "collected_at": "2026-12-06T18:44:14.103764+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 26.76
-    },
-    {
-      "id": "ff4b9b144c82891e157a2150",
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T15:13:53+00:00",
-      "collected_at": "2026-12-06T18:44:14.420225+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 26.47
-    },
-    {
-      "id": "e2ee7c299b73f9bb9bdafc1b",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T10:51:24+00:00",
-      "collected_at": "2026-12-06T18:44:14.423192+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 26.27
-    },
-    {
-      "id": "f3378e0430fdd30615c85a53",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T13:05:24+00:00",
-      "collected_at": "2026-12-06T18:44:14.103134+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 25.64
-    },
-    {
-      "id": "1f6191188d642b3441afd917",
-      "title": "WatchGuard Red Cell divulga previsões de cibersegurança para 2027 - TI INSIDE Online",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzNoek9QRVByWGpRbXY3ajBsanpJelFLeU54U0l3U1NaVEcxR3hZSlhKeHRSdktrSTJlRUFNYTZCQUkyTG9vblE0bGpWTlVkOWJDWDR4NDB4a3gwS1I0dmFHOGk4UUxHQjNLT0UyTEo4TEVfZ2xWZG1ENVBWZnZKTHphMS0wU2hhTzlwRXVUbGxWVWx4blhPY2xoWi1HYXhxb256bnVsSQ?oc=5",
-      "source": "TI INSIDE Online",
-      "feed": "Google News — CISO",
-      "published_at": "2026-12-04T21:31:30+00:00",
-      "collected_at": "2026-12-06T18:44:16.023079+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 24.92
-    },
-    {
-      "id": "b155e52d76d22cacfbca5358",
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-04T10:42:06+00:00",
-      "collected_at": "2026-12-06T18:44:14.423920+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 24.71
-    },
-    {
-      "id": "d56deea1bc8cfca9f8af1987",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T18:09:49+00:00",
-      "collected_at": "2026-12-06T18:44:14.101216+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 24.11
-    },
-    {
-      "id": "9c576f4f8272cc065ac58a4c",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-04T14:15:23+00:00",
-      "collected_at": "2026-12-06T18:44:14.102491+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 24.09
+      "score": 32.38
     }
   ]
 }
