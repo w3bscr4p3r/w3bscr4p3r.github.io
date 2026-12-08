@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T23:50:04.080136+00:00",
+  "generated_at": "2026-12-08T21:56:51.528643+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 21,
+  "new_count": 24,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -32,12 +32,12 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 9
+      "items": 10
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "name": "Google News — GRC",
@@ -47,387 +47,384 @@
     {
       "name": "Google News — CISO",
       "status": "ok",
-      "items": 0
+      "items": 1
     }
   ],
   "items": [
     {
-      "id": "a8fcedfacebf128d91c0e5cd",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "id": "7988ea0e03483cd5dc9128e2",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-07T22:15:18+00:00",
-      "collected_at": "2026-12-07T23:50:02.488726+00:00",
+      "published_at": "2026-12-08T20:55:48+00:00",
+      "collected_at": "2026-12-08T21:56:49.870703+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "breach",
-        "exploit"
+        "supply chain"
       ],
-      "score": 49.39
+      "score": 46.1
     },
     {
-      "id": "1bd56ef2d091abfdae8fbcf5",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-07T18:25:28+00:00",
-      "collected_at": "2026-12-07T23:50:02.489512+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 44.4
-    },
-    {
-      "id": "01d3f6e5698223bc8fb2ea4f",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-07T08:30:41+00:00",
-      "collected_at": "2026-12-07T23:50:02.491784+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 44.04
-    },
-    {
-      "id": "481829b86e199db6ac304edd",
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "id": "7e8b692cd3397e8fa3cd41a6",
+      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
-      "published_at": "2026-12-07T07:48:45+00:00",
-      "collected_at": "2026-12-07T23:50:02.733759+00:00",
+      "published_at": "2026-12-08T18:58:50+00:00",
+      "collected_at": "2026-12-08T21:56:50.183647+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "exploit",
         "zero-day"
       ],
-      "score": 43.77
+      "score": 45.35
     },
     {
-      "id": "51568ad14745f2f229707624",
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-07T10:49:47+00:00",
-      "collected_at": "2026-12-07T23:50:02.732892+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 43.44
-    },
-    {
-      "id": "11258ecb78b24408a304243e",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "id": "465d11274ec8d4dd8e51b8c7",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-07T20:30:40+00:00",
-      "collected_at": "2026-12-07T23:50:02.489135+00:00",
+      "published_at": "2026-12-08T21:55:55+00:00",
+      "collected_at": "2026-12-08T21:56:49.870182+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 43.21
+      "score": 44.49
     },
     {
-      "id": "c32bf6b97771fc9f11af1c2e",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-07T11:03:36+00:00",
-      "collected_at": "2026-12-07T23:50:02.732475+00:00",
+      "id": "4b3b0cfa26d66ce1cfee8599",
+      "title": "Securonix compra negócios de cibersegurança da OpenText-Fusões e Aquisições - CISO Advisor",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEphYnRXSVhxQVQyVUtFbkloU0M0OVpnN0FLdnRJdTRRalRDSWw2QThHX1F3TWJvcEpDd0FKWVcyTEZGcjFUTW1VdWcyaVQxS2FKUVVoNm1tMlQ0amFWNWxscGN5QmpjSFctSi1DWVg5TkJiUUtYaU43WExpY0c2VkNoWnJLVkdZWkdSbjVVLVUtOEplNm1sZQ?oc=5",
+      "source": "CISO Advisor",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-07T23:02:00+00:00",
+      "collected_at": "2026-12-08T21:56:51.522167+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "ciber",
+        "ciso"
+      ],
+      "score": 44.09
+    },
+    {
+      "id": "a4eae964fd1ae8febf345d06",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T15:01:11+00:00",
+      "collected_at": "2026-12-08T21:56:49.873952+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "exploit",
-        "vulnerability"
+        "zero-day"
       ],
-      "score": 43.03
+      "score": 43.81
     },
     {
-      "id": "ec926118774cf3295f72a731",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "id": "813cae033bc11b42c172a365",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-07T22:32:02+00:00",
-      "collected_at": "2026-12-07T23:50:02.488312+00:00",
+      "published_at": "2026-12-08T18:55:03+00:00",
+      "collected_at": "2026-12-08T21:56:49.872603+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 43.32
+    },
+    {
+      "id": "5f62548477a318cb27805da5",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T11:35:20+00:00",
+      "collected_at": "2026-12-08T21:56:49.874395+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 42.47
+    },
+    {
+      "id": "eecd9531b024cbdbe54645fb",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T16:41:24+00:00",
+      "collected_at": "2026-12-08T21:56:49.873505+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 42.46
+    },
+    {
+      "id": "d2bc65fc2f93878382cf245d",
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T15:02:56+00:00",
+      "collected_at": "2026-12-08T21:56:50.185322+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 42.49
+      "score": 42.32
     },
     {
-      "id": "53c1ac635f3b85dfdc447cf6",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "id": "54a7f23c0a847ffbb333c303",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-07T09:34:17+00:00",
-      "collected_at": "2026-12-07T23:50:02.491414+00:00",
+      "published_at": "2026-12-08T19:55:16+00:00",
+      "collected_at": "2026-12-08T21:56:49.871184+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.21
+    },
+    {
+      "id": "33004b4d8af8a6da32fb0e60",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "collected_at": "2026-12-08T21:56:50.184793+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "exploit",
-        "vulnerability"
+        "cyber"
       ],
-      "score": 42.45
+      "score": 42.19
     },
     {
-      "id": "8fdf7c56a981102985770077",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "id": "8085abab6b7ad44ede620d1f",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-07T11:18:27+00:00",
-      "collected_at": "2026-12-07T23:50:02.491045+00:00",
+      "published_at": "2026-12-08T19:34:56+00:00",
+      "collected_at": "2026-12-08T21:56:49.871661+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.08
+    },
+    {
+      "id": "3528ed028eebd051b83a1c1a",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T19:03:53+00:00",
+      "collected_at": "2026-12-08T21:56:49.872129+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.88
+    },
+    {
+      "id": "612cf626bab79883e6915273",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T09:57:06+00:00",
+      "collected_at": "2026-12-08T21:56:49.874864+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 41.63
+      "score": 41.84
     },
     {
-      "id": "f7f7fa001474f3a268299b39",
-      "title": "ARX CYBER explica como medir a eficácia da cibersegurança - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYW1IOUlyTGpxek40Q0NTb2dJblBOdzIxZ243OEhaSEdyM0kzQVdEM2ZqQjB1UEJIMmpnd0xxc1JxamgzSmtsV1B4a2x3WEppVW9NWERTakZud1lZckpsb3RBUGVQb1l3MUpKVnZSQTJ1OS1kbVFpSktrdUVKLWpxVThvOU1hV1lfQzIyek5WMDhoZUhiZDROTjVKT2lrUHlwQlZHMk9UWDlYdHlxMjlhR002eUpfZVdTM1BQMHh5S0ptQXFE?oc=5",
-      "source": "O GLOBO",
+      "id": "c017e5ae7c370212d5a2001b",
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T18:41:02+00:00",
+      "collected_at": "2026-12-08T21:56:49.873049+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.73
+    },
+    {
+      "id": "1dc01aa9b54ba63ba66c648a",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-08T08:38:40+00:00",
+      "collected_at": "2026-12-08T21:56:49.875315+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.33
+    },
+    {
+      "id": "ff2e8c77a3a340ce0bdd83f3",
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T13:29:32+00:00",
+      "collected_at": "2026-12-08T21:56:50.185936+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.21
+    },
+    {
+      "id": "1befdf6ca5da5af03af8c080",
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T16:29:40+00:00",
+      "collected_at": "2026-12-08T21:56:50.184221+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.88
+    },
+    {
+      "id": "bd84d5f8fbed05f16148ce13",
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T21:56:50.186528+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.63
+    },
+    {
+      "id": "8661782a04e915386904e617",
+      "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T11:53:13+00:00",
+      "collected_at": "2026-12-08T21:56:50.187070+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.59
+    },
+    {
+      "id": "c5f89328b206fbc1a63abecd",
+      "title": "Departamento de Estado americano confirma violação de cibersegurança - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFJBM041SWlTWnFoVGx6M2xJTzZqYmpqSFhtVkx4S2ZlRjRha3JHYnNsYktMNjJ2d19TSnkzUThITW4wblNWajlDMC1rQ2VicUlSTEJ1cmZaRXB0ZUVEaHVyNUtJdXRYWmxSY1lZVkVWS2d1SWVzc3lFVXlUaVo4UXA5ZlBBZV9XVjhwRlRVd3A3YUxSRlMxVHREWkl2cEJhMnRCTw?oc=5",
+      "source": "Times Brasil | CNBC",
       "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-07T16:59:52+00:00",
-      "collected_at": "2026-12-07T23:50:03.280881+00:00",
+      "published_at": "2026-12-08T12:45:00+00:00",
+      "collected_at": "2026-12-08T21:56:50.674232+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber",
-        "cyber"
+        "violacao"
       ],
-      "score": 41.34
+      "score": 40.42
     },
     {
-      "id": "78aa40e04094603106b6ea97",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-07T15:00:10+00:00",
-      "collected_at": "2026-12-07T23:50:02.489893+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 41.07
-    },
-    {
-      "id": "312c1084468e8f11af56d9a3",
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "id": "1899e12eea56acba9b85fced",
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
-      "published_at": "2026-12-07T12:00:38+00:00",
-      "collected_at": "2026-12-07T23:50:02.732028+00:00",
+      "published_at": "2026-12-08T10:50:20+00:00",
+      "collected_at": "2026-12-08T21:56:50.187616+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 39.9
+      "score": 40.18
     },
     {
-      "id": "efa7449adfd9ac3aadb9c930",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-07T14:51:42+00:00",
-      "collected_at": "2026-12-07T23:50:02.490288+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.51
-    },
-    {
-      "id": "83956b45cc88a547fc168980",
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "id": "d59c47a5d2adaf7e5caa6a8e",
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
-      "published_at": "2026-12-07T14:26:42+00:00",
-      "collected_at": "2026-12-07T23:50:02.730679+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.35
-    },
-    {
-      "id": "4053e4e24a65b23d39b7911f",
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-07T13:25:47+00:00",
-      "collected_at": "2026-12-07T23:50:02.731149+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.95
-    },
-    {
-      "id": "15889b898b219535aab44db8",
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-07T12:49:10+00:00",
-      "collected_at": "2026-12-07T23:50:02.731589+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.72
-    },
-    {
-      "id": "589ec3daa19d5dce0916973c",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-07T12:21:42+00:00",
-      "collected_at": "2026-12-07T23:50:02.490668+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.54
-    },
-    {
-      "id": "16712f8d66116eb82f242491",
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-07T09:35:00+00:00",
-      "collected_at": "2026-12-07T23:50:02.733341+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.46
-    },
-    {
-      "id": "dfe1df6408740553756f068d",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-06T21:27:55+00:00",
-      "collected_at": "2026-12-07T23:50:02.492227+00:00",
+      "published_at": "2026-12-08T10:40:24+00:00",
+      "collected_at": "2026-12-08T21:56:50.188135+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "exploit"
+        "vulnerability"
       ],
-      "score": 36.25
+      "score": 40.12
     },
     {
-      "id": "4e7f01f0c67fb19d6aa262f1",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-06T21:01:30+00:00",
-      "collected_at": "2026-12-07T23:50:02.492604+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 36.07
-    },
-    {
-      "id": "91eef2c18e98a72516bb1a9d",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-06T15:13:25+00:00",
-      "collected_at": "2026-12-07T23:50:02.493715+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 33.82
-    },
-    {
-      "id": "dc45ba9d8a69896f619ffc0b",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-06T18:36:49+00:00",
-      "collected_at": "2026-12-07T23:50:02.492986+00:00",
+      "id": "00e2e4a540bc5df409c6018d",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-08T10:30:19+00:00",
+      "collected_at": "2026-12-08T21:56:50.188664+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 33.14
-    },
-    {
-      "id": "b9285875b1c1d414a06f5abb",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-05T18:48:22+00:00",
-      "collected_at": "2026-12-07T23:50:02.734218+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "cyber",
-        "risk"
-      ],
-      "score": 32.38
+      "score": 40.05
     }
   ]
 }
