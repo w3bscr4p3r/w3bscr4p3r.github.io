@@ -4,8 +4,146 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 08 Dec 2026 21:56:51 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:55:19 +0000</lastBuildDate>
 <item>
+<title>HashiCorp confirms Terraform cloud breach, suspends services</title>
+<link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
+<guid isPermaLink="false">f9c5b3a0e6a5e4c766376443</guid>
+<pubDate>Wed, 09 Dec 2026 23:05:10 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>The Hidden Cost of Bias in Cybersecurity</title>
+<link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
+<guid isPermaLink="false">8ffb1c67acf007b67c36d892</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Bare metal host Latitude.sh breach led to customer server hacks</title>
+<link>https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</link>
+<guid isPermaLink="false">f1e9ef429fa8460e79b32d2e</guid>
+<pubDate>Wed, 09 Dec 2026 20:57:15 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>ClickFix attacks install OpenCode AI agent to steal victim’s data</title>
+<link>https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/</link>
+<guid isPermaLink="false">712a88633274e693ad6b250c</guid>
+<pubDate>Wed, 09 Dec 2026 20:11:08 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
+<link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
+<guid isPermaLink="false">2b39712b6a005e5958dc156b</guid>
+<pubDate>Wed, 09 Dec 2026 15:52:58 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
+<link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
+<guid isPermaLink="false">5a9473ceaa2c1059c2afe88d</guid>
+<pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
+<link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
+<guid isPermaLink="false">8afaf70d68a58279b1b060b8</guid>
+<pubDate>Wed, 09 Dec 2026 14:23:45 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Australia Post Data Breach Impacts 5.3 Million People</title>
+<link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
+<guid isPermaLink="false">4aecb3faa9461659dfd70d0a</guid>
+<pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
+<link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
+<guid isPermaLink="false">05b37304240d8229d663b9cd</guid>
+<pubDate>Wed, 09 Dec 2026 13:39:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
+<link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
+<guid isPermaLink="false">48ec2843701725f758b1cde2</guid>
+<pubDate>Wed, 09 Dec 2026 12:41:11 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026</title>
+<link>https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking</link>
+<guid isPermaLink="false">12ff913019f7297d4077ad74</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: NIST Cybersecurity Insights.</description>
+</item><item>
+<title>Microsoft resolves SQL Server issues caused by Windows updates</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</link>
+<guid isPermaLink="false">baef29c570fff906d4c13b10</guid>
+<pubDate>Wed, 09 Dec 2026 11:56:28 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</title>
+<link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
+<guid isPermaLink="false">ba28c567972fe1e7d35580ea</guid>
+<pubDate>Wed, 09 Dec 2026 11:41:47 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Chrome, Firefox Updates Patch 387 Vulnerabilities</title>
+<link>https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</link>
+<guid isPermaLink="false">ff2d06c4445488c16b782a9a</guid>
+<pubDate>Wed, 09 Dec 2026 11:30:21 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Novo framework de privacidade do NIST encara os riscos ocultos da inferência por IA - gamepad.com.br</title>
+<link>https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxRlRrSVpwM2RZSTZUQUlTZzdSQWJwRnREb0VZNjl4WWs5VWJVOEE1VGd0Qi1ia25ucnppSnBiWkExUXU3a3c?oc=5</link>
+<guid isPermaLink="false">d12df635ae0cd7ed4493d042</guid>
+<pubDate>Wed, 09 Dec 2026 11:10:05 +0000</pubDate>
+<description>Categorias: GRC. Fonte: gamepad.com.br.</description>
+</item><item>
+<title>Emperador ransomware uses new SystemKiller tool to disable security</title>
+<link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
+<guid isPermaLink="false">d672f0b774ae1fa891fc2f9b</guid>
+<pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Cyberattacks Hit Several Munich Re Group Companies</title>
+<link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
+<guid isPermaLink="false">443dd553b50bb6093255ef0c</guid>
+<pubDate>Wed, 09 Dec 2026 10:54:02 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Ivanti warns of max-severity ITSM remote code execution flaw</title>
+<link>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</link>
+<guid isPermaLink="false">4d60dda14913153d7924ab5c</guid>
+<pubDate>Wed, 09 Dec 2026 10:50:25 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Microsoft fixes boot issues caused by recent Windows updates</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</link>
+<guid isPermaLink="false">ce1894daea2bbc775968bc05</guid>
+<pubDate>Wed, 09 Dec 2026 09:44:22 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
+<link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
+<guid isPermaLink="false">f5217117af32d461fac27d68</guid>
+<pubDate>Wed, 09 Dec 2026 09:11:10 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link>
+<guid isPermaLink="false">43e2c17ffded75cb51bfa3e0</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:37 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>SAP patches max severity flaws in Commerce Cloud, API Gateway</title>
+<link>https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</link>
+<guid isPermaLink="false">19b470f1640e96ae7fa29345</guid>
+<pubDate>Wed, 09 Dec 2026 08:25:38 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
+<link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
+<guid isPermaLink="false">d6274f69b5f04b68a66319a3</guid>
+<pubDate>Wed, 09 Dec 2026 00:42:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: KrebsOnSecurity.</description>
+</item><item>
 <title>AGCO cyberattack disrupts manufacturing, delays customer orders</title>
 <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
 <guid isPermaLink="false">465d11274ec8d4dd8e51b8c7</guid>
@@ -106,144 +244,6 @@
 <link>https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</link>
 <guid isPermaLink="false">8661782a04e915386904e617</guid>
 <pubDate>Tue, 08 Dec 2026 11:53:13 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>CISA orders feds to mitigate exploited Exchange flaw by Thursday</title>
-<link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
-<guid isPermaLink="false">5f62548477a318cb27805da5</guid>
-<pubDate>Tue, 08 Dec 2026 11:35:20 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</title>
-<link>https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</link>
-<guid isPermaLink="false">1899e12eea56acba9b85fced</guid>
-<pubDate>Tue, 08 Dec 2026 10:50:20 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Researcher Earns $75,000 for Google.com Vulnerability</title>
-<link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link>
-<guid isPermaLink="false">d59c47a5d2adaf7e5caa6a8e</guid>
-<pubDate>Tue, 08 Dec 2026 10:40:24 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</title>
-<link>https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</link>
-<guid isPermaLink="false">00e2e4a540bc5df409c6018d</guid>
-<pubDate>Tue, 08 Dec 2026 10:30:19 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Australia Post discloses data breach affecting 5 million customers</title>
-<link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
-<guid isPermaLink="false">612cf626bab79883e6915273</guid>
-<pubDate>Tue, 08 Dec 2026 09:57:06 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Woolworths shuts down website, online shopping after new breach</title>
-<link>https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</link>
-<guid isPermaLink="false">1dc01aa9b54ba63ba66c648a</guid>
-<pubDate>Tue, 08 Dec 2026 08:38:40 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Securonix compra negócios de cibersegurança da OpenText-Fusões e Aquisições - CISO Advisor</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEphYnRXSVhxQVQyVUtFbkloU0M0OVpnN0FLdnRJdTRRalRDSWw2QThHX1F3TWJvcEpDd0FKWVcyTEZGcjFUTW1VdWcyaVQxS2FKUVVoNm1tMlQ0amFWNWxscGN5QmpjSFctSi1DWVg5TkJiUUtYaU43WExpY0c2VkNoWnJLVkdZWkdSbjVVLVUtOEplNm1sZQ?oc=5</link>
-<guid isPermaLink="false">4b3b0cfa26d66ce1cfee8599</guid>
-<pubDate>Mon, 07 Dec 2026 23:02:00 +0000</pubDate>
-<description>Categorias: CISO, Cyber. Fonte: CISO Advisor.</description>
-</item><item>
-<title>Hackers flood GitHub with fake Windows apps to spread infostealers</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</link>
-<guid isPermaLink="false">ec926118774cf3295f72a731</guid>
-<pubDate>Mon, 07 Dec 2026 22:32:02 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</link>
-<guid isPermaLink="false">a8fcedfacebf128d91c0e5cd</guid>
-<pubDate>Mon, 07 Dec 2026 22:15:18 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>LG Energy Solution cyberattack disrupts global production</title>
-<link>https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</link>
-<guid isPermaLink="false">11258ecb78b24408a304243e</guid>
-<pubDate>Mon, 07 Dec 2026 20:30:40 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>HashiCorp GitHub breach exposes keys used to publish software</title>
-<link>https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/</link>
-<guid isPermaLink="false">1bd56ef2d091abfdae8fbcf5</guid>
-<pubDate>Mon, 07 Dec 2026 18:25:28 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>ARX CYBER explica como medir a eficácia da cibersegurança - O GLOBO</title>
-<link>https://news.google.com/rss/articles/CBMixAFBVV95cUxPYW1IOUlyTGpxek40Q0NTb2dJblBOdzIxZ243OEhaSEdyM0kzQVdEM2ZqQjB1UEJIMmpnd0xxc1JxamgzSmtsV1B4a2x3WEppVW9NWERTakZud1lZckpsb3RBUGVQb1l3MUpKVnZSQTJ1OS1kbVFpSktrdUVKLWpxVThvOU1hV1lfQzIyek5WMDhoZUhiZDROTjVKT2lrUHlwQlZHMk9UWDlYdHlxMjlhR002eUpfZVdTM1BQMHh5S0ptQXFE?oc=5</link>
-<guid isPermaLink="false">f7f7fa001474f3a268299b39</guid>
-<pubDate>Mon, 07 Dec 2026 16:59:52 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: O GLOBO.</description>
-</item><item>
-<title>Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem</title>
-<link>https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</link>
-<guid isPermaLink="false">78aa40e04094603106b6ea97</guid>
-<pubDate>Mon, 07 Dec 2026 15:00:10 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>DoorDash hack allegedly exposed 274 million email addresses</title>
-<link>https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/</link>
-<guid isPermaLink="false">efa7449adfd9ac3aadb9c930</guid>
-<pubDate>Mon, 07 Dec 2026 14:51:42 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Method Security Hits $1.4 Billion Valuation With $140 Million Series B</title>
-<link>https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/</link>
-<guid isPermaLink="false">83956b45cc88a547fc168980</guid>
-<pubDate>Mon, 07 Dec 2026 14:26:42 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards</title>
-<link>https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/</link>
-<guid isPermaLink="false">4053e4e24a65b23d39b7911f</guid>
-<pubDate>Mon, 07 Dec 2026 13:25:47 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>US Power Giant NRG Reveals Customer Data Theft</title>
-<link>https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</link>
-<guid isPermaLink="false">15889b898b219535aab44db8</guid>
-<pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>TeamViewer urges customers to patch max severity RCE chain</title>
-<link>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/</link>
-<guid isPermaLink="false">589ec3daa19d5dce0916973c</guid>
-<pubDate>Mon, 07 Dec 2026 12:21:42 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Mixpanel Resets Credentials in Response to Cyberattack</title>
-<link>https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/</link>
-<guid isPermaLink="false">312c1084468e8f11af56d9a3</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:38 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>NRG Energy discloses data breach exposing customer information</title>
-<link>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/</link>
-<guid isPermaLink="false">8fdf7c56a981102985770077</guid>
-<pubDate>Mon, 07 Dec 2026 11:18:27 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>CISA Adds Exploited Azure API Management Vulnerability to KEV</title>
-<link>https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</link>
-<guid isPermaLink="false">c32bf6b97771fc9f11af1c2e</guid>
-<pubDate>Mon, 07 Dec 2026 11:03:36 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Critical PingIDM Vulnerabilities Exploited in Attacks</title>
-<link>https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/</link>
-<guid isPermaLink="false">51568ad14745f2f229707624</guid>
-<pubDate>Mon, 07 Dec 2026 10:49:47 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256</title>
-<link>https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/</link>
-<guid isPermaLink="false">16712f8d66116eb82f242491</guid>
-<pubDate>Mon, 07 Dec 2026 09:35:00 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: SecurityWeek.</description>
 </item>
 </channel></rss>
