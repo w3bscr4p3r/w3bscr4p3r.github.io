@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T03:30:18.380784+00:00",
+  "generated_at": "2026-12-12T03:23:19.606132+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 23,
+  "new_count": 20,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -37,7 +37,7 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 11
+      "items": 6
     },
     {
       "name": "Google News — GRC",
@@ -52,13 +52,192 @@
   ],
   "items": [
     {
+      "id": "97694832150e9f6e7529e5f5",
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T14:15:00+00:00",
+      "collected_at": "2026-12-12T03:23:18.175939+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "board",
+        "budget",
+        "cyber"
+      ],
+      "score": 50.89
+    },
+    {
+      "id": "d166570d69c33834afc37fc3",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T20:16:48+00:00",
+      "collected_at": "2026-12-12T03:23:17.935718+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.74
+    },
+    {
+      "id": "12f725c08756f67c96eee8e5",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T09:34:17+00:00",
+      "collected_at": "2026-12-12T03:23:17.939626+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 43.07
+    },
+    {
+      "id": "607ecdb6947f2e0073a04e37",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T17:09:20+00:00",
+      "collected_at": "2026-12-12T03:23:17.938185+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 42.52
+    },
+    {
+      "id": "90c2b1824bf8679574baf7b5",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T17:48:35+00:00",
+      "collected_at": "2026-12-12T03:23:17.937239+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.27
+    },
+    {
+      "id": "3a96b5d077b387d5036c7312",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T18:20:25+00:00",
+      "collected_at": "2026-12-12T03:23:17.936766+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.98
+    },
+    {
+      "id": "aa8a4ce47ddccc1a5e66b099",
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T12:15:28+00:00",
+      "collected_at": "2026-12-12T03:23:18.177602+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 40.62
+    },
+    {
+      "id": "90686729c7e530cb41a9900b",
+      "title": "Avant Data Breach Impacts Close to 11 Million People",
+      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T11:54:55+00:00",
+      "collected_at": "2026-12-12T03:23:18.178135+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.48
+    },
+    {
+      "id": "8bd790caa9f49abfe7a8bf32",
+      "title": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaXhOTXlyOS1IZ3V3Y0FCLWR2MHdHNjZ6YWZOODFsVS1yeWhyb0lFdjVFNTVIbDJwUU03MDJsVjdpaHQ5QndrZFBOeHZmYVEtN21FZDc3SVJDNVZDY0lxNllKbjBDTUZPSF9sMkJLbm4yeWtXUWVFM09wQS1WenlFR2l5MEhPRHJkS3NuWENOUjlwYTcySVlGUzFPOXZWUVFwRno0SUlSc080c3VmTVNxeWlEUVJIZFVoQ1ZLZ1N4LXJBMFM2ckYxQnBLRzNiXzQxTHJYWFRfSUk?oc=5",
+      "source": "Estadão",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-11T22:10:27+00:00",
+      "collected_at": "2026-12-12T03:23:18.749015+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 40.47
+    },
+    {
+      "id": "2f94414b98800707407667cb",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T10:58:58+00:00",
+      "collected_at": "2026-12-12T03:23:17.939128+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.12
+    },
+    {
+      "id": "feae0e0ade62672d96f3ee00",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T07:04:46+00:00",
+      "collected_at": "2026-12-12T03:23:17.940551+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "cyber"
+      ],
+      "score": 40.1
+    },
+    {
       "id": "2fe6b13c67d4e68ef8b5875e",
       "title": "IA Brasil #1: O momento da IA, Regulação e Cibersegurança com Pedro Franceschi e Victor Lazarte - YouTube - Howl.Link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wWGF0VDIwZTJYUG9jRE4wN3RSYklldFU1MkZhQ3d5ME1HMzlLQnFfekxqZVR1Wll6ay1V?oc=5",
       "source": "Howl.Link",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-10T20:39:48+00:00",
-      "collected_at": "2026-12-11T03:30:17.356577+00:00",
+      "collected_at": "2026-12-12T03:23:18.756485+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -68,7 +247,113 @@
         "edr",
         "regulacao"
       ],
-      "score": 49.34
+      "score": 40.05
+    },
+    {
+      "id": "d32e43b94bbe0d2bdef96b7b",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T19:28:28+00:00",
+      "collected_at": "2026-12-12T03:23:17.936264+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.92
+    },
+    {
+      "id": "2b8958cfb5fde15529d517fd",
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T15:25:18+00:00",
+      "collected_at": "2026-12-12T03:23:18.175384+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.85
+    },
+    {
+      "id": "478378dde510fcfb67b12b60",
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T08:56:38+00:00",
+      "collected_at": "2026-12-12T03:23:18.179777+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 39.33
+    },
+    {
+      "id": "7d0219a3aa172389b4e2e6e9",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T17:30:58+00:00",
+      "collected_at": "2026-12-12T03:23:17.937718+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.16
+    },
+    {
+      "id": "9e577da9427bb9c5a5733ca8",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T13:32:50+00:00",
+      "collected_at": "2026-12-12T03:23:18.177066+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.12
+    },
+    {
+      "id": "df533ffc5afd401334ceebc5",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "KrebsOnSecurity",
+      "feed": "KrebsOnSecurity",
+      "published_at": "2026-12-11T13:07:34+00:00",
+      "collected_at": "2026-12-12T03:23:18.071411+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "botnet"
+      ],
+      "score": 38.95
+    },
+    {
+      "id": "d7ac40f761a2ba97d3768ffd",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-11T15:01:11+00:00",
+      "collected_at": "2026-12-12T03:23:17.938659+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.19
     },
     {
       "id": "c1756e8f6e9add5b3ad84c35",
@@ -77,7 +362,7 @@
       "source": "Times Brasil | CNBC",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-10T18:22:00+00:00",
-      "collected_at": "2026-12-11T03:30:17.348416+00:00",
+      "collected_at": "2026-12-12T03:23:18.750184+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -86,7 +371,23 @@
         "ciber",
         "risco"
       ],
-      "score": 47.45
+      "score": 38.16
+    },
+    {
+      "id": "567e64c2521dc29ec01f6955",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-11T10:42:05+00:00",
+      "collected_at": "2026-12-12T03:23:18.178678+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "score": 38.01
     },
     {
       "id": "5465aa9f7c4c48de011d7729",
@@ -95,7 +396,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-10T20:18:19+00:00",
-      "collected_at": "2026-12-11T03:30:16.608288+00:00",
+      "collected_at": "2026-12-12T03:23:17.942447+00:00",
       "categories": [
         "Cyber"
       ],
@@ -103,323 +404,21 @@
         "exploit",
         "zero-day"
       ],
-      "score": 47.2
+      "score": 37.91
     },
     {
-      "id": "554c0ed0bcf344b23a30210b",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T23:15:51+00:00",
-      "collected_at": "2026-12-11T03:30:16.606844+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 44.85
-    },
-    {
-      "id": "534e1c69874901132d47707b",
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T17:14:11+00:00",
-      "collected_at": "2026-12-11T03:30:16.609691+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 44.51
-    },
-    {
-      "id": "cfbbc06ca1a511bd2dcaa0fa",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T21:38:10+00:00",
-      "collected_at": "2026-12-11T03:30:16.607819+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ics",
-        "malware"
-      ],
-      "score": 43.72
-    },
-    {
-      "id": "ca5b212e836f670633241742",
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T19:39:59+00:00",
-      "collected_at": "2026-12-11T03:30:16.608770+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 43.45
-    },
-    {
-      "id": "0edbed1ab0e4cbbc2a4d7f2b",
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T09:44:22+00:00",
-      "collected_at": "2026-12-11T03:30:16.611526+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 43.09
-    },
-    {
-      "id": "064b6bbca589b126c5f5dc8c",
-      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+      "id": "5d7adf00986d09715df03f0c",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
-      "published_at": "2026-12-10T15:31:31+00:00",
-      "collected_at": "2026-12-11T03:30:16.830224+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 41.84
-    },
-    {
-      "id": "1e87061f8492270c31102a8f",
-      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-      "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T11:32:54+00:00",
-      "collected_at": "2026-12-11T03:30:16.832994+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 41.79
-    },
-    {
-      "id": "86da5164c890872d628ca84e",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T22:37:40+00:00",
-      "collected_at": "2026-12-11T03:30:16.607335+00:00",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "collected_at": "2026-12-12T03:23:18.176500+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 41.1
-    },
-    {
-      "id": "54dc9fad595e8b90ac681e69",
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T07:35:31+00:00",
-      "collected_at": "2026-12-11T03:30:16.612855+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 40.76
-    },
-    {
-      "id": "99240baecd954d675c729dee",
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T17:28:06+00:00",
-      "collected_at": "2026-12-11T03:30:16.609228+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "threat"
-      ],
-      "score": 40.6
-    },
-    {
-      "id": "1e0acb2442f5a7d7bcc4e5d6",
-      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T07:40:54+00:00",
-      "collected_at": "2026-12-11T03:30:16.835125+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 40.29
-    },
-    {
-      "id": "37fd8be5bf2bafdb81e2d330",
-      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T12:14:25+00:00",
-      "collected_at": "2026-12-11T03:30:16.832464+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ics",
-        "malware"
-      ],
-      "score": 40.06
-    },
-    {
-      "id": "a170e0274fb14b815e7a8c73",
-      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T10:47:11+00:00",
-      "collected_at": "2026-12-11T03:30:16.834064+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 40.0
-    },
-    {
-      "id": "1b97e9e2b0239ad49a4bd147",
-      "title": "Organizações no Brasil sofrem média de 4 mil ataques cibernéticos por semana em novembro, aponta Check Point - Portal ERP",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT1F6YkRLWURsdTBJYnQ2QjFzb3BvUE9lZWFMckhQUlZGWG4xZU9jRGFsd0g3a3NnTjlGOEJPajhYeHh5a3F1NjRHS1ZhQlEzd0JnX2UzOTVDaGdBN2lUVEZLRmxoaklfaUp2YTFnMGFhM1FhWndLOHJfSXI5dzQzNWZzY001YUsxeGgyc3REeDctSUR3ajR3Q2dTeU5rUmloMjhGTmdUakkyOWdKWG8xcjU4YWhCRUp1WEZISHVGYkE5MVAtS21FRVh0RUhLNzZ5N3l1YkNldw?oc=5",
-      "source": "Portal ERP",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-10T16:39:19+00:00",
-      "collected_at": "2026-12-11T03:30:17.348965+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 39.78
-    },
-    {
-      "id": "796018d4bd1b58286348590e",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T14:04:41+00:00",
-      "collected_at": "2026-12-11T03:30:16.610156+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 39.28
-    },
-    {
-      "id": "c88847bd23f9db0203261dc6",
-      "title": "Indicada para chefiar a cibersegurança dos EUA diz que os próximos 18 meses serão turbulentos - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQajVYbHRzZF84Y08wTzBaYkJBUk5lczlCS1RUcC1uT19ralNwNDZvZ0x4aUNYV2NuZmpyVGgxM2RINnN3bTJCMXdCXzJzRzZpZDJFZmJNM1BDZTdEaUtpNGpyc1dUM3VYTkJTY0wzcVZVVm56eEY4ZXhhTk1kX1l4OEdmQnJQOGw4N01BVWs1c3hhT2pIQ0JxYW1IUElTSmZVdUN4ZHRpODRYMUJPVlpPSFdxNDdscmJ1SnQ1UDd2U1BsX1FMdXJj?oc=5",
-      "source": "Times Brasil | CNBC",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-10T17:09:00+00:00",
-      "collected_at": "2026-12-11T03:30:17.352690+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 38.47
-    },
-    {
-      "id": "529398b8b92a4bb56c67bafc",
-      "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-      "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T14:28:05+00:00",
-      "collected_at": "2026-12-11T03:30:16.830801+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.93
-    },
-    {
-      "id": "4e4cba6557bc48f380e78151",
-      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-      "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T13:25:16+00:00",
-      "collected_at": "2026-12-11T03:30:16.831337+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.52
-    },
-    {
-      "id": "4ce9084f17522b662226f670",
-      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-10T12:29:25+00:00",
-      "collected_at": "2026-12-11T03:30:16.831909+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.16
-    },
-    {
-      "id": "b284c2a58c3e8bedd0bf01bd",
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T12:15:11+00:00",
-      "collected_at": "2026-12-11T03:30:16.610626+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.07
+      "score": 37.79
     },
     {
       "id": "d12df635ae0cd7ed4493d042",
@@ -428,14 +427,14 @@
       "source": "gamepad.com.br",
       "feed": "Google News — GRC",
       "published_at": "2026-12-09T11:10:05+00:00",
-      "collected_at": "2026-12-11T03:30:17.908708+00:00",
+      "collected_at": "2026-12-12T03:23:19.152467+00:00",
       "categories": [
         "GRC"
       ],
       "tags": [
         "risco"
       ],
-      "score": 28.81
+      "score": 19.53
     }
   ]
 }
