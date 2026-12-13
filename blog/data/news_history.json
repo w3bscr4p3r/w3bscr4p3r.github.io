@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-12T03:23:19.606132+00:00",
+  "updated_at": "2026-12-13T02:00:35.290543+00:00",
   "items": [
+    {
+      "id": "b5a736746d7f07b2bd8e3207",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-12T17:50:56+00:00",
+      "collected_at": "2026-12-13T02:00:33.497768+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.33
+    },
+    {
+      "id": "b673cf34da463017a6af0710",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-12T15:16:54+00:00",
+      "collected_at": "2026-12-13T02:00:33.498204+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.33
+    },
+    {
+      "id": "153fd323b0555bc407bcf358",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-12T14:10:19+00:00",
+      "collected_at": "2026-12-13T02:00:33.498626+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.9
+    },
+    {
+      "id": "4511c3d18bcac7224f43c231",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-12T10:06:50+00:00",
+      "collected_at": "2026-12-13T02:00:33.872886+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.82
+    },
+    {
+      "id": "03b31a6ce1bcdf1e7e579df5",
+      "title": "HID projeta integração de controle de acesso físico e cibersegurança como infraestrutura em 2027 - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUFpZXVaVTYza0pjaG5TLW1vazlfNDlESVhNbDRqd0pGbklEaEpKajFudmp3eHBQZ2U2QnZtT1llM0dzTVNoZHRLaXpuVV9FYjJLVkZYbUZPYUdvc2Vyajh5ajNJSnRpUXNFTjgtM3NLaXFiNUt0amtrdk5PMUxXc1czdlFVSlc2MkxQZ1ZfYi1McU02ZWdTNEE4bXVKS0p6Rm1PdDhaV3MtNms2SXJnQUFMZWtHaWZNb24tZzlhMTNrTmJpY3c?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-12T05:25:07+00:00",
+      "collected_at": "2026-12-13T02:00:34.525731+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 34.49
+    },
     {
       "id": "8bd790caa9f49abfe7a8bf32",
       "title": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança - Estadão",
@@ -9205,78 +9283,6 @@
       ],
       "tags": [],
       "score": 39.84
-    },
-    {
-      "id": "e7966fdf4db0951dff4a22d1",
-      "title": "3 Charged in Scheme to Use AI to Impersonate CEOs and Attorneys to Steal $129 Million",
-      "url": "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T03:03:29+00:00",
-      "collected_at": "2026-11-06T17:30:21.911560+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.38
-    },
-    {
-      "id": "0cb06374f64ab2aec5dfa743",
-      "title": "FBI, CISA warn of cyberattacks targeting refrigeration systems",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-cisa-warn-of-cyberattacks-targeting-refrigeration-systems/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T00:56:44+00:00",
-      "collected_at": "2026-11-06T17:30:21.604822+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 38.06
-    },
-    {
-      "id": "fffdcbbd5dfb7afe869ab5a0",
-      "title": "Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-openai-spacex-events-used-to-steal-microsoft-google-accounts/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-05T21:30:30+00:00",
-      "collected_at": "2026-11-06T17:30:21.605647+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 35.22
-    },
-    {
-      "id": "4641b970584fa66f944487ab",
-      "title": "Nearly 1.5 million exposed secrets targeted in new revocation program",
-      "url": "https://www.bleepingcomputer.com/news/security/truffle-security-launches-program-to-revoke-14-million-live-secrets/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-05T20:15:08+00:00",
-      "collected_at": "2026-11-06T17:30:21.606389+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 34.73
-    },
-    {
-      "id": "5b17553237aa6d3495523b84",
-      "title": "OpenAI’s GPT-6 Astra silently obstructed safety research tasks",
-      "url": "https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-05T19:24:26+00:00",
-      "collected_at": "2026-11-06T17:30:21.607079+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 34.41
     }
   ]
 }

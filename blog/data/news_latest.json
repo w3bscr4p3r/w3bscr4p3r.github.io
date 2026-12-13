@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T03:23:19.606132+00:00",
+  "generated_at": "2026-12-13T02:00:35.290543+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 20,
+  "new_count": 5,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -17,7 +17,7 @@
     {
       "name": "NIST Cybersecurity Insights",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "BleepingComputer",
@@ -37,12 +37,12 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News — CISO",
@@ -52,13 +52,29 @@
   ],
   "items": [
     {
+      "id": "b5a736746d7f07b2bd8e3207",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-12T17:50:56+00:00",
+      "collected_at": "2026-12-13T02:00:33.497768+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.33
+    },
+    {
       "id": "97694832150e9f6e7529e5f5",
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
       "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T14:15:00+00:00",
-      "collected_at": "2026-12-12T03:23:18.175939+00:00",
+      "collected_at": "2026-12-13T02:00:33.873842+00:00",
       "categories": [
         "CISO",
         "Cyber"
@@ -68,7 +84,53 @@
         "budget",
         "cyber"
       ],
-      "score": 50.89
+      "score": 42.09
+    },
+    {
+      "id": "b673cf34da463017a6af0710",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-12T15:16:54+00:00",
+      "collected_at": "2026-12-13T02:00:33.498204+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.33
+    },
+    {
+      "id": "153fd323b0555bc407bcf358",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-12T14:10:19+00:00",
+      "collected_at": "2026-12-13T02:00:33.498626+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.9
+    },
+    {
+      "id": "4511c3d18bcac7224f43c231",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-12T10:06:50+00:00",
+      "collected_at": "2026-12-13T02:00:33.872886+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.82
     },
     {
       "id": "d166570d69c33834afc37fc3",
@@ -77,14 +139,30 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T20:16:48+00:00",
-      "collected_at": "2026-12-12T03:23:17.935718+00:00",
+      "collected_at": "2026-12-13T02:00:33.499026+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 43.74
+      "score": 34.94
+    },
+    {
+      "id": "03b31a6ce1bcdf1e7e579df5",
+      "title": "HID projeta integração de controle de acesso físico e cibersegurança como infraestrutura em 2027 - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUFpZXVaVTYza0pjaG5TLW1vazlfNDlESVhNbDRqd0pGbklEaEpKajFudmp3eHBQZ2U2QnZtT1llM0dzTVNoZHRLaXpuVV9FYjJLVkZYbUZPYUdvc2Vyajh5ajNJSnRpUXNFTjgtM3NLaXFiNUt0amtrdk5PMUxXc1czdlFVSlc2MkxQZ1ZfYi1McU02ZWdTNEE4bXVKS0p6Rm1PdDhaV3MtNms2SXJnQUFMZWtHaWZNb24tZzlhMTNrTmJpY3c?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-12T05:25:07+00:00",
+      "collected_at": "2026-12-13T02:00:34.525731+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 34.49
     },
     {
       "id": "12f725c08756f67c96eee8e5",
@@ -93,7 +171,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T09:34:17+00:00",
-      "collected_at": "2026-12-12T03:23:17.939626+00:00",
+      "collected_at": "2026-12-13T02:00:33.502149+00:00",
       "categories": [
         "Cyber"
       ],
@@ -101,7 +179,7 @@
         "exploit",
         "zero-day"
       ],
-      "score": 43.07
+      "score": 34.27
     },
     {
       "id": "607ecdb6947f2e0073a04e37",
@@ -110,14 +188,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T17:09:20+00:00",
-      "collected_at": "2026-12-12T03:23:17.938185+00:00",
+      "collected_at": "2026-12-13T02:00:33.500979+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ransomware"
       ],
-      "score": 42.52
+      "score": 33.72
     },
     {
       "id": "90c2b1824bf8679574baf7b5",
@@ -126,12 +204,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T17:48:35+00:00",
-      "collected_at": "2026-12-12T03:23:17.937239+00:00",
+      "collected_at": "2026-12-13T02:00:33.500207+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 41.27
+      "score": 32.48
     },
     {
       "id": "3a96b5d077b387d5036c7312",
@@ -140,14 +218,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T18:20:25+00:00",
-      "collected_at": "2026-12-12T03:23:17.936766+00:00",
+      "collected_at": "2026-12-13T02:00:33.499820+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 40.98
+      "score": 32.18
     },
     {
       "id": "aa8a4ce47ddccc1a5e66b099",
@@ -156,14 +234,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T12:15:28+00:00",
-      "collected_at": "2026-12-12T03:23:18.177602+00:00",
+      "collected_at": "2026-12-13T02:00:33.875268+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ransomware"
       ],
-      "score": 40.62
+      "score": 31.82
     },
     {
       "id": "90686729c7e530cb41a9900b",
@@ -172,14 +250,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T11:54:55+00:00",
-      "collected_at": "2026-12-12T03:23:18.178135+00:00",
+      "collected_at": "2026-12-13T02:00:33.875740+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 40.48
+      "score": 31.69
     },
     {
       "id": "8bd790caa9f49abfe7a8bf32",
@@ -188,14 +266,14 @@
       "source": "Estadão",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-11T22:10:27+00:00",
-      "collected_at": "2026-12-12T03:23:18.749015+00:00",
+      "collected_at": "2026-12-13T02:00:34.526426+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber"
       ],
-      "score": 40.47
+      "score": 31.68
     },
     {
       "id": "2f94414b98800707407667cb",
@@ -204,14 +282,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T10:58:58+00:00",
-      "collected_at": "2026-12-12T03:23:17.939128+00:00",
+      "collected_at": "2026-12-13T02:00:33.501762+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 40.12
+      "score": 31.32
     },
     {
       "id": "feae0e0ade62672d96f3ee00",
@@ -220,7 +298,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T07:04:46+00:00",
-      "collected_at": "2026-12-12T03:23:17.940551+00:00",
+      "collected_at": "2026-12-13T02:00:33.502918+00:00",
       "categories": [
         "Cyber"
       ],
@@ -228,26 +306,7 @@
         "breach",
         "cyber"
       ],
-      "score": 40.1
-    },
-    {
-      "id": "2fe6b13c67d4e68ef8b5875e",
-      "title": "IA Brasil #1: O momento da IA, Regulação e Cibersegurança com Pedro Franceschi e Victor Lazarte - YouTube - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wWGF0VDIwZTJYUG9jRE4wN3RSYklldFU1MkZhQ3d5ME1HMzlLQnFfekxqZVR1Wll6ay1V?oc=5",
-      "source": "Howl.Link",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-10T20:39:48+00:00",
-      "collected_at": "2026-12-12T03:23:18.756485+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "edr",
-        "regulacao"
-      ],
-      "score": 40.05
+      "score": 31.31
     },
     {
       "id": "d32e43b94bbe0d2bdef96b7b",
@@ -256,12 +315,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T19:28:28+00:00",
-      "collected_at": "2026-12-12T03:23:17.936264+00:00",
+      "collected_at": "2026-12-13T02:00:33.499427+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 39.92
+      "score": 31.13
     },
     {
       "id": "2b8958cfb5fde15529d517fd",
@@ -270,14 +329,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T15:25:18+00:00",
-      "collected_at": "2026-12-12T03:23:18.175384+00:00",
+      "collected_at": "2026-12-13T02:00:33.873413+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 39.85
+      "score": 31.05
     },
     {
       "id": "478378dde510fcfb67b12b60",
@@ -286,14 +345,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T08:56:38+00:00",
-      "collected_at": "2026-12-12T03:23:18.179777+00:00",
+      "collected_at": "2026-12-13T02:00:33.877160+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 39.33
+      "score": 30.53
     },
     {
       "id": "7d0219a3aa172389b4e2e6e9",
@@ -302,12 +361,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T17:30:58+00:00",
-      "collected_at": "2026-12-12T03:23:17.937718+00:00",
+      "collected_at": "2026-12-13T02:00:33.500599+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 39.16
+      "score": 30.36
     },
     {
       "id": "9e577da9427bb9c5a5733ca8",
@@ -316,14 +375,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T13:32:50+00:00",
-      "collected_at": "2026-12-12T03:23:18.177066+00:00",
+      "collected_at": "2026-12-13T02:00:33.874804+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 39.12
+      "score": 30.32
     },
     {
       "id": "df533ffc5afd401334ceebc5",
@@ -332,14 +391,14 @@
       "source": "KrebsOnSecurity",
       "feed": "KrebsOnSecurity",
       "published_at": "2026-12-11T13:07:34+00:00",
-      "collected_at": "2026-12-12T03:23:18.071411+00:00",
+      "collected_at": "2026-12-13T02:00:33.777107+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "botnet"
       ],
-      "score": 38.95
+      "score": 30.16
     },
     {
       "id": "d7ac40f761a2ba97d3768ffd",
@@ -348,12 +407,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T15:01:11+00:00",
-      "collected_at": "2026-12-12T03:23:17.938659+00:00",
+      "collected_at": "2026-12-13T02:00:33.501375+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 38.19
+      "score": 29.39
     },
     {
       "id": "c1756e8f6e9add5b3ad84c35",
@@ -362,7 +421,7 @@
       "source": "Times Brasil | CNBC",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-10T18:22:00+00:00",
-      "collected_at": "2026-12-12T03:23:18.750184+00:00",
+      "collected_at": "2026-12-13T02:00:34.526887+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -371,70 +430,7 @@
         "ciber",
         "risco"
       ],
-      "score": 38.16
-    },
-    {
-      "id": "567e64c2521dc29ec01f6955",
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-11T10:42:05+00:00",
-      "collected_at": "2026-12-12T03:23:18.178678+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "vulnerability"
-      ],
-      "score": 38.01
-    },
-    {
-      "id": "5465aa9f7c4c48de011d7729",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-10T20:18:19+00:00",
-      "collected_at": "2026-12-12T03:23:17.942447+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 37.91
-    },
-    {
-      "id": "5d7adf00986d09715df03f0c",
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-11T14:00:00+00:00",
-      "collected_at": "2026-12-12T03:23:18.176500+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.79
-    },
-    {
-      "id": "d12df635ae0cd7ed4493d042",
-      "title": "Novo framework de privacidade do NIST encara os riscos ocultos da inferência por IA - gamepad.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxRlRrSVpwM2RZSTZUQUlTZzdSQWJwRnREb0VZNjl4WWs5VWJVOEE1VGd0Qi1ia25ucnppSnBiWkExUXU3a3c?oc=5",
-      "source": "gamepad.com.br",
-      "feed": "Google News — GRC",
-      "published_at": "2026-12-09T11:10:05+00:00",
-      "collected_at": "2026-12-12T03:23:19.152467+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risco"
-      ],
-      "score": 19.53
+      "score": 29.36
     }
   ]
 }
