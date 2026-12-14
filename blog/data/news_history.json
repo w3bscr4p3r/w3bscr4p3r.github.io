@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-13T02:00:35.290543+00:00",
+  "updated_at": "2026-12-14T01:55:51.259790+00:00",
   "items": [
+    {
+      "id": "ba65e5f8de9cbf8b428823ae",
+      "title": "RZ3 aponta exigências do BCB 538 e CMN 5.274 para a cibersegurança e governança no setor financeiro - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY3Z1eV80RHZEaU96amg4MGp5MGcyaWtfMkxxTGdlUzF5X3hLVGlBQUlLMU5YQTZ6eU95WkhaUjk1YzNURE9LYlhyVGtQQl9GdHNna1NuelYyNEdQNlZHX3JvNUxMdE5XbmhBT3p4OVZiN2NPMUY1N05QLTZoU2FvVUl2aE9vYTliS2g1b1RXX1pvZE5PaEUwTVZXUVI2Zm1XU3M5RTVYOTRGUlJJQldXSzJrbnA4N1dyWDRkazBFTUJHZF9vRWdvM2t3?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-13T23:10:08+00:00",
+      "collected_at": "2026-12-14T01:55:50.317945+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "governanca"
+      ],
+      "score": 49.93
+    },
+    {
+      "id": "5de4d7fbab72636fa379b8ab",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-13T15:26:13+00:00",
+      "collected_at": "2026-12-14T01:55:49.492594+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.92
+    },
+    {
+      "id": "3f64ff278ecb88cf00e82e41",
+      "title": "Ransomware bate recorde mundial de registros em novembro, mas três levantamentos apontam queda no Brasil - SempreUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTN2STJVQzVKZFp2NHFHaF9XV0pxeW91QURkRGpscGNZcG1ueE1QQkpzZGRlVlJVQ3dveGNCVk1DM2F3VUhQMTB1Zjd3VXNOWnJtSm1YdHdwNTRrX3dMQ1YyanBEQjdWSkY0ZWF1a291WFpSR0JlZU85alRoZmFsT1lPTEpHa3l1NGc?oc=5",
+      "source": "SempreUpdate",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-12T19:30:00+00:00",
+      "collected_at": "2026-12-14T01:55:50.322752+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 32.67
+    },
     {
       "id": "b5a736746d7f07b2bd8e3207",
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -9241,48 +9289,6 @@
       ],
       "tags": [],
       "score": 40.96
-    },
-    {
-      "id": "e473373ce7a5bec62ae9d4ea",
-      "title": "OpenSSH Rushes Patches for ‘SSHole’ Authentication Bypass",
-      "url": "https://www.securityweek.com/openssh-rushes-patches-for-sshole-authentication-bypass/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T12:07:42+00:00",
-      "collected_at": "2026-11-06T17:30:21.910064+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.91
-    },
-    {
-      "id": "c8c8b59ecee89210e98701ff",
-      "title": "OpenAI Model Wrote Its Own Network Code to Get Around Sandbox Restrictions",
-      "url": "https://www.securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T09:33:51+00:00",
-      "collected_at": "2026-11-06T17:30:21.910800+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.91
-    },
-    {
-      "id": "28983440453cdd6ad1541709",
-      "title": "MetaMask says recent attack didn't affect wallet infrastructure",
-      "url": "https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T09:22:28+00:00",
-      "collected_at": "2026-11-06T17:30:21.604190+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.84
     }
   ]
 }

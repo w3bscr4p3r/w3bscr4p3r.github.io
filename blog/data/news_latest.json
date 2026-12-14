@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T02:00:35.290543+00:00",
+  "generated_at": "2026-12-14T01:55:51.259790+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 5,
+  "new_count": 3,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -37,7 +37,7 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "name": "Google News — GRC",
@@ -52,20 +52,52 @@
   ],
   "items": [
     {
+      "id": "ba65e5f8de9cbf8b428823ae",
+      "title": "RZ3 aponta exigências do BCB 538 e CMN 5.274 para a cibersegurança e governança no setor financeiro - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY3Z1eV80RHZEaU96amg4MGp5MGcyaWtfMkxxTGdlUzF5X3hLVGlBQUlLMU5YQTZ6eU95WkhaUjk1YzNURE9LYlhyVGtQQl9GdHNna1NuelYyNEdQNlZHX3JvNUxMdE5XbmhBT3p4OVZiN2NPMUY1N05QLTZoU2FvVUl2aE9vYTliS2g1b1RXX1pvZE5PaEUwTVZXUVI2Zm1XU3M5RTVYOTRGUlJJQldXSzJrbnA4N1dyWDRkazBFTUJHZF9vRWdvM2t3?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-13T23:10:08+00:00",
+      "collected_at": "2026-12-14T01:55:50.317945+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "governanca"
+      ],
+      "score": 49.93
+    },
+    {
+      "id": "5de4d7fbab72636fa379b8ab",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-13T15:26:13+00:00",
+      "collected_at": "2026-12-14T01:55:49.492594+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.92
+    },
+    {
       "id": "b5a736746d7f07b2bd8e3207",
       "title": "EVE Online data breach exposes players' real-world identities",
       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-12T17:50:56+00:00",
-      "collected_at": "2026-12-13T02:00:33.497768+00:00",
+      "collected_at": "2026-12-14T01:55:49.493263+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 43.33
+      "score": 34.02
     },
     {
       "id": "97694832150e9f6e7529e5f5",
@@ -74,7 +106,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T14:15:00+00:00",
-      "collected_at": "2026-12-13T02:00:33.873842+00:00",
+      "collected_at": "2026-12-14T01:55:49.721923+00:00",
       "categories": [
         "CISO",
         "Cyber"
@@ -84,7 +116,23 @@
         "budget",
         "cyber"
       ],
-      "score": 42.09
+      "score": 32.79
+    },
+    {
+      "id": "3f64ff278ecb88cf00e82e41",
+      "title": "Ransomware bate recorde mundial de registros em novembro, mas três levantamentos apontam queda no Brasil - SempreUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTN2STJVQzVKZFp2NHFHaF9XV0pxeW91QURkRGpscGNZcG1ueE1QQkpzZGRlVlJVQ3dveGNCVk1DM2F3VUhQMTB1Zjd3VXNOWnJtSm1YdHdwNTRrX3dMQ1YyanBEQjdWSkY0ZWF1a291WFpSR0JlZU85alRoZmFsT1lPTEpHa3l1NGc?oc=5",
+      "source": "SempreUpdate",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-12T19:30:00+00:00",
+      "collected_at": "2026-12-14T01:55:50.322752+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 32.67
     },
     {
       "id": "b673cf34da463017a6af0710",
@@ -93,14 +141,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-12T15:16:54+00:00",
-      "collected_at": "2026-12-13T02:00:33.498204+00:00",
+      "collected_at": "2026-12-14T01:55:49.493934+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 40.33
+      "score": 31.03
     },
     {
       "id": "153fd323b0555bc407bcf358",
@@ -109,14 +157,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-12T14:10:19+00:00",
-      "collected_at": "2026-12-13T02:00:33.498626+00:00",
+      "collected_at": "2026-12-14T01:55:49.494586+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 39.9
+      "score": 30.59
     },
     {
       "id": "4511c3d18bcac7224f43c231",
@@ -125,12 +173,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-12T10:06:50+00:00",
-      "collected_at": "2026-12-13T02:00:33.872886+00:00",
+      "collected_at": "2026-12-14T01:55:49.720487+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 36.82
+      "score": 27.52
     },
     {
       "id": "d166570d69c33834afc37fc3",
@@ -139,14 +187,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T20:16:48+00:00",
-      "collected_at": "2026-12-13T02:00:33.499026+00:00",
+      "collected_at": "2026-12-14T01:55:49.495219+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 34.94
+      "score": 25.64
     },
     {
       "id": "03b31a6ce1bcdf1e7e579df5",
@@ -155,14 +203,14 @@
       "source": "Brasil Inovador",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-12T05:25:07+00:00",
-      "collected_at": "2026-12-13T02:00:34.525731+00:00",
+      "collected_at": "2026-12-14T01:55:50.320524+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber"
       ],
-      "score": 34.49
+      "score": 25.19
     },
     {
       "id": "12f725c08756f67c96eee8e5",
@@ -171,7 +219,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T09:34:17+00:00",
-      "collected_at": "2026-12-13T02:00:33.502149+00:00",
+      "collected_at": "2026-12-14T01:55:49.500577+00:00",
       "categories": [
         "Cyber"
       ],
@@ -179,7 +227,7 @@
         "exploit",
         "zero-day"
       ],
-      "score": 34.27
+      "score": 24.97
     },
     {
       "id": "607ecdb6947f2e0073a04e37",
@@ -188,14 +236,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T17:09:20+00:00",
-      "collected_at": "2026-12-13T02:00:33.500979+00:00",
+      "collected_at": "2026-12-14T01:55:49.498436+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ransomware"
       ],
-      "score": 33.72
+      "score": 24.42
     },
     {
       "id": "90c2b1824bf8679574baf7b5",
@@ -204,12 +252,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T17:48:35+00:00",
-      "collected_at": "2026-12-13T02:00:33.500207+00:00",
+      "collected_at": "2026-12-14T01:55:49.497133+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 32.48
+      "score": 23.18
     },
     {
       "id": "3a96b5d077b387d5036c7312",
@@ -218,14 +266,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T18:20:25+00:00",
-      "collected_at": "2026-12-13T02:00:33.499820+00:00",
+      "collected_at": "2026-12-14T01:55:49.496507+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 32.18
+      "score": 22.88
     },
     {
       "id": "aa8a4ce47ddccc1a5e66b099",
@@ -234,14 +282,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T12:15:28+00:00",
-      "collected_at": "2026-12-13T02:00:33.875268+00:00",
+      "collected_at": "2026-12-14T01:55:49.724123+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ransomware"
       ],
-      "score": 31.82
+      "score": 22.52
     },
     {
       "id": "90686729c7e530cb41a9900b",
@@ -250,14 +298,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T11:54:55+00:00",
-      "collected_at": "2026-12-13T02:00:33.875740+00:00",
+      "collected_at": "2026-12-14T01:55:49.724870+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 31.69
+      "score": 22.38
     },
     {
       "id": "8bd790caa9f49abfe7a8bf32",
@@ -266,14 +314,14 @@
       "source": "Estadão",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-11T22:10:27+00:00",
-      "collected_at": "2026-12-13T02:00:34.526426+00:00",
+      "collected_at": "2026-12-14T01:55:50.318697+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber"
       ],
-      "score": 31.68
+      "score": 22.37
     },
     {
       "id": "2f94414b98800707407667cb",
@@ -282,14 +330,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T10:58:58+00:00",
-      "collected_at": "2026-12-13T02:00:33.501762+00:00",
+      "collected_at": "2026-12-14T01:55:49.499903+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 31.32
+      "score": 22.02
     },
     {
       "id": "feae0e0ade62672d96f3ee00",
@@ -298,7 +346,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T07:04:46+00:00",
-      "collected_at": "2026-12-13T02:00:33.502918+00:00",
+      "collected_at": "2026-12-14T01:55:49.501860+00:00",
       "categories": [
         "Cyber"
       ],
@@ -306,7 +354,7 @@
         "breach",
         "cyber"
       ],
-      "score": 31.31
+      "score": 22.0
     },
     {
       "id": "d32e43b94bbe0d2bdef96b7b",
@@ -315,12 +363,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T19:28:28+00:00",
-      "collected_at": "2026-12-13T02:00:33.499427+00:00",
+      "collected_at": "2026-12-14T01:55:49.495871+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 31.13
+      "score": 21.82
     },
     {
       "id": "2b8958cfb5fde15529d517fd",
@@ -329,14 +377,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T15:25:18+00:00",
-      "collected_at": "2026-12-13T02:00:33.873413+00:00",
+      "collected_at": "2026-12-14T01:55:49.721248+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 31.05
+      "score": 21.75
     },
     {
       "id": "478378dde510fcfb67b12b60",
@@ -345,14 +393,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T08:56:38+00:00",
-      "collected_at": "2026-12-13T02:00:33.877160+00:00",
+      "collected_at": "2026-12-14T01:55:49.727081+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 30.53
+      "score": 21.23
     },
     {
       "id": "7d0219a3aa172389b4e2e6e9",
@@ -361,12 +409,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-11T17:30:58+00:00",
-      "collected_at": "2026-12-13T02:00:33.500599+00:00",
+      "collected_at": "2026-12-14T01:55:49.497777+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 30.36
+      "score": 21.06
     },
     {
       "id": "9e577da9427bb9c5a5733ca8",
@@ -375,62 +423,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-11T13:32:50+00:00",
-      "collected_at": "2026-12-13T02:00:33.874804+00:00",
+      "collected_at": "2026-12-14T01:55:49.723405+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 30.32
-    },
-    {
-      "id": "df533ffc5afd401334ceebc5",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "KrebsOnSecurity",
-      "feed": "KrebsOnSecurity",
-      "published_at": "2026-12-11T13:07:34+00:00",
-      "collected_at": "2026-12-13T02:00:33.777107+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "botnet"
-      ],
-      "score": 30.16
-    },
-    {
-      "id": "d7ac40f761a2ba97d3768ffd",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-11T15:01:11+00:00",
-      "collected_at": "2026-12-13T02:00:33.501375+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 29.39
-    },
-    {
-      "id": "c1756e8f6e9add5b3ad84c35",
-      "title": "EXCLUSIVO CNBC: CEO da IBM alerta para riscos da IA à cibersegurança e aposta em computação quântica - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbGZydFV5Zmw2eEdqUXktaGtyWnVnRzhQaXE1Y0ZVYzN3VTVEbTdVMnl5QXVfdlV6T2E2TzhYV1FDY3BOVThxRWJIQ2xxVkZxZkNRVkd1RnlIek0xYkJ4M2p1cDE2eDVlSmswYThSdXdzejV2OGM0ZkZucWRQSEJ2cVNLTXFfLTZWTkZxUG4tdWtndDFHcTd5VjEwWXN1SDhxcElpR2RtV0VpT18tZVFGWUU0VGNpRHpBb3EyTTBHcw?oc=5",
-      "source": "Times Brasil | CNBC",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-10T18:22:00+00:00",
-      "collected_at": "2026-12-13T02:00:34.526887+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "risco"
-      ],
-      "score": 29.36
+      "score": 21.02
     }
   ]
 }
