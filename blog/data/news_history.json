@@ -1,6 +1,364 @@
 {
-  "updated_at": "2026-12-14T01:55:51.259790+00:00",
+  "updated_at": "2026-12-15T07:40:48.622769+00:00",
   "items": [
+    {
+      "id": "bfaead64131b352c764798a9",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-15T07:29:12+00:00",
+      "collected_at": "2026-12-15T07:40:46.828359+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 46.42
+    },
+    {
+      "id": "21c6daed1344803d7426cd95",
+      "title": "DataRunk alerta que 88% dos ataques de ransomware ocorrem fora do expediente corporativo - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2tCc3VZbjNjNVhxQnJvQXBGeU1oaG9uTjc1QnkyZlpDaHpHMXpfOWZJZmJESHU3Y1ZKMjVpVUVDdTVsdWtyMVpHbHY1eno3MXpvS1R3T20zNGNCQW1ERHRrNExTUEpiTURTV3VtOW5KcmlHUWN1dW1xTHRDWkZwVFpjeUhVQTYySThSRjZMaHlMeld5RzlsWGhUWGY3MWRGamV3UFhEdmFKT21XaTM2cVRPaFFsTDhWZVE?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-15T05:45:04+00:00",
+      "collected_at": "2026-12-15T07:40:47.746942+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 45.25
+    },
+    {
+      "id": "d5c1ea80becc79e0231b0d86",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T21:56:54+00:00",
+      "collected_at": "2026-12-15T07:40:46.828729+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.22
+    },
+    {
+      "id": "227ba9ef035aee2ef39d1246",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T20:59:49+00:00",
+      "collected_at": "2026-12-15T07:40:46.829080+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 40.35
+    },
+    {
+      "id": "9ecf4bcffef4b9d9fd76e8af",
+      "title": "Proposta de criação de agência nacional para cibersegurança é debatida no Senado - Metrô News Jornal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDlEUlNpaEc5M29BQkM1LXZLZDNKSVZvaGx6bVNTWG1LOERhVjYzdzk4ZWl0X1pabHpSQlZUVk82S0F2d0VreDg4eThMREZBNTRhblN5Tm9XNUJXUXlUajhUSzI5ejE3c3gyaTlvb2x4aW1EekMwc0hOeU9ROEJlblUzSUQ5RXhDaWN0R3NWRThtZEttaTFjcnAwZXVUSjJlWk5sUVRmSGlYZw?oc=5",
+      "source": "Metrô News Jornal",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-14T20:13:00+00:00",
+      "collected_at": "2026-12-15T07:40:47.747345+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 38.04
+    },
+    {
+      "id": "6e199ef61ad1de0aa7a1dc60",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T19:32:22+00:00",
+      "collected_at": "2026-12-15T07:40:46.829413+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.28
+    },
+    {
+      "id": "79a690925842ed2f45d2efd7",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T16:36:17+00:00",
+      "collected_at": "2026-12-15T07:40:46.829742+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 40.64
+    },
+    {
+      "id": "226097e6346cc58abb03b26a",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T15:01:11+00:00",
+      "collected_at": "2026-12-15T07:40:46.830080+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 36.52
+    },
+    {
+      "id": "df7a3b241e206b3e0fe89246",
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T14:27:10+00:00",
+      "collected_at": "2026-12-15T07:40:47.223060+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ransomware"
+      ],
+      "score": 39.8
+    },
+    {
+      "id": "07793aa94901d414ac1303ce",
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T14:20:20+00:00",
+      "collected_at": "2026-12-15T07:40:47.223469+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 37.76
+    },
+    {
+      "id": "1b77478e9f3178c54708d04a",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T14:04:56+00:00",
+      "collected_at": "2026-12-15T07:40:46.830406+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "phishing"
+      ],
+      "score": 37.66
+    },
+    {
+      "id": "378921ec9e7d5e3e9faaf5c8",
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T13:30:05+00:00",
+      "collected_at": "2026-12-15T07:40:47.223854+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cve",
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 46.43
+    },
+    {
+      "id": "d707fb162ed0d5d1a5ee8928",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T12:53:26+00:00",
+      "collected_at": "2026-12-15T07:40:46.830726+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.69
+    },
+    {
+      "id": "bc70b660e086f953171b48e3",
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T12:53:15+00:00",
+      "collected_at": "2026-12-15T07:40:47.224256+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber",
+        "soc"
+      ],
+      "score": 40.69
+    },
+    {
+      "id": "f012fc58210d92f67d463250",
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T12:19:01+00:00",
+      "collected_at": "2026-12-15T07:40:47.224637+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 38.97
+    },
+    {
+      "id": "f64d3c095c3232814fad9493",
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T12:06:52+00:00",
+      "collected_at": "2026-12-15T07:40:47.225022+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 38.89
+    },
+    {
+      "id": "c0ff0806aa28f61be8816bca",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T11:46:23+00:00",
+      "collected_at": "2026-12-15T07:40:46.831059+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.26
+    },
+    {
+      "id": "0631d0b5061a4846633d956a",
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T11:03:06+00:00",
+      "collected_at": "2026-12-15T07:40:47.225406+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.98
+    },
+    {
+      "id": "b7ec5e7b94d2fe1ac420a9be",
+      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "collected_at": "2026-12-15T07:40:47.225802+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 36.46
+    },
+    {
+      "id": "f0e21df7fdbc36938d1c1292",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T10:40:07+00:00",
+      "collected_at": "2026-12-15T07:40:46.831379+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 38.33
+    },
+    {
+      "id": "8fc3ffa9fb8db58815e459c0",
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T09:26:25+00:00",
+      "collected_at": "2026-12-15T07:40:47.226225+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 35.85
+    },
+    {
+      "id": "3710d8689c87795e1567aa76",
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-14T09:02:47+00:00",
+      "collected_at": "2026-12-15T07:40:47.226600+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 37.7
+    },
+    {
+      "id": "8273eed947910f5256fb0818",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-14T08:44:29+00:00",
+      "collected_at": "2026-12-15T07:40:46.831700+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 34.08
+    },
     {
       "id": "ba65e5f8de9cbf8b428823ae",
       "title": "RZ3 aponta exigências do BCB 538 e CMN 5.274 para a cibersegurança e governança no setor financeiro - Brasil Inovador",
@@ -8930,365 +9288,6 @@
         "ransomware"
       ],
       "score": 40.72
-    },
-    {
-      "id": "2cfb8ae184731e87718a9149",
-      "title": "Hackers pull off $133 million French bank heist via service provider",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-07T15:25:35+00:00",
-      "collected_at": "2026-11-07T16:27:27.263835+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.6
-    },
-    {
-      "id": "ee6d9deb57ffea9bcad7f984",
-      "title": "CTM360 Exposes Fake Gift Card Scams Exploiting Trusted Brands",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-07T14:10:19+00:00",
-      "collected_at": "2026-11-07T16:27:27.264593+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 45.61
-    },
-    {
-      "id": "dcfa9fafbf4d9d9a86338606",
-      "title": "SonicWall Patches Exploited SonicOS Vulnerability That Weakens VPN Logins",
-      "url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-07T10:16:23+00:00",
-      "collected_at": "2026-11-07T16:27:27.644149+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 45.59
-    },
-    {
-      "id": "290111c2b0b4024c402f5af6",
-      "title": "Cibersegurança Avança E Se Sofistica, Mas Riscos Seguem O Mesmo Ritmo - Nitro News Brasil",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORnJsaDBwVTk5OS1BTnBUSXNHYjRYc3F2dkJWTUpacXhJbFZ3VUtOTTV4M1hmMWdpQU1DdEE3SWRlRHNNOXg5LXlRUnJSVDZEMmVLQnUyNkF3WWQzWTdlMFdiS3ROanVIbm50WU54RUg5OTF5YXJ2RWh1Y1Rfb3B0UTBGQ2dCdzFrWXRQb1RXNHJUbTg?oc=5",
-      "source": "Nitro News Brasil",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-07T02:01:36+00:00",
-      "collected_at": "2026-11-07T16:27:28.111276+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "risco"
-      ],
-      "score": 45.39
-    },
-    {
-      "id": "0f9bc66ddeda96f56688f854",
-      "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-07T00:00:55+00:00",
-      "collected_at": "2026-11-07T16:27:27.265081+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 40.11
-    },
-    {
-      "id": "c88ce15c84f520297eda4680",
-      "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
-      "url": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T22:27:25+00:00",
-      "collected_at": "2026-11-07T16:27:27.265563+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 39.5
-    },
-    {
-      "id": "6782cd0318efb04dd59cf684",
-      "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
-      "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T20:24:19+00:00",
-      "collected_at": "2026-11-07T16:27:27.266030+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 36.7
-    },
-    {
-      "id": "c7c4fa8b21870e55a060585d",
-      "title": "Fake security tools on GitHub push backdoors and infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T18:46:52+00:00",
-      "collected_at": "2026-11-07T16:27:27.266499+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 34.57
-    },
-    {
-      "id": "e5f9d915a830c81881c47671",
-      "title": "Brasil | Serpro revela ataque cibernético em massa ao Gov.br - DPL News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUwtRWlWTi1kZlZmVDRSTDl2THdlcmpOdl9iOGlJUUwybk16N0JTX0U0OXBldTQ5VzNWaGhidGMwOElReDJ4T296YlJkbGJobnphUS03aEVGUmpkTDU4LXByUEpiWkNVTTYycGNzZm9wT04xd0VGbWZ1My1FN2UtNmR3Ry1SUQ?oc=5",
-      "source": "DPL News",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-06T18:42:20+00:00",
-      "collected_at": "2026-11-07T16:27:28.105301+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 35.54
-    },
-    {
-      "id": "473b65b5038ef41c412ebc6e",
-      "title": "Japan Announces Emergency Cybersecurity Package Following a Wave of Attacks",
-      "url": "https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T18:28:41+00:00",
-      "collected_at": "2026-11-07T16:27:27.644724+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 35.95
-    },
-    {
-      "id": "e63f3610d341918b516927a9",
-      "title": "A cibersegurança do indivíduo: um desafio que ultrapassa os ativos digitais - JOTA Info",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVHFnNC1QQmpRdDl3eU5sWWZUbUNkbm9uUWNiSnR4Y0ttdUQzbnotdzBfc1NwaDRqYjV5M0k0NHFfajYtNWN0VDNpbzJ5c2MxblhyQXRoM0NMT19HX2llRXJDQ1d5czNzMjhxMDhOTmpZLXFFQkhyNGNxSlljUm15d29rbDNNOWlrXy14ZjR1V1hLeGw2YklPdERyaDBHRndIdV9fVFRrTzlGcW52WWhOS1FCdGE1YXVBUXpPQTJOZGdCbG1vQTd1SlJCUDVBVjRGVy1JUHJTSEtRSDg?oc=5",
-      "source": "JOTA Info",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-06T18:08:13+00:00",
-      "collected_at": "2026-11-07T16:27:28.103643+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 33.82
-    },
-    {
-      "id": "822902b0ab44d262fdf2db96",
-      "title": "QNAP says hackers breaching NAS devices in Plex2Shell attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/qnap-says-hackers-breaching-nas-devices-in-plex2shell-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T17:04:23+00:00",
-      "collected_at": "2026-11-06T17:30:21.600849+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 46.33
-    },
-    {
-      "id": "8ce52b04eae8e75021d38745",
-      "title": "Veeam warns of Software Appliance boot failures on AMD EPYC hosts",
-      "url": "https://www.bleepingcomputer.com/news/security/veeam-software-appliance-vms-fail-to-boot-on-amd-epyc-hosts/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T15:25:31+00:00",
-      "collected_at": "2026-11-06T17:30:21.601547+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.19
-    },
-    {
-      "id": "9e7551b263e96c1f3b14aa4a",
-      "title": "Japão anuncia pacote emergencial de cibersegurança após onda de ataques - Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEhpZzJfUW9iaDR5RXFvZHRIN1hLMXk4SlVnVDN6TE9rcnhDRFV2Sko2bjNMTXZtR3NyS3RVdllRQjU1Rlp5ZjdBeUpXZ193SnMzZ2h2MGhlZVlvV2FYb2hrNkpCR3haQjdhNVlXQzc2ckF6a0IzcVdOZGFuTzR6b0RuaGdiRFlDcU9XUS1CY1ZzVnpUV0o5UG1XYWVBX3hUWWxua2d0Zw?oc=5",
-      "source": "Brasil 247",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-06T15:24:33+00:00",
-      "collected_at": "2026-11-06T17:30:22.331874+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 43.18
-    },
-    {
-      "id": "bfd625c1a7b092e7873ac978",
-      "title": "IMSI vs IMEI: What Your Phone Broadcasts and Who Can Read It",
-      "url": "https://www.bleepingcomputer.com/news/security/imsi-vs-imei-what-your-phone-broadcasts-and-who-can-read-it/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T15:00:10+00:00",
-      "collected_at": "2026-11-06T17:30:21.602224+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.03
-    },
-    {
-      "id": "22c1226ed74a5fa11745853b",
-      "title": "In Other News: Trezor Implant, LLMJacking Bills Hit $1M, SAP Flaws Weaponized Within Days",
-      "url": "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T14:40:09+00:00",
-      "collected_at": "2026-11-06T17:30:21.905518+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.9
-    },
-    {
-      "id": "b9d84da81794fd987d9f0f21",
-      "title": "Chainalysis says breach exposed credentials for all customers",
-      "url": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T14:17:07+00:00",
-      "collected_at": "2026-11-06T17:30:21.602867+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 45.25
-    },
-    {
-      "id": "e5b0abeaa41381767182c895",
-      "title": "DigiCert Data Breach Impacts Business Customer Information",
-      "url": "https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T14:00:07+00:00",
-      "collected_at": "2026-11-06T17:30:21.906296+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 45.14
-    },
-    {
-      "id": "02ad076740720b54090f2934",
-      "title": "OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line",
-      "url": "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T13:19:52+00:00",
-      "collected_at": "2026-11-06T17:30:21.907055+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 42.88
-    },
-    {
-      "id": "8bf35f58a9615f767c7887ce",
-      "title": "US Agencies Urge Organizations to Harden Refrigeration Controllers",
-      "url": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T13:02:26+00:00",
-      "collected_at": "2026-11-06T17:30:21.907790+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.26
-    },
-    {
-      "id": "d9a7d8650afc988ae9c1a5cc",
-      "title": "Grocery Giant Ahold Delhaize Estimates Financial Toll of October Cyberattack",
-      "url": "https://www.securityweek.com/grocery-giant-ahold-delhaize-estimates-financial-toll-of-october-cyberattack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T12:47:55+00:00",
-      "collected_at": "2026-11-06T17:30:21.908558+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 42.67
-    },
-    {
-      "id": "a1a9069d38a0014cac396999",
-      "title": "D-Link warns of multiple zero-days in DGS-3130 Series switches",
-      "url": "https://www.bleepingcomputer.com/news/security/d-link-warns-of-multiple-zero-days-in-dgs-3130-series-switches/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-06T12:37:22+00:00",
-      "collected_at": "2026-11-06T17:30:21.603534+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 44.6
-    },
-    {
-      "id": "b02d6df96cb626c5887aefb7",
-      "title": "Researchers Find Residential Proxies on White House Network",
-      "url": "https://www.securityweek.com/researchers-find-residential-proxies-on-white-house-network/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-06T12:16:13+00:00",
-      "collected_at": "2026-11-06T17:30:21.909302+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.96
     }
   ]
 }
