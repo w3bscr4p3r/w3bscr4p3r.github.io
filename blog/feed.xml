@@ -4,8 +4,128 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 04:45:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:55:48 +0000</lastBuildDate>
 <item>
+<title>Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/</link>
+<guid isPermaLink="false">bd03996b87ba0974b3adf60f</guid>
+<pubDate>Wed, 16 Dec 2026 19:04:36 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>24-year-old Oracle24Shell database flaw lets remote hackers run commands</title>
+<link>https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/</link>
+<guid isPermaLink="false">e24738ecb3dc0d784ab11861</guid>
+<pubDate>Wed, 16 Dec 2026 18:15:05 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>GoHacking e Venturus lançam solução de cibersegurança contra riscos pós-quânticos no Brasil - Brasil Inovador</title>
+<link>https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmN4ZUUwZkVNUkRMeFhsbWpudWNtUWlfU1dUZm9QTWgxSXNHQS0weU9fQVA3T0c4dUp4WXdfTlhtaW0zaC0yZlhMNEhNSlZnZUtzQlFSWVhRVDBiZXlxWDBMWEtJMEt4UFpuRE5mbWVIQlh1MnlCdXVadHNndW9IU2pwdXlnbi1JN3VZOE9XSWQySDlPSGUxcV9XRlRHOWR4MG9jcWJDcjZNREgxR0FBM0RXZXM2M3JYdng5QzV5RQ?oc=5</link>
+<guid isPermaLink="false">80396a3a05abb6577645e5dc</guid>
+<pubDate>Wed, 16 Dec 2026 17:50:09 +0000</pubDate>
+<description>Categorias: Cyber, GRC. Fonte: Brasil Inovador.</description>
+</item><item>
+<title>RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives</title>
+<link>https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/</link>
+<guid isPermaLink="false">e0cb8252c5448d73f471ce1a</guid>
+<pubDate>Wed, 16 Dec 2026 16:46:07 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Ministério das Comunicações destaca proteção de redes e infraestruturas digitais como prioridade para a segurança do Brasil - Governo Federal</title>
+<link>https://news.google.com/rss/articles/CBMihwJBVV95cUxQVmxNUXU3NjV6OER6elRiVDd0VG1KWG1vU3NLSUQyV0JFZnBQcmhPZzhlQThpQVpZcDVrTW1zU3hMekhjT1VKRktQYmkyN2JraGxsS3JSQ053VkJLcjgxVHNDaVduS2szRGdjUnhmeU5vcFhZZ3M1eHRIVFBSX1ZXZUdtM3NwSEVtbk5rMUNRRkdUU2NHTkxIMzkxQnFTUFlmZ2RZUU1aT0duU2tiWWU0NkdFMW5MSWNCZkJETTZ0bnFVbm4tOXpmbmxPQ0J0TWpXREt6SUxJbFVfem5GSlZlQURBWlN0Z2UxNVBhTXpTRzNWUmh0NEszVzA5MUpXSHJ6Q2s2TWoxOA?oc=5</link>
+<guid isPermaLink="false">681da44aecfe73c2c9fcb5c7</guid>
+<pubDate>Wed, 16 Dec 2026 16:14:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: Governo Federal.</description>
+</item><item>
+<title>CISA warns of critical VMware vCenter Server flaw exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/</link>
+<guid isPermaLink="false">64a978bdd409a7125c5a9039</guid>
+<pubDate>Wed, 16 Dec 2026 15:28:51 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure</title>
+<link>https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/</link>
+<guid isPermaLink="false">5270a151b2eff1788a75d9e6</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:10 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Recently Patched FortiWeb Vulnerability Comes Under Attack</title>
+<link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
+<guid isPermaLink="false">f06589aa073523f79d6b6eaf</guid>
+<pubDate>Wed, 16 Dec 2026 14:22:28 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Oracle Patches 797 Vulnerabilities With December 2026 CSPU</title>
+<link>https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/</link>
+<guid isPermaLink="false">bd7262fa0fc68a7d2032ffc7</guid>
+<pubDate>Wed, 16 Dec 2026 13:05:45 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</title>
+<link>https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/</link>
+<guid isPermaLink="false">71131174259531971547f6d0</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:23 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Trend Micro Hacked via NemesIIS Vulnerability</title>
+<link>https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/</link>
+<guid isPermaLink="false">801a1afb0e454421737fec55</guid>
+<pubDate>Wed, 16 Dec 2026 12:30:20 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
+<link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
+<guid isPermaLink="false">7687e943f93529653dafbe50</guid>
+<pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</title>
+<link>https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</link>
+<guid isPermaLink="false">8ed7aaf737edf2417518b0d0</guid>
+<pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</title>
+<link>https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</link>
+<guid isPermaLink="false">485bf1b23d5a20beaa46eda0</guid>
+<pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Microsoft fixes Windows Hello issues caused by December updates</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</link>
+<guid isPermaLink="false">7a7ddd950bde1aa7272d5bf3</guid>
+<pubDate>Wed, 16 Dec 2026 10:54:04 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Allstate blames service disruptions on AI-driven cyberattacks</title>
+<link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
+<guid isPermaLink="false">a41c737a5e4ef54a6c9fbe94</guid>
+<pubDate>Wed, 16 Dec 2026 09:34:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
+<link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
+<guid isPermaLink="false">45e4d3fa86527459057f7733</guid>
+<pubDate>Wed, 16 Dec 2026 09:30:43 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>CISA: Ransomware gangs now exploiting VMware auth bypass flaw</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</link>
+<guid isPermaLink="false">309216d0ff75bbf81b1f35e1</guid>
+<pubDate>Wed, 16 Dec 2026 08:29:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
+<link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
+<guid isPermaLink="false">fd272fda438c617a5affab7e</guid>
+<pubDate>Wed, 16 Dec 2026 08:18:44 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Insurance giant MetLife discloses breach of groups benefits portals</title>
+<link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
+<guid isPermaLink="false">79a0197c49bdeb750195ca6b</guid>
+<pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
 <title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
 <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
 <guid isPermaLink="false">0cd4b975df2107d87d48085a</guid>
@@ -125,125 +245,5 @@
 <guid isPermaLink="false">8d88fb112635f122e3a4a9a5</guid>
 <pubDate>Tue, 15 Dec 2026 09:54:27 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Hackers automate NemesIIS exploitation with self-spreading malware</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link>
-<guid isPermaLink="false">0d71e7bbcc26fbb66a65d4c4</guid>
-<pubDate>Tue, 15 Dec 2026 08:55:30 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Barnes &amp; Noble discloses data breach exposing customer info</title>
-<link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
-<guid isPermaLink="false">bfaead64131b352c764798a9</guid>
-<pubDate>Tue, 15 Dec 2026 07:29:12 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>DataRunk alerta que 88% dos ataques de ransomware ocorrem fora do expediente corporativo - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2tCc3VZbjNjNVhxQnJvQXBGeU1oaG9uTjc1QnkyZlpDaHpHMXpfOWZJZmJESHU3Y1ZKMjVpVUVDdTVsdWtyMVpHbHY1eno3MXpvS1R3T20zNGNCQW1ERHRrNExTUEpiTURTV3VtOW5KcmlHUWN1dW1xTHRDWkZwVFpjeUhVQTYySThSRjZMaHlMeld5RzlsWGhUWGY3MWRGamV3UFhEdmFKT21XaTM2cVRPaFFsTDhWZVE?oc=5</link>
-<guid isPermaLink="false">21c6daed1344803d7426cd95</guid>
-<pubDate>Tue, 15 Dec 2026 05:45:04 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>Hackers poison Popup Maker plugin feed to backdoor WordPress websites</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
-<guid isPermaLink="false">d5c1ea80becc79e0231b0d86</guid>
-<pubDate>Mon, 14 Dec 2026 21:56:54 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Official Windows Mailbird installer compromised to push malware</title>
-<link>https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/</link>
-<guid isPermaLink="false">227ba9ef035aee2ef39d1246</guid>
-<pubDate>Mon, 14 Dec 2026 20:59:49 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Proposta de criação de agência nacional para cibersegurança é debatida no Senado - Metrô News Jornal</title>
-<link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDlEUlNpaEc5M29BQkM1LXZLZDNKSVZvaGx6bVNTWG1LOERhVjYzdzk4ZWl0X1pabHpSQlZUVk82S0F2d0VreDg4eThMREZBNTRhblN5Tm9XNUJXUXlUajhUSzI5ejE3c3gyaTlvb2x4aW1EekMwc0hOeU9ROEJlblUzSUQ5RXhDaWN0R3NWRThtZEttaTFjcnAwZXVUSjJlWk5sUVRmSGlYZw?oc=5</link>
-<guid isPermaLink="false">9ecf4bcffef4b9d9fd76e8af</guid>
-<pubDate>Mon, 14 Dec 2026 20:13:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Metrô News Jornal.</description>
-</item><item>
-<title>Critical Python fastcore flaw unpatched 5 months after disclosure</title>
-<link>https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/</link>
-<guid isPermaLink="false">6e199ef61ad1de0aa7a1dc60</guid>
-<pubDate>Mon, 14 Dec 2026 19:32:22 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Akira ransomware disrupted in global takedown of 300 servers, domains</title>
-<link>https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</link>
-<guid isPermaLink="false">79a690925842ed2f45d2efd7</guid>
-<pubDate>Mon, 14 Dec 2026 16:36:17 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Backup is now a security control: Building the 2027 MSP stack</title>
-<link>https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/</link>
-<guid isPermaLink="false">226097e6346cc58abb03b26a</guid>
-<pubDate>Mon, 14 Dec 2026 15:01:11 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Suspected Kazu Ransomware Operator Arrested in Morocco</title>
-<link>https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/</link>
-<guid isPermaLink="false">df7a3b241e206b3e0fe89246</guid>
-<pubDate>Mon, 14 Dec 2026 14:27:10 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents</title>
-<link>https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/</link>
-<guid isPermaLink="false">07793aa94901d414ac1303ce</guid>
-<pubDate>Mon, 14 Dec 2026 14:20:20 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails</title>
-<link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
-<guid isPermaLink="false">1b77478e9f3178c54708d04a</guid>
-<pubDate>Mon, 14 Dec 2026 14:04:56 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Critical Vite Vulnerability Exploited Before CVE Publication</title>
-<link>https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</link>
-<guid isPermaLink="false">378921ec9e7d5e3e9faaf5c8</guid>
-<pubDate>Mon, 14 Dec 2026 13:30:05 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Microsoft: Windows Server 2016 reaches end of support next month</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</link>
-<guid isPermaLink="false">d707fb162ed0d5d1a5ee8928</guid>
-<pubDate>Mon, 14 Dec 2026 12:53:26 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks</title>
-<link>https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</link>
-<guid isPermaLink="false">bc70b660e086f953171b48e3</guid>
-<pubDate>Mon, 14 Dec 2026 12:53:15 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>MedCom Solutions Data Breach Affects 500,000 People</title>
-<link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
-<guid isPermaLink="false">f012fc58210d92f67d463250</guid>
-<pubDate>Mon, 14 Dec 2026 12:19:01 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Deloitte Notifies US Employees of Payroll Data Breach</title>
-<link>https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</link>
-<guid isPermaLink="false">f64d3c095c3232814fad9493</guid>
-<pubDate>Mon, 14 Dec 2026 12:06:52 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Microsoft says December security updates may fail on some PCs</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</link>
-<guid isPermaLink="false">c0ff0806aa28f61be8816bca</guid>
-<pubDate>Mon, 14 Dec 2026 11:46:23 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</title>
-<link>https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</link>
-<guid isPermaLink="false">0631d0b5061a4846633d956a</guid>
-<pubDate>Mon, 14 Dec 2026 11:03:06 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</title>
-<link>https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/</link>
-<guid isPermaLink="false">b7ec5e7b94d2fe1ac420a9be</guid>
-<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
 </item>
 </channel></rss>

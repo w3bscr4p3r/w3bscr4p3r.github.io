@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T04:45:32.273196+00:00",
+  "generated_at": "2026-12-16T19:55:48.280506+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 21,
+  "new_count": 20,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "name": "KrebsOnSecurity",
@@ -32,12 +32,12 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 9
+      "items": 10
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 10
+      "items": 11
     },
     {
       "name": "Google News — GRC",
@@ -52,20 +52,331 @@
   ],
   "items": [
     {
-      "id": "a419cb711117380fb35571a4",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "id": "80396a3a05abb6577645e5dc",
+      "title": "GoHacking e Venturus lançam solução de cibersegurança contra riscos pós-quânticos no Brasil - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmN4ZUUwZkVNUkRMeFhsbWpudWNtUWlfU1dUZm9QTWgxSXNHQS0weU9fQVA3T0c4dUp4WXdfTlhtaW0zaC0yZlhMNEhNSlZnZUtzQlFSWVhRVDBiZXlxWDBMWEtJMEt4UFpuRE5mbWVIQlh1MnlCdXVadHNndW9IU2pwdXlnbi1JN3VZOE9XSWQySDlPSGUxcV9XRlRHOWR4MG9jcWJDcjZNREgxR0FBM0RXZXM2M3JYdng5QzV5RQ?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-16T17:50:09+00:00",
+      "collected_at": "2026-12-16T19:55:47.394244+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "risco"
+      ],
+      "score": 50.19
+    },
+    {
+      "id": "64a978bdd409a7125c5a9039",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-15T20:53:52+00:00",
-      "collected_at": "2026-12-16T04:45:30.643856+00:00",
+      "published_at": "2026-12-16T15:28:51+00:00",
+      "collected_at": "2026-12-16T19:55:46.677483+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 46.77
+    },
+    {
+      "id": "bd03996b87ba0974b3adf60f",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T19:04:36+00:00",
+      "collected_at": "2026-12-16T19:55:46.676260+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 46.17
+    },
+    {
+      "id": "45e4d3fa86527459057f7733",
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T09:30:43+00:00",
+      "collected_at": "2026-12-16T19:55:46.907128+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 45.95
+    },
+    {
+      "id": "309216d0ff75bbf81b1f35e1",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T08:29:14+00:00",
+      "collected_at": "2026-12-16T19:55:46.679022+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "ransomware"
+      ],
+      "score": 45.55
+    },
+    {
+      "id": "8ed7aaf737edf2417518b0d0",
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T11:18:31+00:00",
+      "collected_at": "2026-12-16T19:55:46.906246+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 44.65
+    },
+    {
+      "id": "fd272fda438c617a5affab7e",
+      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T08:18:44+00:00",
+      "collected_at": "2026-12-16T19:55:46.907568+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 43.98
+    },
+    {
+      "id": "e24738ecb3dc0d784ab11861",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T18:15:05+00:00",
+      "collected_at": "2026-12-16T19:55:46.676689+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.35
+    },
+    {
+      "id": "f06589aa073523f79d6b6eaf",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T14:22:28+00:00",
+      "collected_at": "2026-12-16T19:55:46.903964+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "score": 42.34
+    },
+    {
+      "id": "e0cb8252c5448d73f471ce1a",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T16:46:07+00:00",
+      "collected_at": "2026-12-16T19:55:46.677091+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.77
+    },
+    {
+      "id": "801a1afb0e454421737fec55",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T12:30:20+00:00",
+      "collected_at": "2026-12-16T19:55:46.905336+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "score": 41.61
+    },
+    {
+      "id": "79a0197c49bdeb750195ca6b",
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T07:19:18+00:00",
+      "collected_at": "2026-12-16T19:55:46.679420+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 43.44
+      "score": 41.6
+    },
+    {
+      "id": "681da44aecfe73c2c9fcb5c7",
+      "title": "Ministério das Comunicações destaca proteção de redes e infraestruturas digitais como prioridade para a segurança do Brasil - Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVmxNUXU3NjV6OER6elRiVDd0VG1KWG1vU3NLSUQyV0JFZnBQcmhPZzhlQThpQVpZcDVrTW1zU3hMekhjT1VKRktQYmkyN2JraGxsS3JSQ053VkJLcjgxVHNDaVduS2szRGdjUnhmeU5vcFhZZ3M1eHRIVFBSX1ZXZUdtM3NwSEVtbk5rMUNRRkdUU2NHTkxIMzkxQnFTUFlmZ2RZUU1aT0duU2tiWWU0NkdFMW5MSWNCZkJETTZ0bnFVbm4tOXpmbmxPQ0J0TWpXREt6SUxJbFVfem5GSlZlQURBWlN0Z2UxNVBhTXpTRzNWUmh0NEszVzA5MUpXSHJ6Q2s2TWoxOA?oc=5",
+      "source": "Governo Federal",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-16T16:14:00+00:00",
+      "collected_at": "2026-12-16T19:55:47.393788+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.56
+    },
+    {
+      "id": "7687e943f93529653dafbe50",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T11:31:30+00:00",
+      "collected_at": "2026-12-16T19:55:46.905766+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.23
+    },
+    {
+      "id": "5270a151b2eff1788a75d9e6",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T15:00:10+00:00",
+      "collected_at": "2026-12-16T19:55:46.677883+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.08
+    },
+    {
+      "id": "485bf1b23d5a20beaa46eda0",
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T11:08:31+00:00",
+      "collected_at": "2026-12-16T19:55:46.906676+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.08
+    },
+    {
+      "id": "a41c737a5e4ef54a6c9fbe94",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T09:34:00+00:00",
+      "collected_at": "2026-12-16T19:55:46.678657+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.47
+    },
+    {
+      "id": "bd7262fa0fc68a7d2032ffc7",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T13:05:45+00:00",
+      "collected_at": "2026-12-16T19:55:46.904448+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.34
+    },
+    {
+      "id": "71131174259531971547f6d0",
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-16T13:00:23+00:00",
+      "collected_at": "2026-12-16T19:55:46.904895+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.31
+    },
+    {
+      "id": "7a7ddd950bde1aa7272d5bf3",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-16T10:54:04+00:00",
+      "collected_at": "2026-12-16T19:55:46.678292+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.49
+    },
+    {
+      "id": "a419cb711117380fb35571a4",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-15T20:53:52+00:00",
+      "collected_at": "2026-12-16T19:55:46.679791+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 37.54
     },
     {
       "id": "0cd4b975df2107d87d48085a",
@@ -74,12 +385,12 @@
       "source": "KrebsOnSecurity",
       "feed": "KrebsOnSecurity",
       "published_at": "2026-12-16T03:00:29+00:00",
-      "collected_at": "2026-12-16T04:45:30.801273+00:00",
+      "collected_at": "2026-12-16T19:55:46.828585+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 42.32
+      "score": 36.42
     },
     {
       "id": "edc5252ba64decca58344fa9",
@@ -88,7 +399,7 @@
       "source": "TI INSIDE Online",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-15T18:01:00+00:00",
-      "collected_at": "2026-12-16T04:45:31.444616+00:00",
+      "collected_at": "2026-12-16T19:55:47.394658+00:00",
       "categories": [
         "Cyber"
       ],
@@ -96,321 +407,7 @@
         "ataque",
         "ransomware"
       ],
-      "score": 41.82
-    },
-    {
-      "id": "c2312fead330923a276931ee",
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T12:28:46+00:00",
-      "collected_at": "2026-12-16T04:45:30.932118+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 41.67
-    },
-    {
-      "id": "a65f40badb3a84a15a38a5e0",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T16:00:30+00:00",
-      "collected_at": "2026-12-16T04:45:30.645467+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 41.54
-    },
-    {
-      "id": "1a9a410e605f418aee0165c3",
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T12:54:33+00:00",
-      "collected_at": "2026-12-16T04:45:30.931521+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "supply chain"
-      ],
-      "score": 40.34
-    },
-    {
-      "id": "0d71e7bbcc26fbb66a65d4c4",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T08:55:30+00:00",
-      "collected_at": "2026-12-16T04:45:30.647473+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "malware"
-      ],
-      "score": 40.29
-    },
-    {
-      "id": "678d2daa2bb9bde3375e7bde",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T11:37:57+00:00",
-      "collected_at": "2026-12-16T04:45:30.932738+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 39.84
-    },
-    {
-      "id": "2a65c75c12dae73ab910dcc6",
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T11:29:22+00:00",
-      "collected_at": "2026-12-16T04:45:30.933314+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 39.78
-    },
-    {
-      "id": "4e974c6564f903455ed56a98",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T16:18:25+00:00",
-      "collected_at": "2026-12-16T04:45:30.644959+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "phishing"
-      ],
-      "score": 39.66
-    },
-    {
-      "id": "a4bfc6e4ee54b368dc5af94f",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T20:00:03+00:00",
-      "collected_at": "2026-12-16T04:45:30.644411+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.59
-    },
-    {
-      "id": "fa49f6357f1b5207dcf371fe",
-      "title": "Brasil enfrenta explosão de hackers em 2026 e inteligência artificial pode ampliar ameaças em 2027 - BitNotícias",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEU0Z3drVUdWYV9iNjVTYlBPNWpkRktXcXRZTERGaG4yNkhVMXk3NGRIYkVjSVRqMDdQaFdIdGswd0drVGI3OVhMQzhJcVhUWHRXTFY4ZDAtY0xhV3RSZGU4dXE5MFRNaWhlb2pzcXplVi1xR3JVSjBkU0xSMzZpb25Semd0RFBDRkNnYWptd3M?oc=5",
-      "source": "BitNotícias",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-15T21:00:47+00:00",
-      "collected_at": "2026-12-16T04:45:31.445226+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ameaca"
-      ],
-      "score": 39.49
-    },
-    {
-      "id": "7d40dd3acab60ad246f1b564",
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T15:01:11+00:00",
-      "collected_at": "2026-12-16T04:45:30.645979+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cloud security"
-      ],
-      "score": 39.16
-    },
-    {
-      "id": "42c54fee96467a8ead636a15",
-      "title": "Debatedores defendem criação de agência nacional de cibersegurança para coordenar combate a ataques digitais - Capital Digital",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOWtTNTEtVkJiNDhpdUhhMXJlQ0l0eW51UkVNZHExYm1MUEZ6VDlQeU5SVlhzRnh5Y0ZHSGNkajI4YnNucXJhWWxMb2FaV1pEc1ctRnloUm9pRUhlSFFJNTF2OXlrVTYtZmJEMkxCQTBiQnA3a2dZcnIxMjlGQnhGTUNhVVN1b2VGTmxBNW91UGZENWtQbjdZWXl1azhJV0UwUVVab0V4NWVRSG5XUEhfZ2tEMS01Zk1UaUNzQ3FoUUU0dFN4ZnQ3MFlnUk94YlVqZHpRWkVn?oc=5",
-      "source": "Capital Digital",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-15T16:04:07+00:00",
-      "collected_at": "2026-12-16T04:45:31.445816+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 39.06
-    },
-    {
-      "id": "b9320bba64776996dd483693",
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T17:26:33+00:00",
-      "collected_at": "2026-12-16T04:45:30.929163+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.6
-    },
-    {
-      "id": "be6f178e0fb6a9084c366096",
-      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T13:24:51+00:00",
-      "collected_at": "2026-12-16T04:45:30.930354+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 38.53
-    },
-    {
-      "id": "0518409457a3c58614053c09",
-      "title": "Aurascape Raises $55 Million in Series B Funding",
-      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T16:32:56+00:00",
-      "collected_at": "2026-12-16T04:45:30.929758+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.25
-    },
-    {
-      "id": "bfaead64131b352c764798a9",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T07:29:12+00:00",
-      "collected_at": "2026-12-16T04:45:30.648512+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 38.23
-    },
-    {
-      "id": "a143e32d267c25ad5f54d373",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T11:14:19+00:00",
-      "collected_at": "2026-12-16T04:45:30.646481+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 37.69
-    },
-    {
-      "id": "21c6daed1344803d7426cd95",
-      "title": "DataRunk alerta que 88% dos ataques de ransomware ocorrem fora do expediente corporativo - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2tCc3VZbjNjNVhxQnJvQXBGeU1oaG9uTjc1QnkyZlpDaHpHMXpfOWZJZmJESHU3Y1ZKMjVpVUVDdTVsdWtyMVpHbHY1eno3MXpvS1R3T20zNGNCQW1ERHRrNExTUEpiTURTV3VtOW5KcmlHUWN1dW1xTHRDWkZwVFpjeUhVQTYySThSRjZMaHlMeld5RzlsWGhUWGY3MWRGamV3UFhEdmFKT21XaTM2cVRPaFFsTDhWZVE?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-15T05:45:04+00:00",
-      "collected_at": "2026-12-16T04:45:31.449798+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 37.05
-    },
-    {
-      "id": "aea342bda829375b739d0d7c",
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-15T13:19:29+00:00",
-      "collected_at": "2026-12-16T04:45:30.930933+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.0
-    },
-    {
-      "id": "ae6f11d77cac5f0ca5938503",
-      "title": "Contacta aponta que excesso de ferramentas fragiliza a cibersegurança e defende modelo SASE - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSE9SODl1eUxUZnQtTmtWeS05ZW83YWxHc2t2VlZhZkNDcXZGbzhFaHlMM1d4dnVIaTVBaEcycV9IYXdpNXRxa0dENXg0aFlXZDFmejBrLWNVemhRUjdnaXBjU21SZ3gtLWJodVJBaUxjc2dsd3hoTUdCUV9mMHhNYlZZUnctZ2NkSGVNQmMyVjNLSUM4R0xHUEwwUzJuN05nRGNtVEptZXhMQTVKUVU0TVljd2ktVG5ROFBzZzhURQ?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-15T11:55:03+00:00",
-      "collected_at": "2026-12-16T04:45:31.446376+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 35.95
-    },
-    {
-      "id": "8d88fb112635f122e3a4a9a5",
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-15T09:54:27+00:00",
-      "collected_at": "2026-12-16T04:45:30.646987+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 35.67
+      "score": 35.92
     },
     {
       "id": "ba65e5f8de9cbf8b428823ae",
@@ -419,7 +416,7 @@
       "source": "Brasil Inovador",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-13T23:10:08+00:00",
-      "collected_at": "2026-12-16T04:45:31.450749+00:00",
+      "collected_at": "2026-12-16T19:55:47.398788+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -428,7 +425,7 @@
         "ciber",
         "governanca"
       ],
-      "score": 30.16
+      "score": 24.26
     }
   ]
 }
