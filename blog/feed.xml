@@ -4,8 +4,140 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 19:55:48 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:36:33 +0000</lastBuildDate>
 <item>
+<title>FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
+<link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
+<guid isPermaLink="false">862f24ee053f5ed404f14d41</guid>
+<pubDate>Thu, 17 Dec 2026 15:29:51 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>NemesIIS exploitation: From reconnaissance to ransomware</title>
+<link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
+<guid isPermaLink="false">ee1e19fee2ec494124ebb3e3</guid>
+<pubDate>Thu, 17 Dec 2026 15:01:11 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Redis Development Systems Hacked, Customer Data Exposed</title>
+<link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link>
+<guid isPermaLink="false">5283cd9655c051e1b756b142</guid>
+<pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Hackers now exploit max-severity SAP NetWeaver flaw in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</link>
+<guid isPermaLink="false">450ea8101d7ec17db00cef95</guid>
+<pubDate>Thu, 17 Dec 2026 14:27:54 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Galípolo: preocupação com cibersegurança se elevou nos últimos meses no Brasil e no mundo - UOL Economia</title>
+<link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTkdRMFhOSUZBYXhuLUh6NDV0T3ktUDlReHppQ0ZWdzJWU3FUNW9ES2RSdEFDZkp6SElYVEhoWHowT2ZSYlhQZFBwaGpXMXpZUi1FX2hSV2RqWC01TVFyNjJfVDJkaER1V01WRTZNU1RVTjVMOWRqVlhnN2ZQWTU5bEdERTB6anhkRThBTkFkNkIwWnBUd0dJVDBjZGtqd3otMTJ0MVllN21pdmViaUM2N3hzcHhmdm56Wm44WU40dUdNbWFPbFdtYThIZzhfTW1Wd0I0UTZsdnJWckhDWlExTy1yaVFWenRGNXNfWThR?oc=5</link>
+<guid isPermaLink="false">ca8b818432025956475c5d3f</guid>
+<pubDate>Thu, 17 Dec 2026 14:20:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: UOL Economia.</description>
+</item><item>
+<title>EXCLUSIVO: Brasil tem 72% mais ataques digitais que a média mundial em meio à onda chamada de ciberpandemia - Times Brasil | CNBC</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPVU0zREpxN050dU8xTVc4TDJqbVZ4ZDJVUDlaV2Y2dUpaeWt5ZmllU3JOemNnUVhQeHNOYXp0OGNqamhPN3FuelZadzJZNjQ1VWdxRXhlblQ4RFNXVE9OUzJLVXVLaGdwN2hzR2JFZ21ubmdOZDJhaTZEeU1qQWVCREw3SDhNN3ROQ1g2Nm13?oc=5</link>
+<guid isPermaLink="false">a428cecd2d9096b8d11727ed</guid>
+<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: Times Brasil | CNBC.</description>
+</item><item>
+<title>TikTok fined $2 bilion in Europe over addictive design</title>
+<link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
+<guid isPermaLink="false">de3ff4b83da0a3f49e524c18</guid>
+<pubDate>Thu, 17 Dec 2026 13:24:48 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
+<link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
+<guid isPermaLink="false">dd049335d9e3559e69ad0ffa</guid>
+<pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Microsoft: Users may need to reinstall Windows to fix update failures</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
+<guid isPermaLink="false">ef219634742dc601cfb64754</guid>
+<pubDate>Thu, 17 Dec 2026 12:21:42 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
+<link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
+<guid isPermaLink="false">8044a2bb62c531e442641c5e</guid>
+<pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Microsoft: Windows IIS2Bleed flaw now exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link>
+<guid isPermaLink="false">8e525627074f3419f6f224e4</guid>
+<pubDate>Thu, 17 Dec 2026 11:19:46 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
+<link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
+<guid isPermaLink="false">fda46cb969328e770cfa08eb</guid>
+<pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title>
+<link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link>
+<guid isPermaLink="false">cd8c975311b7ccf9d6d7dc06</guid>
+<pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>New GhostBroker Android malware uses 133 exploits to root devices</title>
+<link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
+<guid isPermaLink="false">0da667245cb52bc1ad268a7a</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Empresas planejam elevar gasto com cibersegurança - Valor Econômico</title>
+<link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcUhkbTdzV09wTl9VUlA1MVlyOUJsQ3JKSjZiZTlGVUdWdDMyaGJBb3BNdFRaaXVqZ1VpdUhhR2RfbS1KYUNZTjd5a3BKSUcxbHhhYmUtaHJwLUROMXQwUkxta3lHU0VrUWdFd3E4M05LdzUyRlJNdmpnVUllOGowU295Z1Bqc0pZMXJxREtDd1M5aFlOLWNEWlhTMHBqZFFKWHFJcGtkQjJaMVXSAboBQVVfeXFMT00ycG5HbUc0c3UzMm90ZDlDR0FwaWthVWZFcDhWT3JVcV9XYVdJWkR0Ujh1aTZ0eUstcGJNaGVSb0dNMXJCaWpPeE5PeHVtRnYxazM4dmRoVW53eU9FZG80WTBSa0VwWEt6cGF5UDBoR1JyNWU1VEhvc01QTGo4ODdYejNmOVV2OUZ3ZHNGRndxdjNYOWFZamNGdGhUSm1Bdl95aGNfNTZkMlVHaG9COTZTTWhkdkZSaklR?oc=5</link>
+<guid isPermaLink="false">4b4c957adc69166770f83a99</guid>
+<pubDate>Thu, 17 Dec 2026 08:10:08 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: Valor Econômico.</description>
+</item><item>
+<title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
+<link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
+<guid isPermaLink="false">3a9447efc7bc60aee2166c44</guid>
+<pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>US Justice Department confirms cyberattack amid AI hacking wave</title>
+<link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+<guid isPermaLink="false">8606e6508de29990b989eeb9</guid>
+<pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Luxury watchmaker OMEGA discloses data breach impacting customers</title>
+<link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
+<guid isPermaLink="false">40a62666a4b54ef567e7ce2c</guid>
+<pubDate>Wed, 16 Dec 2026 22:32:21 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Hostelworld data breach exposes guest bookings, contact details</title>
+<link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
+<guid isPermaLink="false">450a70ab2670dda60feae16f</guid>
+<pubDate>Wed, 16 Dec 2026 21:37:40 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Resy dining reservation service taken offline after security incident</title>
+<link>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</link>
+<guid isPermaLink="false">6b4678eb966fb52fcbaab2bd</guid>
+<pubDate>Wed, 16 Dec 2026 20:46:03 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Hackers exploit critical FortiWeb flaw to create rogue admin accounts</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</link>
+<guid isPermaLink="false">f45c910894877da599ad17c0</guid>
+<pubDate>Wed, 16 Dec 2026 20:42:34 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Anatel descarta ser uma reguladora universal da cibersegurança no Brasil - ConvergenciaDigital</title>
+<link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPNzZkeDU2R1NtbmNzRnZmYTVOU0FlNWo5Wlh1bGVqWFYyVmxZS0lTSG5VQjR6dmx1ck9LMjhQbXRtM0JEaC02T0xYUUFpWGlMa3lOR19UREZjMTZMbVcxYjE4VFF6SGdDQjZ2NWtZWDVnYlRkMWlfZjZLaEpRT2ZtOTQyb0o1VzRyb3pNb3FQWUFmWE1zMW4tdGtYWDR2Y3JYR3lqLUR2Y194Mm8yVEJ1MDFLaGg4N2toSHc?oc=5</link>
+<guid isPermaLink="false">105cb0feccd88c5280151414</guid>
+<pubDate>Wed, 16 Dec 2026 20:40:10 +0000</pubDate>
+<description>Categorias: Cyber, GRC. Fonte: ConvergenciaDigital.</description>
+</item><item>
 <title>Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/</link>
 <guid isPermaLink="false">bd03996b87ba0974b3adf60f</guid>
@@ -112,138 +244,6 @@
 <link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</link>
 <guid isPermaLink="false">309216d0ff75bbf81b1f35e1</guid>
 <pubDate>Wed, 16 Dec 2026 08:29:14 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
-<link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
-<guid isPermaLink="false">fd272fda438c617a5affab7e</guid>
-<pubDate>Wed, 16 Dec 2026 08:18:44 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Insurance giant MetLife discloses breach of groups benefits portals</title>
-<link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
-<guid isPermaLink="false">79a0197c49bdeb750195ca6b</guid>
-<pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
-<link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-<guid isPermaLink="false">0cd4b975df2107d87d48085a</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: KrebsOnSecurity.</description>
-</item><item>
-<title>Brasil enfrenta explosão de hackers em 2026 e inteligência artificial pode ampliar ameaças em 2027 - BitNotícias</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxObEU0Z3drVUdWYV9iNjVTYlBPNWpkRktXcXRZTERGaG4yNkhVMXk3NGRIYkVjSVRqMDdQaFdIdGswd0drVGI3OVhMQzhJcVhUWHRXTFY4ZDAtY0xhV3RSZGU4dXE5MFRNaWhlb2pzcXplVi1xR3JVSjBkU0xSMzZpb25Semd0RFBDRkNnYWptd3M?oc=5</link>
-<guid isPermaLink="false">fa49f6357f1b5207dcf371fe</guid>
-<pubDate>Tue, 15 Dec 2026 21:00:47 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BitNotícias.</description>
-</item><item>
-<title>Hackers breach Redsys payment gateway, 500,000 credit cards exposed</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
-<guid isPermaLink="false">a419cb711117380fb35571a4</guid>
-<pubDate>Tue, 15 Dec 2026 20:53:52 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
-<link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
-<guid isPermaLink="false">a4bfc6e4ee54b368dc5af94f</guid>
-<pubDate>Tue, 15 Dec 2026 20:00:03 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Ataques de ransomware caem 40,6% no Brasil, na contramão de recorde global, mostra Cohesity - TI INSIDE Online</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTU5cnRNTkk3RjBkSW0zU1U2LUpQbjJKSVJBVE9PbkY4M3U3NGloYUo1N3RiUVNGNVRKd3RPRElfcDQ3NW1LeVJOSXVyWTFGWDZLTll5WVQtdU0xSjhicDl6Sm1SbHVmMUNTM3JhSk1tc1VseVFVZy1yeXBVOVhpVjNSX1pzTVdRN1JrelpZbkhDbVEyVDNRcWtXWFNYWk12REJYeDBiMktVdFV4eFdGWEVOakZUamdjRlhBZWNGREE?oc=5</link>
-<guid isPermaLink="false">edc5252ba64decca58344fa9</guid>
-<pubDate>Tue, 15 Dec 2026 18:01:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: TI INSIDE Online.</description>
-</item><item>
-<title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
-<link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
-<guid isPermaLink="false">b9320bba64776996dd483693</guid>
-<pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Aurascape Raises $55 Million in Series B Funding</title>
-<link>https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</link>
-<guid isPermaLink="false">0518409457a3c58614053c09</guid>
-<pubDate>Tue, 15 Dec 2026 16:32:56 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
-<guid isPermaLink="false">4e974c6564f903455ed56a98</guid>
-<pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Debatedores defendem criação de agência nacional de cibersegurança para coordenar combate a ataques digitais - Capital Digital</title>
-<link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOWtTNTEtVkJiNDhpdUhhMXJlQ0l0eW51UkVNZHExYm1MUEZ6VDlQeU5SVlhzRnh5Y0ZHSGNkajI4YnNucXJhWWxMb2FaV1pEc1ctRnloUm9pRUhlSFFJNTF2OXlrVTYtZmJEMkxCQTBiQnA3a2dZcnIxMjlGQnhGTUNhVVN1b2VGTmxBNW91UGZENWtQbjdZWXl1azhJV0UwUVVab0V4NWVRSG5XUEhfZ2tEMS01Zk1UaUNzQ3FoUUU0dFN4ZnQ3MFlnUk94YlVqZHpRWkVn?oc=5</link>
-<guid isPermaLink="false">42c54fee96467a8ead636a15</guid>
-<pubDate>Tue, 15 Dec 2026 16:04:07 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Capital Digital.</description>
-</item><item>
-<title>Trend Micro discloses data breach after NemesIIS attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
-<guid isPermaLink="false">a65f40badb3a84a15a38a5e0</guid>
-<pubDate>Tue, 15 Dec 2026 16:00:30 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Cloud security: Credentials can be rotated, but trust can&#x27;t</title>
-<link>https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</link>
-<guid isPermaLink="false">7d40dd3acab60ad246f1b564</guid>
-<pubDate>Tue, 15 Dec 2026 15:01:11 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
-<link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
-<guid isPermaLink="false">be6f178e0fb6a9084c366096</guid>
-<pubDate>Tue, 15 Dec 2026 13:24:51 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</title>
-<link>https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</link>
-<guid isPermaLink="false">aea342bda829375b739d0d7c</guid>
-<pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</title>
-<link>https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</link>
-<guid isPermaLink="false">1a9a410e605f418aee0165c3</guid>
-<pubDate>Tue, 15 Dec 2026 12:54:33 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Vulnerability Exploited in Chrome Among 347 Fixed by Apple</title>
-<link>https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</link>
-<guid isPermaLink="false">c2312fead330923a276931ee</guid>
-<pubDate>Tue, 15 Dec 2026 12:28:46 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Contacta aponta que excesso de ferramentas fragiliza a cibersegurança e defende modelo SASE - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNSE9SODl1eUxUZnQtTmtWeS05ZW83YWxHc2t2VlZhZkNDcXZGbzhFaHlMM1d4dnVIaTVBaEcycV9IYXdpNXRxa0dENXg0aFlXZDFmejBrLWNVemhRUjdnaXBjU21SZ3gtLWJodVJBaUxjc2dsd3hoTUdCUV9mMHhNYlZZUnctZ2NkSGVNQmMyVjNLSUM4R0xHUEwwUzJuN05nRGNtVEptZXhMQTVKUVU0TVljd2ktVG5ROFBzZzhURQ?oc=5</link>
-<guid isPermaLink="false">ae6f11d77cac5f0ca5938503</guid>
-<pubDate>Tue, 15 Dec 2026 11:55:03 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</title>
-<link>https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</link>
-<guid isPermaLink="false">678d2daa2bb9bde3375e7bde</guid>
-<pubDate>Tue, 15 Dec 2026 11:37:57 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</title>
-<link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link>
-<guid isPermaLink="false">2a65c75c12dae73ab910dcc6</guid>
-<pubDate>Tue, 15 Dec 2026 11:29:22 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Woolworths reports $180 million sales loss after cyberattacks</title>
-<link>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</link>
-<guid isPermaLink="false">a143e32d267c25ad5f54d373</guid>
-<pubDate>Tue, 15 Dec 2026 11:14:19 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Microsoft warns of freezes, performance issues on PCs without TPM</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
-<guid isPermaLink="false">8d88fb112635f122e3a4a9a5</guid>
-<pubDate>Tue, 15 Dec 2026 09:54:27 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: BleepingComputer.</description>
 </item>
 </channel></rss>
