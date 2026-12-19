@@ -4,8 +4,62 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Fri, 18 Dec 2026 16:15:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:28:38 +0000</lastBuildDate>
 <item>
+<title>GitHub &#x27;fixes&#x27; in OpenAI Codex, Claude Code bug reports push malware</title>
+<link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
+<guid isPermaLink="false">b1a9ebda426cac0512270256</guid>
+<pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
+<link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
+<guid isPermaLink="false">caf4be38e024270a5133dc62</guid>
+<pubDate>Sat, 19 Dec 2026 15:17:34 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</title>
+<link>https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</link>
+<guid isPermaLink="false">bd64bcee45bae706de0dd951</guid>
+<pubDate>Sat, 19 Dec 2026 12:58:06 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Russian Jailed in US for Role in ICS Hacking Spree</title>
+<link>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</link>
+<guid isPermaLink="false">2bfce5e8daa299a61957e052</guid>
+<pubDate>Sat, 19 Dec 2026 12:24:27 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Quest Diagnostics breach exposes health data of 2.45 million patients</title>
+<link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
+<guid isPermaLink="false">28e0ffefaaaead3f4b438d71</guid>
+<pubDate>Fri, 18 Dec 2026 22:41:27 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>FreshBooks takes accounting platform offline after security threat</title>
+<link>https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/</link>
+<guid isPermaLink="false">0639bf75c1dab31726625e1f</guid>
+<pubDate>Fri, 18 Dec 2026 21:11:31 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Polish energy giants hit by cyberattacks disrupting gas station sales</title>
+<link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
+<guid isPermaLink="false">f200703d811e3a8e57fca63e</guid>
+<pubDate>Fri, 18 Dec 2026 20:12:09 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Side-channel attack could leak 1Password vault data to any site</title>
+<link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
+<guid isPermaLink="false">5524b7324573268aac0d4d6a</guid>
+<pubDate>Fri, 18 Dec 2026 19:54:51 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Vivalto Santé cria cargos de CDAO e CISO para acelerar IA e Cibersegurança - Wintech.pt</title>
+<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxQdG44aXI3LUIzZ1lGUDl4ZWhpRGp0cVRLZHpIWE1iM0k4NGxiNXJOSEFDMGp5MGJuN252UUVQeUI5dDF1M1FGaUJGeXZTUktLZXpjb01Dcm5mMjV1VjZZbEQ3THdlV2lwZXJ4MThZWGFiemhCSzJhUlhvb2pXZkdKUFJ3TTVVV18wbDhqWFJJLXVHWVo2UnUybmpaQ1ZxdF9Ka0NtUWMxd00tcFdCMG9ydVUxNXNjdw?oc=5</link>
+<guid isPermaLink="false">8cd8cd510d8ad00c72162c0c</guid>
+<pubDate>Fri, 18 Dec 2026 18:52:43 +0000</pubDate>
+<description>Categorias: CISO, Cyber. Fonte: Wintech.pt.</description>
+</item><item>
 <title>Chatbots Are Your Frontline and Your Biggest Risk</title>
 <link>https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/</link>
 <guid isPermaLink="false">e9549d1c269775ee5fd75c4e</guid>
@@ -190,60 +244,6 @@
 <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link>
 <guid isPermaLink="false">8e525627074f3419f6f224e4</guid>
 <pubDate>Thu, 17 Dec 2026 11:19:46 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
-<link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
-<guid isPermaLink="false">fda46cb969328e770cfa08eb</guid>
-<pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title>
-<link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link>
-<guid isPermaLink="false">cd8c975311b7ccf9d6d7dc06</guid>
-<pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>New GhostBroker Android malware uses 133 exploits to root devices</title>
-<link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
-<guid isPermaLink="false">0da667245cb52bc1ad268a7a</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Empresas planejam elevar gasto com cibersegurança - Valor Econômico</title>
-<link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcUhkbTdzV09wTl9VUlA1MVlyOUJsQ3JKSjZiZTlGVUdWdDMyaGJBb3BNdFRaaXVqZ1VpdUhhR2RfbS1KYUNZTjd5a3BKSUcxbHhhYmUtaHJwLUROMXQwUkxta3lHU0VrUWdFd3E4M05LdzUyRlJNdmpnVUllOGowU295Z1Bqc0pZMXJxREtDd1M5aFlOLWNEWlhTMHBqZFFKWHFJcGtkQjJaMVXSAboBQVVfeXFMT00ycG5HbUc0c3UzMm90ZDlDR0FwaWthVWZFcDhWT3JVcV9XYVdJWkR0Ujh1aTZ0eUstcGJNaGVSb0dNMXJCaWpPeE5PeHVtRnYxazM4dmRoVW53eU9FZG80WTBSa0VwWEt6cGF5UDBoR1JyNWU1VEhvc01QTGo4ODdYejNmOVV2OUZ3ZHNGRndxdjNYOWFZamNGdGhUSm1Bdl95aGNfNTZkMlVHaG9COTZTTWhkdkZSaklR?oc=5</link>
-<guid isPermaLink="false">4b4c957adc69166770f83a99</guid>
-<pubDate>Thu, 17 Dec 2026 08:10:08 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Valor Econômico.</description>
-</item><item>
-<title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
-<link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
-<guid isPermaLink="false">3a9447efc7bc60aee2166c44</guid>
-<pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>US Justice Department confirms cyberattack amid AI hacking wave</title>
-<link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
-<guid isPermaLink="false">8606e6508de29990b989eeb9</guid>
-<pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Luxury watchmaker OMEGA discloses data breach impacting customers</title>
-<link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
-<guid isPermaLink="false">40a62666a4b54ef567e7ce2c</guid>
-<pubDate>Wed, 16 Dec 2026 22:32:21 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Hostelworld data breach exposes guest bookings, contact details</title>
-<link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
-<guid isPermaLink="false">450a70ab2670dda60feae16f</guid>
-<pubDate>Wed, 16 Dec 2026 21:37:40 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Resy dining reservation service taken offline after security incident</title>
-<link>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</link>
-<guid isPermaLink="false">6b4678eb966fb52fcbaab2bd</guid>
-<pubDate>Wed, 16 Dec 2026 20:46:03 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: BleepingComputer.</description>
 </item>
 </channel></rss>

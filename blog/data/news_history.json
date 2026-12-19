@@ -1,6 +1,151 @@
 {
-  "updated_at": "2026-12-18T16:15:26.468780+00:00",
+  "updated_at": "2026-12-19T15:28:38.094452+00:00",
   "items": [
+    {
+      "id": "b1a9ebda426cac0512270256",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-19T15:26:32+00:00",
+      "collected_at": "2026-12-19T15:28:36.444191+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 44.49
+    },
+    {
+      "id": "caf4be38e024270a5133dc62",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-19T15:17:34+00:00",
+      "collected_at": "2026-12-19T15:28:36.444638+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 46.43
+    },
+    {
+      "id": "bd64bcee45bae706de0dd951",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-19T12:58:06+00:00",
+      "collected_at": "2026-12-19T15:28:36.738010+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 45.52
+    },
+    {
+      "id": "2bfce5e8daa299a61957e052",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-19T12:24:27+00:00",
+      "collected_at": "2026-12-19T15:28:36.738457+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ics"
+      ],
+      "score": 43.31
+    },
+    {
+      "id": "28e0ffefaaaead3f4b438d71",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-18T22:41:27+00:00",
+      "collected_at": "2026-12-19T15:28:36.445075+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "ics"
+      ],
+      "score": 41.47
+    },
+    {
+      "id": "0639bf75c1dab31726625e1f",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-18T21:11:31+00:00",
+      "collected_at": "2026-12-19T15:28:36.445495+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "threat"
+      ],
+      "score": 37.39
+    },
+    {
+      "id": "f200703d811e3a8e57fca63e",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-18T20:12:09+00:00",
+      "collected_at": "2026-12-19T15:28:36.445922+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 37.0
+    },
+    {
+      "id": "5524b7324573268aac0d4d6a",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-18T19:54:51+00:00",
+      "collected_at": "2026-12-19T15:28:36.446346+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.39
+    },
+    {
+      "id": "8cd8cd510d8ad00c72162c0c",
+      "title": "Vivalto Santé cria cargos de CDAO e CISO para acelerar IA e Cibersegurança - Wintech.pt",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdG44aXI3LUIzZ1lGUDl4ZWhpRGp0cVRLZHpIWE1iM0k4NGxiNXJOSEFDMGp5MGJuN252UUVQeUI5dDF1M1FGaUJGeXZTUktLZXpjb01Dcm5mMjV1VjZZbEQ3THdlV2lwZXJ4MThZWGFiemhCSzJhUlhvb2pXZkdKUFJ3TTVVV18wbDhqWFJJLXVHWVo2UnUybmpaQ1ZxdF9Ka0NtUWMxd00tcFdCMG9ydVUxNXNjdw?oc=5",
+      "source": "Wintech.pt",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-18T18:52:43+00:00",
+      "collected_at": "2026-12-19T15:28:38.088269+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "ciber",
+        "ciso"
+      ],
+      "score": 44.99
+    },
     {
       "id": "e9549d1c269775ee5fd75c4e",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -531,6 +676,22 @@
         "malware"
       ],
       "score": 45.43
+    },
+    {
+      "id": "2f84efb74b23a2859d7b5aad",
+      "title": "Protean Secures CERT-In Empanelment for Information Security Audits - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpFdjVwM25FX1FBMWNDb2JfdWZ6NmlsT3RDT1FjRHBCM0puU2V0bzA4eDJ0VWRPeUVXbEttaFA5WktVNGE4ekhmNjU0SXBwa2tmSzltN0lLeEs4OEQ5QWNNRmZxUVNfLUZjbGplUmVBVFAtbWNySDh1a3FLY19Jbm5ZUUl2cDhIM190NjFPR3ZaSTU2c05TMjRhbV9TZ0lHZE9STjhucC1kME1LM0NKclhzc09iZHF3VVZlQ2pBUHdjeWVfY3c?oc=5",
+      "source": "TradingView",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-17T09:11:00+00:00",
+      "collected_at": "2026-12-19T15:28:37.686884+00:00",
+      "categories": [
+        "GRC"
+      ],
+      "tags": [
+        "audit"
+      ],
+      "score": 21.39
     },
     {
       "id": "4b4c957adc69166770f83a99",
@@ -9144,162 +9305,6 @@
         "zero-day"
       ],
       "score": 45.95
-    },
-    {
-      "id": "0131f2b5b373eb10d34828ed",
-      "title": "Brasil sofre 487 mil ataques hacker, entra no top 4 de ransomware e criminosos ampliam ataques com IA e criptomoedas - BitNotícias",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTHhJN2lQU0RPbFhMTHlVNmFRRF9Ucnh6cGtWTGhkV3JnRENvdnZPcDZpdGY3MDZYc0RXSG1RSlRrNnNkemNMekhhbkdoVFVfTUxvNERwS2FSYVFLNm9fUEVZemFWZFBQRklNSDVoaTV0Z2FGcF9oSG84S1FjV0ZsYy1ralFxeDBiZXZ1Zm1haUJadnJRUS1qcQ?oc=5",
-      "source": "BitNotícias",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-12T23:00:22+00:00",
-      "collected_at": "2026-11-13T17:45:17.804351+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 38.71
-    },
-    {
-      "id": "7874b5f9c1215f8bc4c3d927",
-      "title": "New worm-like 'SCKit' malware targets MSPs in ScreenConnect attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-worm-like-sckit-malware-targets-msps-in-screenconnect-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T22:53:10+00:00",
-      "collected_at": "2026-11-13T17:45:16.957387+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 37.16
-    },
-    {
-      "id": "3a973d09eaaa8d2751e4fd1c",
-      "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-      "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T19:51:16+00:00",
-      "collected_at": "2026-11-13T17:45:16.958422+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 41.48
-    },
-    {
-      "id": "4706ccd44d2209318891fed6",
-      "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T19:12:55+00:00",
-      "collected_at": "2026-11-13T17:45:16.958779+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 36.23
-    },
-    {
-      "id": "46ed553d62942633bcf2dd7b",
-      "title": "New Windows SignDrop zero-day gives hackers SYSTEM privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T16:04:00+00:00",
-      "collected_at": "2026-11-12T18:20:34.836494+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 45.61
-    },
-    {
-      "id": "23a8bf2deb464641062a637c",
-      "title": "Apache Patches Critical HTTP Server RCE Found by Anthropic, Google",
-      "url": "https://www.securityweek.com/apache-patches-critical-http-server-rce-found-by-anthropic-google/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-12T15:38:31+00:00",
-      "collected_at": "2026-11-12T18:20:35.285426+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 43.95
-    },
-    {
-      "id": "5c1e61a7295cb9b78dc53419",
-      "title": "Police dismantle Gootloader, CastleRAT, StealC malware infrastructure",
-      "url": "https://www.bleepingcomputer.com/news/security/police-dismantles-gootloader-castlerat-stealc-malware-infrastructure/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T15:07:20+00:00",
-      "collected_at": "2026-11-12T18:20:34.837081+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 43.25
-    },
-    {
-      "id": "496371450760d4174f1cd6bd",
-      "title": "Your Endpoint Management Platform Could Be Your Biggest Security Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/your-endpoint-management-platform-could-be-your-biggest-security-risk/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T15:00:10+00:00",
-      "collected_at": "2026-11-12T18:20:34.837734+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "score": 43.2
-    },
-    {
-      "id": "2763d5e60d29512683190bb4",
-      "title": "Apify rotates API tokens, prompts 2FA resets after breach",
-      "url": "https://www.bleepingcomputer.com/news/security/apify-rotates-api-tokens-prompts-2fa-resets-after-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-12T14:36:47+00:00",
-      "collected_at": "2026-11-12T18:20:34.838244+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 45.05
-    },
-    {
-      "id": "243198de9b5f7d6ecf58ff5c",
-      "title": "Chrome, Firefox Updates Patch Over 180 Vulnerabilities",
-      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-180-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-12T13:42:09+00:00",
-      "collected_at": "2026-11-12T18:20:35.286053+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.2
     }
   ]
 }
