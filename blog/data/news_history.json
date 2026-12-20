@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-19T15:28:38.094452+00:00",
+  "updated_at": "2026-12-20T15:41:47.794832+00:00",
   "items": [
+    {
+      "id": "f67e23809f26b37ce4316f7c",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-20T15:26:44+00:00",
+      "collected_at": "2026-12-20T15:41:46.205716+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.9
+    },
+    {
+      "id": "a16c6648567101cb78fb6ba7",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "collected_at": "2026-12-20T15:41:46.491507+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 44.67
+    },
+    {
+      "id": "ea149892a10a26f5e1999c58",
+      "title": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16d0NQV01RaU1RY3RKTWNNRGRxdkJhakJJZGRKXzR1SHdEYjE2Z3BYWVVCai1RTVptZXdWWTFxME1pYnYyek9KLXZEU21ucnJJOEZ4aVU1cEZYcHJidDRrbl8wMNIBaEFVX3lxTFBHRkNqckgxLWdIZ2hWeTl4R3NJLWFIUGZoMWQ1M1hUeHVSVWN1a3preHVLQTRYXzg3YVBXZE5OUTdlSjdXV21Renp2MTdFM1V6MmRjV2MyZzk0RGVHdWdRR2lHR1UzM0Rx?oc=5",
+      "source": "BBC",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-19T17:38:23+00:00",
+      "collected_at": "2026-12-20T15:41:47.012246+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ciber"
+      ],
+      "score": 35.42
+    },
     {
       "id": "b1a9ebda426cac0512270256",
       "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
@@ -16,6 +63,22 @@
         "malware"
       ],
       "score": 44.49
+    },
+    {
+      "id": "2d5aa23ea846f95008593688",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-19T15:26:32+00:00",
+      "collected_at": "2026-12-20T15:41:46.206214+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "malware"
+      ],
+      "score": 35.07
     },
     {
       "id": "caf4be38e024270a5133dc62",
@@ -9237,74 +9300,6 @@
       ],
       "tags": [],
       "score": 39.73
-    },
-    {
-      "id": "510bc84147d09580ee4e23ee",
-      "title": "Nightmare Eclipse Drops Windows Zero-Day Exploit ‘SignDrop’",
-      "url": "https://www.securityweek.com/nightmare-eclipse-drops-windows-zero-day-exploit-signdrop/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-13T08:50:36+00:00",
-      "collected_at": "2026-11-13T17:45:17.259870+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 46.53
-    },
-    {
-      "id": "b07cabbc75810d0f7e7197b5",
-      "title": "Police arrest 354 suspects in dark web cybercrime crackdown",
-      "url": "https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-13T08:34:20+00:00",
-      "collected_at": "2026-11-13T17:45:16.957050+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "cra",
-        "cyber"
-      ],
-      "score": 49.43
-    },
-    {
-      "id": "e2ce95af26b5afb1e92cafcb",
-      "title": "PHP2Shell Exploited in Destructive Check Point Gateway Attacks",
-      "url": "https://www.securityweek.com/php2shell-exploited-in-destructive-check-point-gateway-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-13T07:39:04+00:00",
-      "collected_at": "2026-11-13T17:45:17.260278+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 42.57
-    },
-    {
-      "id": "6bf2f2c7689ea1f5d7b515d5",
-      "title": "Hackers Exploit New N-central Zero-Day Hours After PoC Publication",
-      "url": "https://www.securityweek.com/hackers-exploit-new-n-central-zero-day-hours-after-poc-publication/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-13T07:20:50+00:00",
-      "collected_at": "2026-11-13T17:45:17.260687+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 45.95
     }
   ]
 }

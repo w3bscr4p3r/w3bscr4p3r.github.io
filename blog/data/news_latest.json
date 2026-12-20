@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:28:38.094452+00:00",
+  "generated_at": "2026-12-20T15:41:47.794832+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 10,
+  "new_count": 4,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -37,12 +37,12 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 6
+      "items": 3
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "Google News — CISO",
@@ -52,20 +52,50 @@
   ],
   "items": [
     {
+      "id": "a16c6648567101cb78fb6ba7",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "collected_at": "2026-12-20T15:41:46.491507+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 44.67
+    },
+    {
+      "id": "f67e23809f26b37ce4316f7c",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-20T15:26:44+00:00",
+      "collected_at": "2026-12-20T15:41:46.205716+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.9
+    },
+    {
       "id": "caf4be38e024270a5133dc62",
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-19T15:17:34+00:00",
-      "collected_at": "2026-12-19T15:28:36.444638+00:00",
+      "collected_at": "2026-12-20T15:41:46.206702+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 46.43
+      "score": 37.01
     },
     {
       "id": "bd64bcee45bae706de0dd951",
@@ -74,14 +104,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-19T12:58:06+00:00",
-      "collected_at": "2026-12-19T15:28:36.738010+00:00",
+      "collected_at": "2026-12-20T15:41:46.492063+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 45.52
+      "score": 36.11
     },
     {
       "id": "8cd8cd510d8ad00c72162c0c",
@@ -90,7 +120,7 @@
       "source": "Wintech.pt",
       "feed": "Google News — CISO",
       "published_at": "2026-12-18T18:52:43+00:00",
-      "collected_at": "2026-12-19T15:28:38.088269+00:00",
+      "collected_at": "2026-12-20T15:41:47.787967+00:00",
       "categories": [
         "CISO",
         "Cyber"
@@ -99,23 +129,40 @@
         "ciber",
         "ciso"
       ],
-      "score": 44.99
+      "score": 35.57
     },
     {
-      "id": "b1a9ebda426cac0512270256",
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "id": "ea149892a10a26f5e1999c58",
+      "title": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16d0NQV01RaU1RY3RKTWNNRGRxdkJhakJJZGRKXzR1SHdEYjE2Z3BYWVVCai1RTVptZXdWWTFxME1pYnYyek9KLXZEU21ucnJJOEZ4aVU1cEZYcHJidDRrbl8wMNIBaEFVX3lxTFBHRkNqckgxLWdIZ2hWeTl4R3NJLWFIUGZoMWQ1M1hUeHVSVWN1a3preHVLQTRYXzg3YVBXZE5OUTdlSjdXV21Renp2MTdFM1V6MmRjV2MyZzk0RGVHdWdRR2lHR1UzM0Rx?oc=5",
+      "source": "BBC",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-19T17:38:23+00:00",
+      "collected_at": "2026-12-20T15:41:47.012246+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ciber"
+      ],
+      "score": 35.42
+    },
+    {
+      "id": "2d5aa23ea846f95008593688",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-19T15:26:32+00:00",
-      "collected_at": "2026-12-19T15:28:36.444191+00:00",
+      "collected_at": "2026-12-20T15:41:46.206214+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "malware"
       ],
-      "score": 44.49
+      "score": 35.07
     },
     {
       "id": "2bfce5e8daa299a61957e052",
@@ -124,14 +171,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-19T12:24:27+00:00",
-      "collected_at": "2026-12-19T15:28:36.738457+00:00",
+      "collected_at": "2026-12-20T15:41:46.492601+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ics"
       ],
-      "score": 43.31
+      "score": 33.89
     },
     {
       "id": "28e0ffefaaaead3f4b438d71",
@@ -140,7 +187,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T22:41:27+00:00",
-      "collected_at": "2026-12-19T15:28:36.445075+00:00",
+      "collected_at": "2026-12-20T15:41:46.207180+00:00",
       "categories": [
         "Cyber"
       ],
@@ -148,7 +195,7 @@
         "breach",
         "ics"
       ],
-      "score": 41.47
+      "score": 32.05
     },
     {
       "id": "741a7bfd87f3a330106d77d6",
@@ -157,7 +204,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T11:41:57+00:00",
-      "collected_at": "2026-12-19T15:28:36.740580+00:00",
+      "collected_at": "2026-12-20T15:41:46.495284+00:00",
       "categories": [
         "Cyber"
       ],
@@ -166,7 +213,7 @@
         "identity",
         "vulnerability"
       ],
-      "score": 40.7
+      "score": 31.28
     },
     {
       "id": "199212f4bd5cb5eb88474834",
@@ -175,7 +222,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T11:24:48+00:00",
-      "collected_at": "2026-12-19T15:28:36.447254+00:00",
+      "collected_at": "2026-12-20T15:41:46.209598+00:00",
       "categories": [
         "Cyber"
       ],
@@ -184,7 +231,7 @@
         "vulnerability",
         "zero-day"
       ],
-      "score": 40.59
+      "score": 31.17
     },
     {
       "id": "0639bf75c1dab31726625e1f",
@@ -193,14 +240,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T21:11:31+00:00",
-      "collected_at": "2026-12-19T15:28:36.445495+00:00",
+      "collected_at": "2026-12-20T15:41:46.207653+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "threat"
       ],
-      "score": 37.39
+      "score": 27.97
     },
     {
       "id": "f200703d811e3a8e57fca63e",
@@ -209,14 +256,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T20:12:09+00:00",
-      "collected_at": "2026-12-19T15:28:36.445922+00:00",
+      "collected_at": "2026-12-20T15:41:46.208115+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 37.0
+      "score": 27.59
     },
     {
       "id": "94f5cdf2f10d6e5c57b1c9aa",
@@ -225,14 +272,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T14:36:17+00:00",
-      "collected_at": "2026-12-19T15:28:36.738906+00:00",
+      "collected_at": "2026-12-20T15:41:46.493149+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 36.83
+      "score": 27.41
     },
     {
       "id": "3574c939bee3fe7705a967e3",
@@ -241,14 +288,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T14:31:09+00:00",
-      "collected_at": "2026-12-19T15:28:36.739334+00:00",
+      "collected_at": "2026-12-20T15:41:46.493685+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 36.79
+      "score": 27.38
     },
     {
       "id": "7e06d5fe71dddc80fa8a3e2c",
@@ -257,7 +304,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T09:12:30+00:00",
-      "collected_at": "2026-12-19T15:28:36.741402+00:00",
+      "collected_at": "2026-12-20T15:41:46.496396+00:00",
       "categories": [
         "Cyber"
       ],
@@ -265,7 +312,7 @@
         "exploit",
         "vulnerability"
       ],
-      "score": 36.23
+      "score": 26.81
     },
     {
       "id": "5524b7324573268aac0d4d6a",
@@ -274,12 +321,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T19:54:51+00:00",
-      "collected_at": "2026-12-19T15:28:36.446346+00:00",
+      "collected_at": "2026-12-20T15:41:46.208582+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 35.39
+      "score": 25.97
     },
     {
       "id": "526dd30c89fb1e8902dde755",
@@ -288,14 +335,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T10:20:40+00:00",
-      "collected_at": "2026-12-19T15:28:36.447654+00:00",
+      "collected_at": "2026-12-20T15:41:46.210054+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 35.17
+      "score": 25.75
     },
     {
       "id": "e9549d1c269775ee5fd75c4e",
@@ -304,14 +351,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T15:00:10+00:00",
-      "collected_at": "2026-12-19T15:28:36.446831+00:00",
+      "collected_at": "2026-12-20T15:41:46.209134+00:00",
       "categories": [
         "GRC"
       ],
       "tags": [
         "risk"
       ],
-      "score": 34.98
+      "score": 25.56
     },
     {
       "id": "55af0620ce560938a357369f",
@@ -320,14 +367,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T08:13:51+00:00",
-      "collected_at": "2026-12-19T15:28:36.448463+00:00",
+      "collected_at": "2026-12-20T15:41:46.210967+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 34.35
+      "score": 24.93
     },
     {
       "id": "15a52526cd5c6b4f28b636d0",
@@ -336,12 +383,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-18T09:16:32+00:00",
-      "collected_at": "2026-12-19T15:28:36.448049+00:00",
+      "collected_at": "2026-12-20T15:41:46.210518+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 33.26
+      "score": 23.84
     },
     {
       "id": "9eb90d6d8a88a3cd5c26dde2",
@@ -350,12 +397,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T12:53:57+00:00",
-      "collected_at": "2026-12-19T15:28:36.739737+00:00",
+      "collected_at": "2026-12-20T15:41:46.494206+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 32.66
+      "score": 23.25
     },
     {
       "id": "8b6deb2371003a8cacae7bfe",
@@ -364,12 +411,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T12:20:42+00:00",
-      "collected_at": "2026-12-19T15:28:36.740169+00:00",
+      "collected_at": "2026-12-20T15:41:46.494755+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 32.45
+      "score": 23.03
     },
     {
       "id": "15aa8b4819ae0313194fc51e",
@@ -378,64 +425,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-18T11:04:15+00:00",
-      "collected_at": "2026-12-19T15:28:36.740984+00:00",
+      "collected_at": "2026-12-20T15:41:46.495853+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 31.95
-    },
-    {
-      "id": "105cb0feccd88c5280151414",
-      "title": "Anatel descarta ser uma reguladora universal da cibersegurança no Brasil - ConvergenciaDigital",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNzZkeDU2R1NtbmNzRnZmYTVOU0FlNWo5Wlh1bGVqWFYyVmxZS0lTSG5VQjR6dmx1ck9LMjhQbXRtM0JEaC02T0xYUUFpWGlMa3lOR19UREZjMTZMbVcxYjE4VFF6SGdDQjZ2NWtZWDVnYlRkMWlfZjZLaEpRT2ZtOTQyb0o1VzRyb3pNb3FQWUFmWE1zMW4tdGtYWDR2Y3JYR3lqLUR2Y194Mm8yVEJ1MDFLaGg4N2toSHc?oc=5",
-      "source": "ConvergenciaDigital",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-16T20:40:10+00:00",
-      "collected_at": "2026-12-19T15:28:37.311243+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "dora"
-      ],
-      "score": 27.02
-    },
-    {
-      "id": "80396a3a05abb6577645e5dc",
-      "title": "GoHacking e Venturus lançam solução de cibersegurança contra riscos pós-quânticos no Brasil - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmN4ZUUwZkVNUkRMeFhsbWpudWNtUWlfU1dUZm9QTWgxSXNHQS0weU9fQVA3T0c4dUp4WXdfTlhtaW0zaC0yZlhMNEhNSlZnZUtzQlFSWVhRVDBiZXlxWDBMWEtJMEt4UFpuRE5mbWVIQlh1MnlCdXVadHNndW9IU2pwdXlnbi1JN3VZOE9XSWQySDlPSGUxcV9XRlRHOWR4MG9jcWJDcjZNREgxR0FBM0RXZXM2M3JYdng5QzV5RQ?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-16T17:50:09+00:00",
-      "collected_at": "2026-12-19T15:28:37.313925+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "risco"
-      ],
-      "score": 23.92
-    },
-    {
-      "id": "2f84efb74b23a2859d7b5aad",
-      "title": "Protean Secures CERT-In Empanelment for Information Security Audits - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpFdjVwM25FX1FBMWNDb2JfdWZ6NmlsT3RDT1FjRHBCM0puU2V0bzA4eDJ0VWRPeUVXbEttaFA5WktVNGE4ekhmNjU0SXBwa2tmSzltN0lLeEs4OEQ5QWNNRmZxUVNfLUZjbGplUmVBVFAtbWNySDh1a3FLY19Jbm5ZUUl2cDhIM190NjFPR3ZaSTU2c05TMjRhbV9TZ0lHZE9STjhucC1kME1LM0NKclhzc09iZHF3VVZlQ2pBUHdjeWVfY3c?oc=5",
-      "source": "TradingView",
-      "feed": "Google News — GRC",
-      "published_at": "2026-12-17T09:11:00+00:00",
-      "collected_at": "2026-12-19T15:28:37.686884+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "audit"
-      ],
-      "score": 21.39
+      "score": 22.53
     }
   ]
 }
