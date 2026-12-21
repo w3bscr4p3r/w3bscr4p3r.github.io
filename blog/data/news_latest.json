@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T15:41:47.794832+00:00",
+  "generated_at": "2026-12-21T19:49:30.376980+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 4,
+  "new_count": 21,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "name": "KrebsOnSecurity",
@@ -37,7 +37,7 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 3
+      "items": 5
     },
     {
       "name": "Google News — GRC",
@@ -52,20 +52,347 @@
   ],
   "items": [
     {
-      "id": "a16c6648567101cb78fb6ba7",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "id": "5764311cd8f58d5e30e8ee79",
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
-      "published_at": "2026-12-20T11:00:00+00:00",
-      "collected_at": "2026-12-20T15:41:46.491507+00:00",
+      "published_at": "2026-12-21T13:45:35+00:00",
+      "collected_at": "2026-12-21T19:49:28.957836+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "ics"
+      ],
+      "score": 45.64
+    },
+    {
+      "id": "482ad29e44798f4520957df4",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T15:26:55+00:00",
+      "collected_at": "2026-12-21T19:49:28.628542+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 44.8
+    },
+    {
+      "id": "5755227194fa1bf8a48e47cc",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T12:56:24+00:00",
+      "collected_at": "2026-12-21T19:49:28.629597+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.82
+    },
+    {
+      "id": "993216bb5f523656ec11e4b7",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T11:38:02+00:00",
+      "collected_at": "2026-12-21T19:49:28.630129+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.31
+    },
+    {
+      "id": "4b04901214d558e27e53079a",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T16:01:21+00:00",
+      "collected_at": "2026-12-21T19:49:28.628013+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "phishing"
+      ],
+      "score": 43.02
+    },
+    {
+      "id": "3d0bd413cc9b997625886f86",
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T10:40:10+00:00",
+      "collected_at": "2026-12-21T19:49:28.959603+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.94
+    },
+    {
+      "id": "6d386ff7aba3fd8e4351bab9",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T19:02:59+00:00",
+      "collected_at": "2026-12-21T19:49:28.627454+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.7
+    },
+    {
+      "id": "f59aa6e10e453b90176a964b",
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T09:50:31+00:00",
+      "collected_at": "2026-12-21T19:49:28.960193+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.62
+    },
+    {
+      "id": "4a8f124e7c6fefefe0e17c45",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T03:53:54+00:00",
+      "collected_at": "2026-12-21T19:49:28.630636+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 44.67
+      "score": 42.31
+    },
+    {
+      "id": "83a484874d61f7e77e326651",
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "collected_at": "2026-12-21T19:49:28.957229+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 42.23
+    },
+    {
+      "id": "14b57d3822950f6b807b9521",
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T08:26:35+00:00",
+      "collected_at": "2026-12-21T19:49:28.961366+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.07
+    },
+    {
+      "id": "a58295db45cb02c7d6bcfddf",
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T16:59:49+00:00",
+      "collected_at": "2026-12-21T19:49:28.956607+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.9
+    },
+    {
+      "id": "5ab1fcf6b1d429b9ac13f4a3",
+      "title": "Menos ruído, mais Zero Trust de verdade: o que 2026 ensinou ao CISO brasileiro - CryptoID",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOM3F6TklYQXV4Vm9wa3YxdzlXdmRiQTRBeC1uOTZUX2k3RzdoelFCeDVMSHRWMEtNRjl6a1FiRDFoZzE4Um5wUlR5b1FvSVl1R3gteGtpQ2ZJYVZwZ0VfNHFlbHA2TnUtRjZ3bHBiSVpYUTVMOFhiXzJfWUxEdkp1QUFjNVI4amw5MWpTekVDZjNpaWRrc2YzWmotanRBR3l4MnNQSGRUaC1tSEZMSEx6aXplSENOLWRYXy0xa2VVN1lzYjk4c01oSUhDWHV6RnFvc05hVHBOSnI1WDJiZHVmRlRkYkFMcU44WHhEV3JxcnhObVRTMXUwQUZZSndtUnlZSUVNbXZIenRSX3g1V1pqcVpDaUFjdGZjNTdVYVl4Zk5HdTFLZ1E?oc=5",
+      "source": "CryptoID",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-21T12:07:12+00:00",
+      "collected_at": "2026-12-21T19:49:30.372016+00:00",
+      "categories": [
+        "CISO"
+      ],
+      "tags": [
+        "ciso"
+      ],
+      "score": 41.5
+    },
+    {
+      "id": "583e3aff5c56f2b4c2903628",
+      "title": "Brasil deve gastar R$ 30 bilhões em cibersegurança em 2027; IA é prioridade das empresas - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWldUZlRyaWUzRVR0MDlUYU90TldfeEZsMk1LREN1TVBROXpSNUVBS3JITHFoX2R3ZGczTko4d1JaZ3V1U1R1NVI2MHJ2c0NSV0tRVGQtQmdMVm91QmNEcHMzeVBSNDRQS2pSa2p3cnBfN0k5RTVGaEJ3azE1Z3hOaEVMQTNBMXoyU3Jmek5rQXVkZGltMF9hRWhYZXRZVk1Fc0dsSlJxU3VLcWtsc2dCUHpkanFwbFRpR00wVTFVOHhncXRTaTdWWlpHMkEwV2s?oc=5",
+      "source": "Times Brasil | CNBC",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "collected_at": "2026-12-21T19:49:29.572396+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 41.4
+    },
+    {
+      "id": "e6e4cac06c9606842d975f05",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T15:01:11+00:00",
+      "collected_at": "2026-12-21T19:49:28.629071+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.13
+    },
+    {
+      "id": "3b24cec5fc228ba10f112c18",
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T13:10:55+00:00",
+      "collected_at": "2026-12-21T19:49:28.958417+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.42
+    },
+    {
+      "id": "689d5fe7a47d43c9a64476df",
+      "title": "Brasil é o terceiro país mais afetado por ataques de ransomware em junho, aponta Ransomware.live - Ministério Público do Estado de Mato Grosso",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeURGcjA4SnZNYW5MU3RGLTcxTkphNkFHNDNGQ2lSd1FzeGtEQ2U5dFNrREVSRnl5ckhUX0NST1J0dEstN180Q181MkUxc2FPQ3dPMFh6U1FYTGlfZWwtWXpWd3lkcEM0VFNuT05XOGxtLTBzZlNJLXRWd0pSdnQwY0l6Y0ZPQXUtZDh4XzZ0SU5KYVRQc3p4NG56ODhlMGl5cDFwalJwTHhWaFRrWjMyVW1xZnhlTU9BdUJlZ3lRMEhOSXk1Q2lsZm1oeWZLTU1kVmxkQkozWDU5TzZIUzl2eFRn?oc=5",
+      "source": "Ministério Público do Estado de Mato Grosso",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-20T23:08:41+00:00",
+      "collected_at": "2026-12-21T19:49:29.574156+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 39.96
+    },
+    {
+      "id": "b294613751c5b407dfc58fe4",
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T11:17:50+00:00",
+      "collected_at": "2026-12-21T19:49:28.959018+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.68
+    },
+    {
+      "id": "545ac4a19d158afa5b879851",
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-21T08:37:18+00:00",
+      "collected_at": "2026-12-21T19:49:28.960795+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 38.64
+    },
+    {
+      "id": "086cd819c89b8e7b42c4a123",
+      "title": "Acorn Advisory projeta que reforma tributária reduz alíquotas e impulsiona M&A em cibersegurança - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3F0azBXU2VCZ05yRC0zRmxFd0dZaE1DMFV6ODNvNHZZMUpkdExEUGtVZzJpWW0wQlB0ZmFpbUFaVlI3T2xDT1NTbnR2VUdmdUZPcFJFcTB5cm9jWDFxU3AwMTh1dHJrMEY5dWx3TEg2MDZtZjFYUXpzTFRabmU5T2ttb1ZFeS0wWmxJOUhWeEhWRlk1a1pUQklIYkhPd182ZzI0SkJ1bkdIV1BYOVNhZHBSYzNKd1NocXFvUXJDSU10bC1P?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-21T09:25:05+00:00",
+      "collected_at": "2026-12-21T19:49:29.574864+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 38.45
+    },
+    {
+      "id": "0a67d6ef346486788b409f54",
+      "title": "Ciberataques disparam, e gasto com segurança digital deve chegar a R$ 30 bi no Brasil em 2027 - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3JoMGNhTTVvdXZGd282YWNuZnRoZk0yQVplRVNzX2FVd2hjZjdZUVh0OWI5bHdoSmhCT2wtQ2ZWcGJMVGFBYUNvbkdpTGNPVjhWS3BTUG9xTFlFNTNyWi02bFJ6NVA4UG1YZEhoVzNzRmRnTU91QjRDQy1RQTFSRmliOVdBcXQ3b0d5TlNjcl91Y3E1T2xYMU03VktPSXV3MlZzSG5CU2NOcTVpZnVYVk9JcFdyWXY5RFQ4X0xvb294OGtHVkx3QmNKV2JlWTFia1ZNMmJR?oc=5",
+      "source": "Folha de S.Paulo",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-21T02:00:00+00:00",
+      "collected_at": "2026-12-21T19:49:29.573011+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ciber"
+      ],
+      "score": 37.07
+    },
+    {
+      "id": "a16c6648567101cb78fb6ba7",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "collected_at": "2026-12-21T19:49:28.961946+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 33.73
     },
     {
       "id": "f67e23809f26b37ce4316f7c",
@@ -74,12 +401,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-20T15:26:44+00:00",
-      "collected_at": "2026-12-20T15:41:46.205716+00:00",
+      "collected_at": "2026-12-21T19:49:28.631158+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 42.9
+      "score": 31.96
     },
     {
       "id": "caf4be38e024270a5133dc62",
@@ -88,349 +415,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-19T15:17:34+00:00",
-      "collected_at": "2026-12-20T15:41:46.206702+00:00",
+      "collected_at": "2026-12-21T19:49:28.632183+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 37.01
-    },
-    {
-      "id": "bd64bcee45bae706de0dd951",
-      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-19T12:58:06+00:00",
-      "collected_at": "2026-12-20T15:41:46.492063+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 36.11
-    },
-    {
-      "id": "8cd8cd510d8ad00c72162c0c",
-      "title": "Vivalto Santé cria cargos de CDAO e CISO para acelerar IA e Cibersegurança - Wintech.pt",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdG44aXI3LUIzZ1lGUDl4ZWhpRGp0cVRLZHpIWE1iM0k4NGxiNXJOSEFDMGp5MGJuN252UUVQeUI5dDF1M1FGaUJGeXZTUktLZXpjb01Dcm5mMjV1VjZZbEQ3THdlV2lwZXJ4MThZWGFiemhCSzJhUlhvb2pXZkdKUFJ3TTVVV18wbDhqWFJJLXVHWVo2UnUybmpaQ1ZxdF9Ka0NtUWMxd00tcFdCMG9ydVUxNXNjdw?oc=5",
-      "source": "Wintech.pt",
-      "feed": "Google News — CISO",
-      "published_at": "2026-12-18T18:52:43+00:00",
-      "collected_at": "2026-12-20T15:41:47.787967+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "ciber",
-        "ciso"
-      ],
-      "score": 35.57
-    },
-    {
-      "id": "ea149892a10a26f5e1999c58",
-      "title": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou' - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16d0NQV01RaU1RY3RKTWNNRGRxdkJhakJJZGRKXzR1SHdEYjE2Z3BYWVVCai1RTVptZXdWWTFxME1pYnYyek9KLXZEU21ucnJJOEZ4aVU1cEZYcHJidDRrbl8wMNIBaEFVX3lxTFBHRkNqckgxLWdIZ2hWeTl4R3NJLWFIUGZoMWQ1M1hUeHVSVWN1a3preHVLQTRYXzg3YVBXZE5OUTdlSjdXV21Renp2MTdFM1V6MmRjV2MyZzk0RGVHdWdRR2lHR1UzM0Rx?oc=5",
-      "source": "BBC",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-19T17:38:23+00:00",
-      "collected_at": "2026-12-20T15:41:47.012246+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 35.42
-    },
-    {
-      "id": "2d5aa23ea846f95008593688",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-19T15:26:32+00:00",
-      "collected_at": "2026-12-20T15:41:46.206214+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 35.07
-    },
-    {
-      "id": "2bfce5e8daa299a61957e052",
-      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-19T12:24:27+00:00",
-      "collected_at": "2026-12-20T15:41:46.492601+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ics"
-      ],
-      "score": 33.89
-    },
-    {
-      "id": "28e0ffefaaaead3f4b438d71",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T22:41:27+00:00",
-      "collected_at": "2026-12-20T15:41:46.207180+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach",
-        "ics"
-      ],
-      "score": 32.05
-    },
-    {
-      "id": "741a7bfd87f3a330106d77d6",
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T11:41:57+00:00",
-      "collected_at": "2026-12-20T15:41:46.495284+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "identity",
-        "vulnerability"
-      ],
-      "score": 31.28
-    },
-    {
-      "id": "199212f4bd5cb5eb88474834",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T11:24:48+00:00",
-      "collected_at": "2026-12-20T15:41:46.209598+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability",
-        "zero-day"
-      ],
-      "score": 31.17
-    },
-    {
-      "id": "0639bf75c1dab31726625e1f",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T21:11:31+00:00",
-      "collected_at": "2026-12-20T15:41:46.207653+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "threat"
-      ],
-      "score": 27.97
-    },
-    {
-      "id": "f200703d811e3a8e57fca63e",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T20:12:09+00:00",
-      "collected_at": "2026-12-20T15:41:46.208115+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 27.59
-    },
-    {
-      "id": "94f5cdf2f10d6e5c57b1c9aa",
-      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T14:36:17+00:00",
-      "collected_at": "2026-12-20T15:41:46.493149+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 27.41
-    },
-    {
-      "id": "3574c939bee3fe7705a967e3",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T14:31:09+00:00",
-      "collected_at": "2026-12-20T15:41:46.493685+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 27.38
-    },
-    {
-      "id": "7e06d5fe71dddc80fa8a3e2c",
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T09:12:30+00:00",
-      "collected_at": "2026-12-20T15:41:46.496396+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 26.81
-    },
-    {
-      "id": "5524b7324573268aac0d4d6a",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T19:54:51+00:00",
-      "collected_at": "2026-12-20T15:41:46.208582+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 25.97
-    },
-    {
-      "id": "526dd30c89fb1e8902dde755",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T10:20:40+00:00",
-      "collected_at": "2026-12-20T15:41:46.210054+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 25.75
-    },
-    {
-      "id": "e9549d1c269775ee5fd75c4e",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T15:00:10+00:00",
-      "collected_at": "2026-12-20T15:41:46.209134+00:00",
-      "categories": [
-        "GRC"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "score": 25.56
-    },
-    {
-      "id": "55af0620ce560938a357369f",
-      "title": "1Password links November security breach to fake job interview",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T08:13:51+00:00",
-      "collected_at": "2026-12-20T15:41:46.210967+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 24.93
-    },
-    {
-      "id": "15a52526cd5c6b4f28b636d0",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-18T09:16:32+00:00",
-      "collected_at": "2026-12-20T15:41:46.210518+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 23.84
-    },
-    {
-      "id": "9eb90d6d8a88a3cd5c26dde2",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T12:53:57+00:00",
-      "collected_at": "2026-12-20T15:41:46.494206+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 23.25
-    },
-    {
-      "id": "8b6deb2371003a8cacae7bfe",
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T12:20:42+00:00",
-      "collected_at": "2026-12-20T15:41:46.494755+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 23.03
-    },
-    {
-      "id": "15aa8b4819ae0313194fc51e",
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-18T11:04:15+00:00",
-      "collected_at": "2026-12-20T15:41:46.495853+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 22.53
+      "score": 26.07
     }
   ]
 }
