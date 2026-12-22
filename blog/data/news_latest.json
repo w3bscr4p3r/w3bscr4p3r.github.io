@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:49:30.376980+00:00",
+  "generated_at": "2026-12-22T17:33:48.784957+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
   "new_count": 21,
@@ -22,12 +22,12 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 14
+      "items": 15
     },
     {
       "name": "KrebsOnSecurity",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "SecurityWeek",
@@ -37,7 +37,7 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 5
+      "items": 7
     },
     {
       "name": "Google News — GRC",
@@ -47,26 +47,322 @@
     {
       "name": "Google News — CISO",
       "status": "ok",
-      "items": 1
+      "items": 2
     }
   ],
   "items": [
     {
-      "id": "5764311cd8f58d5e30e8ee79",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T13:45:35+00:00",
-      "collected_at": "2026-12-21T19:49:28.957836+00:00",
+      "id": "f989adcc894ffd73029ffbe5",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-22T10:05:05+00:00",
+      "collected_at": "2026-12-22T17:33:47.241885+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
-        "breach",
-        "ics"
+        "exploit",
+        "zero-day"
       ],
-      "score": 45.64
+      "score": 47.09
+    },
+    {
+      "id": "dd9bb83c170a07f6178f6d1e",
+      "title": "KPMG aponta cibersegurança como maior risco ao crescimento dos negócios para CEOs até 2029 - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3hkY28xQ3ppQlZiZDhXUTFFNTVkbVlIR1NLd29STjV4a2c2d2JCTUVOS25Md0tZakdrelNFME03VUl6UThaMi0tWG5LX2p1aWoxQ2lJQ0pzRXF3eUtxNzZOY2RweTRhWDgxRGVJMEdTUU9JUUI4SXA4RmVaYTg5YXR5d0lGMTFCeFBWd0hDWjdKRmpra3pZUDdZWWMtb0NDVmNHalZpUldiSkNyUzVEOXZCekx1bDhUaGk5MWdB?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-22T03:40:05+00:00",
+      "collected_at": "2026-12-22T17:33:48.008058+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "risco"
+      ],
+      "score": 45.6
+    },
+    {
+      "id": "08166b9b2d1938527a4605b6",
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T12:26:58+00:00",
+      "collected_at": "2026-12-22T17:33:47.492491+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 44.51
+    },
+    {
+      "id": "d79a9fcff36acb46fb940f0f",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-22T15:36:47+00:00",
+      "collected_at": "2026-12-22T17:33:47.240390+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.74
+    },
+    {
+      "id": "433d50006ba1f9e45cedf0a9",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-22T09:01:11+00:00",
+      "collected_at": "2026-12-22T17:33:47.242373+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.18
+    },
+    {
+      "id": "017431fa9796239a36039f81",
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T13:47:29+00:00",
+      "collected_at": "2026-12-22T17:33:47.491363+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.03
+    },
+    {
+      "id": "bd568bdb6b4e83efb5eae5be",
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T13:33:46+00:00",
+      "collected_at": "2026-12-22T17:33:47.491935+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 42.94
+    },
+    {
+      "id": "3350c0c6ae4a9813a6de1348",
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T16:33:51+00:00",
+      "collected_at": "2026-12-22T17:33:47.490230+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.61
+    },
+    {
+      "id": "5ce601823ff4bd0ea0f46cfc",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-22T16:32:08+00:00",
+      "collected_at": "2026-12-22T17:33:47.239862+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.6
+    },
+    {
+      "id": "5d42d08bc05a8a20564207ca",
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T12:18:55+00:00",
+      "collected_at": "2026-12-22T17:33:47.493043+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 42.46
+    },
+    {
+      "id": "c7fad391ef3dd741048f69e3",
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T07:06:58+00:00",
+      "collected_at": "2026-12-22T17:33:47.495242+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "zero-day"
+      ],
+      "score": 42.44
+    },
+    {
+      "id": "8af35f8b9835a8ee9e88b531",
+      "title": "Cibersegurança é um fator de competitividade das empresas - Jornal de Negócios",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmMxRU5wWkdsajBrNC02Tk02ZjBYN0F5NjVULXNDemtfLU5CdncyRFhoMjBiSEZPalNHc0pKVFVzdlM5cGpyR254QVc2Zl9QNU9ZRHdiZUh6NVRzWnFSYnlUTVNldWZzazZFQ3VRTWZxa05rMzk1XzBMcUFpTXkzYzZHbS15MGxCN3NQQ2JXbkxsbnpQZGZIcWpWb19PdjBiX0RxVVU0Z1V6c0t2ZjYtVGFzOFJYZV9hUTVIVEdDMTF4Y081NENXZlhxd1VyeVBTbnJVYTNSR010QmlkVzVtUHdCYw?oc=5",
+      "source": "Jornal de Negócios",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-22T16:36:52+00:00",
+      "collected_at": "2026-12-22T17:33:48.783831+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 42.13
+    },
+    {
+      "id": "8394991d597f0609b52860f9",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-22T11:11:31+00:00",
+      "collected_at": "2026-12-22T17:33:47.241404+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 42.02
+    },
+    {
+      "id": "1b29983c15e53cec3fbd8ea4",
+      "title": "Gastos com cibersegurança no Brasil devem chegar a R$ 29,6 bilhões em 2027 - Paraíba Business",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFgwNjh0NkJlSHdaSEtxYkRuZDlJb3RnVU1XYUFMTE1zNEFxSFp2Ukc4OFNmN2gwRVlvRWRLME5SVEFvS2E5SXlEM3FDWTd5TUNmR1VOcmliX0lIa19vLW16Q0JFcnJwUVJZYU9LWTNRUE1WQXZHQzVkN29ndUdPMDFiSjh6c3ktS25UU0syWkhiREFUcWx1SWF6V0U3Y1VMSTg0Nmx2UQ?oc=5",
+      "source": "Paraíba Business",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-22T16:10:00+00:00",
+      "collected_at": "2026-12-22T17:33:48.005920+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 41.96
+    },
+    {
+      "id": "c7c86090ff60ecd47a9654bf",
+      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T10:50:26+00:00",
+      "collected_at": "2026-12-22T17:33:47.494148+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.89
+    },
+    {
+      "id": "d56d595e24d1269d7d828fab",
+      "title": "Game Over: Continue?",
+      "url": "https://www.securityweek.com/game-over-continue/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T14:30:00+00:00",
+      "collected_at": "2026-12-22T17:33:47.490782+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.81
+    },
+    {
+      "id": "b19098eedc14238a1d2328cc",
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T09:44:41+00:00",
+      "collected_at": "2026-12-22T17:33:47.494693+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.46
+    },
+    {
+      "id": "8c731cb9e5effad30835e51a",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-22T12:17:34+00:00",
+      "collected_at": "2026-12-22T17:33:47.240878+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.95
+    },
+    {
+      "id": "37320afc00872cd32034fb85",
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-22T11:52:33+00:00",
+      "collected_at": "2026-12-22T17:33:47.493582+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.79
+    },
+    {
+      "id": "aadafad7d9ab0fb0ad3278aa",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-21T23:00:16+00:00",
+      "collected_at": "2026-12-22T17:33:47.242838+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 39.28
     },
     {
       "id": "482ad29e44798f4520957df4",
@@ -75,14 +371,28 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-21T15:26:55+00:00",
-      "collected_at": "2026-12-21T19:49:28.628542+00:00",
+      "collected_at": "2026-12-22T17:33:47.244730+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 44.8
+      "score": 36.34
+    },
+    {
+      "id": "55998c980704d4e4802299af",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "KrebsOnSecurity",
+      "feed": "KrebsOnSecurity",
+      "published_at": "2026-12-21T23:05:56+00:00",
+      "collected_at": "2026-12-22T17:33:47.389976+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 35.82
     },
     {
       "id": "5755227194fa1bf8a48e47cc",
@@ -91,154 +401,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-21T12:56:24+00:00",
-      "collected_at": "2026-12-21T19:49:28.629597+00:00",
+      "collected_at": "2026-12-22T17:33:47.245668+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 43.82
-    },
-    {
-      "id": "993216bb5f523656ec11e4b7",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-21T11:38:02+00:00",
-      "collected_at": "2026-12-21T19:49:28.630129+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 43.31
-    },
-    {
-      "id": "4b04901214d558e27e53079a",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-21T16:01:21+00:00",
-      "collected_at": "2026-12-21T19:49:28.628013+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "phishing"
-      ],
-      "score": 43.02
-    },
-    {
-      "id": "3d0bd413cc9b997625886f86",
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T10:40:10+00:00",
-      "collected_at": "2026-12-21T19:49:28.959603+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 42.94
-    },
-    {
-      "id": "6d386ff7aba3fd8e4351bab9",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-21T19:02:59+00:00",
-      "collected_at": "2026-12-21T19:49:28.627454+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.7
-    },
-    {
-      "id": "f59aa6e10e453b90176a964b",
-      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T09:50:31+00:00",
-      "collected_at": "2026-12-21T19:49:28.960193+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 42.62
-    },
-    {
-      "id": "4a8f124e7c6fefefe0e17c45",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-21T03:53:54+00:00",
-      "collected_at": "2026-12-21T19:49:28.630636+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 42.31
-    },
-    {
-      "id": "83a484874d61f7e77e326651",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "collected_at": "2026-12-21T19:49:28.957229+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 42.23
-    },
-    {
-      "id": "14b57d3822950f6b807b9521",
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T08:26:35+00:00",
-      "collected_at": "2026-12-21T19:49:28.961366+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 42.07
-    },
-    {
-      "id": "a58295db45cb02c7d6bcfddf",
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T16:59:49+00:00",
-      "collected_at": "2026-12-21T19:49:28.956607+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.9
+      "score": 35.37
     },
     {
       "id": "5ab1fcf6b1d429b9ac13f4a3",
@@ -247,182 +417,14 @@
       "source": "CryptoID",
       "feed": "Google News — CISO",
       "published_at": "2026-12-21T12:07:12+00:00",
-      "collected_at": "2026-12-21T19:49:30.372016+00:00",
+      "collected_at": "2026-12-22T17:33:48.780591+00:00",
       "categories": [
         "CISO"
       ],
       "tags": [
         "ciso"
       ],
-      "score": 41.5
-    },
-    {
-      "id": "583e3aff5c56f2b4c2903628",
-      "title": "Brasil deve gastar R$ 30 bilhões em cibersegurança em 2027; IA é prioridade das empresas - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWldUZlRyaWUzRVR0MDlUYU90TldfeEZsMk1LREN1TVBROXpSNUVBS3JITHFoX2R3ZGczTko4d1JaZ3V1U1R1NVI2MHJ2c0NSV0tRVGQtQmdMVm91QmNEcHMzeVBSNDRQS2pSa2p3cnBfN0k5RTVGaEJ3azE1Z3hOaEVMQTNBMXoyU3Jmek5rQXVkZGltMF9hRWhYZXRZVk1Fc0dsSlJxU3VLcWtsc2dCUHpkanFwbFRpR00wVTFVOHhncXRTaTdWWlpHMkEwV2s?oc=5",
-      "source": "Times Brasil | CNBC",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "collected_at": "2026-12-21T19:49:29.572396+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 41.4
-    },
-    {
-      "id": "e6e4cac06c9606842d975f05",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-21T15:01:11+00:00",
-      "collected_at": "2026-12-21T19:49:28.629071+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.13
-    },
-    {
-      "id": "3b24cec5fc228ba10f112c18",
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T13:10:55+00:00",
-      "collected_at": "2026-12-21T19:49:28.958417+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.42
-    },
-    {
-      "id": "689d5fe7a47d43c9a64476df",
-      "title": "Brasil é o terceiro país mais afetado por ataques de ransomware em junho, aponta Ransomware.live - Ministério Público do Estado de Mato Grosso",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeURGcjA4SnZNYW5MU3RGLTcxTkphNkFHNDNGQ2lSd1FzeGtEQ2U5dFNrREVSRnl5ckhUX0NST1J0dEstN180Q181MkUxc2FPQ3dPMFh6U1FYTGlfZWwtWXpWd3lkcEM0VFNuT05XOGxtLTBzZlNJLXRWd0pSdnQwY0l6Y0ZPQXUtZDh4XzZ0SU5KYVRQc3p4NG56ODhlMGl5cDFwalJwTHhWaFRrWjMyVW1xZnhlTU9BdUJlZ3lRMEhOSXk1Q2lsZm1oeWZLTU1kVmxkQkozWDU5TzZIUzl2eFRn?oc=5",
-      "source": "Ministério Público do Estado de Mato Grosso",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-20T23:08:41+00:00",
-      "collected_at": "2026-12-21T19:49:29.574156+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 39.96
-    },
-    {
-      "id": "b294613751c5b407dfc58fe4",
-      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T11:17:50+00:00",
-      "collected_at": "2026-12-21T19:49:28.959018+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.68
-    },
-    {
-      "id": "545ac4a19d158afa5b879851",
-      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-21T08:37:18+00:00",
-      "collected_at": "2026-12-21T19:49:28.960795+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.64
-    },
-    {
-      "id": "086cd819c89b8e7b42c4a123",
-      "title": "Acorn Advisory projeta que reforma tributária reduz alíquotas e impulsiona M&A em cibersegurança - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3F0azBXU2VCZ05yRC0zRmxFd0dZaE1DMFV6ODNvNHZZMUpkdExEUGtVZzJpWW0wQlB0ZmFpbUFaVlI3T2xDT1NTbnR2VUdmdUZPcFJFcTB5cm9jWDFxU3AwMTh1dHJrMEY5dWx3TEg2MDZtZjFYUXpzTFRabmU5T2ttb1ZFeS0wWmxJOUhWeEhWRlk1a1pUQklIYkhPd182ZzI0SkJ1bkdIV1BYOVNhZHBSYzNKd1NocXFvUXJDSU10bC1P?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-21T09:25:05+00:00",
-      "collected_at": "2026-12-21T19:49:29.574864+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 38.45
-    },
-    {
-      "id": "0a67d6ef346486788b409f54",
-      "title": "Ciberataques disparam, e gasto com segurança digital deve chegar a R$ 30 bi no Brasil em 2027 - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3JoMGNhTTVvdXZGd282YWNuZnRoZk0yQVplRVNzX2FVd2hjZjdZUVh0OWI5bHdoSmhCT2wtQ2ZWcGJMVGFBYUNvbkdpTGNPVjhWS3BTUG9xTFlFNTNyWi02bFJ6NVA4UG1YZEhoVzNzRmRnTU91QjRDQy1RQTFSRmliOVdBcXQ3b0d5TlNjcl91Y3E1T2xYMU03VktPSXV3MlZzSG5CU2NOcTVpZnVYVk9JcFdyWXY5RFQ4X0xvb294OGtHVkx3QmNKV2JlWTFia1ZNMmJR?oc=5",
-      "source": "Folha de S.Paulo",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-21T02:00:00+00:00",
-      "collected_at": "2026-12-21T19:49:29.573011+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ciber"
-      ],
-      "score": 37.07
-    },
-    {
-      "id": "a16c6648567101cb78fb6ba7",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-20T11:00:00+00:00",
-      "collected_at": "2026-12-21T19:49:28.961946+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 33.73
-    },
-    {
-      "id": "f67e23809f26b37ce4316f7c",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-20T15:26:44+00:00",
-      "collected_at": "2026-12-21T19:49:28.631158+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 31.96
-    },
-    {
-      "id": "caf4be38e024270a5133dc62",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-19T15:17:34+00:00",
-      "collected_at": "2026-12-21T19:49:28.632183+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 26.07
+      "score": 33.05
     }
   ]
 }
