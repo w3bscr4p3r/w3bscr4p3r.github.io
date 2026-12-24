@@ -4,13 +4,97 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:18:40 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:16:27 +0000</lastBuildDate>
 <item>
+<title>KFC Japan warns of data breach affecting up to 17.45 million customers</title>
+<link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+<guid isPermaLink="false">b704b1406e2e034fd00cb8f5</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:43 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+<guid isPermaLink="false">63b412cf5fa0923ddf9c08e7</guid>
+<pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</title>
+<link>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</link>
+<guid isPermaLink="false">3e8facad1fbcf2a1a910a9d2</guid>
+<pubDate>Thu, 24 Dec 2026 12:34:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Three Movable Type Vulnerabilities Exploited in Attacks</title>
+<link>https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/</link>
+<guid isPermaLink="false">de611eae35d5fe5d5bdb1e4d</guid>
+<pubDate>Thu, 24 Dec 2026 12:25:47 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
+<link>https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</link>
+<guid isPermaLink="false">2fb9eaac49353cfbbb288cd2</guid>
+<pubDate>Thu, 24 Dec 2026 12:19:04 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
+<guid isPermaLink="false">592d78ad85d7e0173b650a5d</guid>
+<pubDate>Thu, 24 Dec 2026 10:50:25 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>MongoDB warns of critical flaw enabling admin password resets</title>
+<link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
+<guid isPermaLink="false">5249c45752eb54e45b3fb901</guid>
+<pubDate>Thu, 24 Dec 2026 09:49:51 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</title>
+<link>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</link>
+<guid isPermaLink="false">59483fee58b3840fd1c8aaee</guid>
+<pubDate>Thu, 24 Dec 2026 08:59:53 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</title>
+<link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
+<guid isPermaLink="false">d2903fe5aee1007e819eadc7</guid>
+<pubDate>Thu, 24 Dec 2026 06:29:15 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Jensen Huang da Nvidia defende IA gratuita em 99% da cibersegurança corporativa para cortar custos - Brasil Inovador</title>
+<link>https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0cwNnBKTUI2SlVJNko5M0p2bFRsQ1dYUDN4RUVCWmhPY2docnQ2NkxSX3RkNnlZakowMWZ6VGxGMy1WdlhwNnpEcEFpWlpZVXNaQzRta1dvUzBLdVdWMTdhT1lYSjQ3RklIZFdPbVBpTG11aW1IdVU3dy0xVXV0c2EwbVctUmlLZlVXWUZfS2tOb01EM2VRN19SaWlzMGJ6TnVwbW1ILW5uQVA0Wm9ucG5uTkxCcHh1aUJSVTM0bThLZElMTGhN?oc=5</link>
+<guid isPermaLink="false">46ae8071ed485707593f2540</guid>
+<pubDate>Wed, 23 Dec 2026 21:33:10 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: Brasil Inovador.</description>
+</item><item>
+<title>Casio says Yotpo breach exposed 1.35 million customer records</title>
+<link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+<guid isPermaLink="false">c884caad4ff7ebfad7fdc535</guid>
+<pubDate>Wed, 23 Dec 2026 20:56:29 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Australian agencies pause online services over holidays to thwart hackers</title>
+<link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
+<guid isPermaLink="false">900121ef8f7186f0a6b6c38b</guid>
+<pubDate>Wed, 23 Dec 2026 20:19:22 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>W3C resets all account passwords after hackers breach its systems</title>
+<link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+<guid isPermaLink="false">711b1a2d5eb9169b1dc9cd9e</guid>
+<pubDate>Wed, 23 Dec 2026 18:33:14 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
 <title>Cibersegurança em 2027: empresas enfrentam novos riscos - Fala Piauí</title>
 <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFJJY3h3S1J4NXlQRTR3YkIxOGJleHRnYkEyc0k1UkttMEtvOUlIX2RxMkxYUlI0RnduWVNfOXhhOW85TjhxNVdFLWhBMU5XMHctOWJHRzBuRm9adl9Ob295MWNIWmxvNXdpdUxIVHhMd1A5U3R2LUNpdjgteE1HUWptRlJBNWJhMVlKMnhtQ05nckhOZy1xbGRB?oc=5</link>
 <guid isPermaLink="false">e866a35d1cbf56fe3cff890b</guid>
 <pubDate>Wed, 23 Dec 2026 16:13:46 +0000</pubDate>
 <description>Categorias: Cyber, GRC. Fonte: Fala Piauí.</description>
+</item><item>
+<title>Cibersegurança em 2027: empresas enfrentam novos riscos - TV Brusque</title>
+<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjFVMHNyOXpRYXpocWwycEtLcnZVYTNZUk9JNHpfeVZBOFdVNXFtblNaQ2VNQ1dfSkVSWDN6em1GZmVYTXpTRUpkZWtDVVJuMTRjSlJJNm5tMlNVWGt1ZWZQUG1YSHU5OXZ6TlBLSVRGQS1DbWpTZEUzMnJwaUJfbmlNeUZDNUxQSnE0R2RDS2oyaFY0R3h6NHJKNUM3dlU?oc=5</link>
+<guid isPermaLink="false">35d6d5b5565738bc1630cae4</guid>
+<pubDate>Wed, 23 Dec 2026 16:10:52 +0000</pubDate>
+<description>Categorias: Cyber, GRC. Fonte: TV Brusque.</description>
 </item><item>
 <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
@@ -160,90 +244,6 @@
 <link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
 <guid isPermaLink="false">5d42d08bc05a8a20564207ca</guid>
 <pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Archetyp dark web marketplace admin gets nine years in prison</title>
-<link>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</link>
-<guid isPermaLink="false">8c731cb9e5effad30835e51a</guid>
-<pubDate>Tue, 22 Dec 2026 12:17:34 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>US Charges Two Suspected ShinyHunters Hackers Held in France</title>
-<link>https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/</link>
-<guid isPermaLink="false">37320afc00872cd32034fb85</guid>
-<pubDate>Tue, 22 Dec 2026 11:52:33 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
-<link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
-<guid isPermaLink="false">8394991d597f0609b52860f9</guid>
-<pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense</title>
-<link>https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</link>
-<guid isPermaLink="false">c7c86090ff60ecd47a9654bf</guid>
-<pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Apple patches MobileBackup zero-day flaw exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</link>
-<guid isPermaLink="false">f989adcc894ffd73029ffbe5</guid>
-<pubDate>Tue, 22 Dec 2026 10:05:05 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</title>
-<link>https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</link>
-<guid isPermaLink="false">b19098eedc14238a1d2328cc</guid>
-<pubDate>Tue, 22 Dec 2026 09:44:41 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>US charges ShinyHunters members with operating BreachForums hacker forum</title>
-<link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
-<guid isPermaLink="false">433d50006ba1f9e45cedf0a9</guid>
-<pubDate>Tue, 22 Dec 2026 09:01:11 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</title>
-<link>https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</link>
-<guid isPermaLink="false">c7fad391ef3dd741048f69e3</guid>
-<pubDate>Tue, 22 Dec 2026 07:06:58 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>KPMG aponta cibersegurança como maior risco ao crescimento dos negócios para CEOs até 2029 - Brasil Inovador</title>
-<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3hkY28xQ3ppQlZiZDhXUTFFNTVkbVlIR1NLd29STjV4a2c2d2JCTUVOS25Md0tZakdrelNFME03VUl6UThaMi0tWG5LX2p1aWoxQ2lJQ0pzRXF3eUtxNzZOY2RweTRhWDgxRGVJMEdTUU9JUUI4SXA4RmVaYTg5YXR5d0lGMTFCeFBWd0hDWjdKRmpra3pZUDdZWWMtb0NDVmNHalZpUldiSkNyUzVEOXZCekx1bDhUaGk5MWdB?oc=5</link>
-<guid isPermaLink="false">dd9bb83c170a07f6178f6d1e</guid>
-<pubDate>Tue, 22 Dec 2026 03:40:05 +0000</pubDate>
-<description>Categorias: Cyber, GRC. Fonte: Brasil Inovador.</description>
-</item><item>
-<title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-<link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
-<guid isPermaLink="false">55998c980704d4e4802299af</guid>
-<pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: KrebsOnSecurity.</description>
-</item><item>
-<title>Yazio data breach exposes personal data of 26.5 million users</title>
-<link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
-<guid isPermaLink="false">aadafad7d9ab0fb0ad3278aa</guid>
-<pubDate>Mon, 21 Dec 2026 23:00:16 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>AI-powered ARTEX attacks target US chipmakers, federal agencies</title>
-<link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
-<guid isPermaLink="false">6d386ff7aba3fd8e4351bab9</guid>
-<pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Brasil deve gastar R$ 30 bilhões em cibersegurança em 2027; IA é prioridade das empresas - Times Brasil | CNBC</title>
-<link>https://news.google.com/rss/articles/CBMizwFBVV95cUxOWldUZlRyaWUzRVR0MDlUYU90TldfeEZsMk1LREN1TVBROXpSNUVBS3JITHFoX2R3ZGczTko4d1JaZ3V1U1R1NVI2MHJ2c0NSV0tRVGQtQmdMVm91QmNEcHMzeVBSNDRQS2pSa2p3cnBfN0k5RTVGaEJ3azE1Z3hOaEVMQTNBMXoyU3Jmek5rQXVkZGltMF9hRWhYZXRZVk1Fc0dsSlJxU3VLcWtsc2dCUHpkanFwbFRpR00wVTFVOHhncXRTaTdWWlpHMkEwV2s?oc=5</link>
-<guid isPermaLink="false">583e3aff5c56f2b4c2903628</guid>
-<pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: Times Brasil | CNBC.</description>
-</item><item>
-<title>AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</title>
-<link>https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/</link>
-<guid isPermaLink="false">a58295db45cb02c7d6bcfddf</guid>
-<pubDate>Mon, 21 Dec 2026 16:59:49 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: SecurityWeek.</description>
 </item>
 </channel></rss>
