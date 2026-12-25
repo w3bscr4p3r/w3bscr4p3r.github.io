@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-24T17:16:27.715045+00:00",
+  "updated_at": "2026-12-25T17:14:37.376039+00:00",
   "items": [
+    {
+      "id": "f56ab44c66196b5de2a8fc75",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-25T15:21:32+00:00",
+      "collected_at": "2026-12-25T17:14:35.840810+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.27
+    },
+    {
+      "id": "5497a144956047a348a01b8e",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-25T12:33:46+00:00",
+      "collected_at": "2026-12-25T17:14:36.033905+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.18
+    },
+    {
+      "id": "95b91ff20fe985caa84d98c8",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-24T20:35:45+00:00",
+      "collected_at": "2026-12-25T17:14:35.841320+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 38.47
+    },
     {
       "id": "b704b1406e2e034fd00cb8f5",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -9288,52 +9332,6 @@
         "ciber"
       ],
       "score": 37.95
-    },
-    {
-      "id": "8218bdf1b7e88407b75a1396",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "source": "KrebsOnSecurity",
-      "feed": "KrebsOnSecurity",
-      "published_at": "2026-11-18T02:52:04+00:00",
-      "collected_at": "2026-11-18T18:51:55.187414+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "malware"
-      ],
-      "score": 38.28
-    },
-    {
-      "id": "6b5cd1aa2e5bbbbc1fe3508f",
-      "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-17T23:04:21+00:00",
-      "collected_at": "2026-11-18T18:51:55.030317+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.3
-    },
-    {
-      "id": "2084bd3cfdf77fc9bb99d47f",
-      "title": "Japan takes Fugaku supercomputer offlline after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-17T20:51:21+00:00",
-      "collected_at": "2026-11-18T18:51:55.031092+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 35.94
     }
   ]
 }
