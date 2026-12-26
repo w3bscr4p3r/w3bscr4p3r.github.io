@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-25T17:14:37.376039+00:00",
+  "updated_at": "2026-12-26T16:26:06.957371+00:00",
   "items": [
+    {
+      "id": "ddf328cbff35843f30e5f396",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-26T15:32:34+00:00",
+      "collected_at": "2026-12-26T16:26:05.265387+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 46.15
+    },
+    {
+      "id": "7feac8092837dd6b2df03efd",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-26T14:31:40+00:00",
+      "collected_at": "2026-12-26T16:26:05.265955+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.26
+    },
     {
       "id": "f56ab44c66196b5de2a8fc75",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -28,6 +58,23 @@
       ],
       "tags": [],
       "score": 41.18
+    },
+    {
+      "id": "27e1f717c8954ba6d897ea84",
+      "title": "Brasil é o terceiro país mais afetado por ataques de ransomware em junho, aponta Ransomware.live - Ministério Público do Estado de Mato Grosso",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ0E5ck85YmsyMjNmSFl3SDNQOFNZV2trOXpEbE9YQ3NzNnQySmtMTU5wMUpwRkI1MUdzSEVDcW5YdzJYWktiZ3JpSC14Y1BFaUhwZlNlcHJvTHdFSDAwc1Q4bDlQaDYzckkzdkhFU3lPZTh2NnBBOENQc1REZndvdld1c19qWDBnQ0hhMDhZbWVKaTBGMmtGaV9od3FrNXBPel9vYTVyem5QblhxSlBGLUxGbGVJbS1tcnU3Y1hfQXJlYXhVSkRldVhCcFU5X2NUWGxmN1ZJbDU4amtCNXVLUg?oc=5",
+      "source": "Ministério Público do Estado de Mato Grosso",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-25T02:30:47+00:00",
+      "collected_at": "2026-12-26T16:26:06.061391+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 33.25
     },
     {
       "id": "95b91ff20fe985caa84d98c8",
@@ -242,6 +289,20 @@
         "breach"
       ],
       "score": 37.66
+    },
+    {
+      "id": "71349328119a9e8ec809bbf9",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-23T17:40:49+00:00",
+      "collected_at": "2026-12-26T16:26:05.271169+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 15.48
     },
     {
       "id": "e866a35d1cbf56fe3cff890b",
@@ -9270,68 +9331,6 @@
       ],
       "tags": [],
       "score": 39.32
-    },
-    {
-      "id": "909cfcec7d5afe8dfa06ec31",
-      "title": "Oracle Patches 950 Vulnerabilities With November 2026 CSPU",
-      "url": "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T08:47:18+00:00",
-      "collected_at": "2026-11-18T18:51:55.332620+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.08
-    },
-    {
-      "id": "d0835f059161e82c7d305425",
-      "title": "British Scattered Spider hacker sentenced to 6 years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/british-scattered-spider-hacker-sentenced-to-6-years-in-prison/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T08:24:18+00:00",
-      "collected_at": "2026-11-18T18:51:55.029932+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 38.93
-    },
-    {
-      "id": "87950b9279bc00c99b95f436",
-      "title": "Java4Shell Vulnerability Puts Enterprise Applications at Risk of Takeover",
-      "url": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T07:43:34+00:00",
-      "collected_at": "2026-11-18T18:51:55.333044+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "risk",
-        "vulnerability"
-      ],
-      "score": 48.67
-    },
-    {
-      "id": "cbdc51290635d00e3533b7a0",
-      "title": "Microsoft revela modelos de IA para programação e cibersegurança - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSWhZSDNpLTJRNDVRMWxQNUY5Y2M1TXNTZ2pQRW9GVnhMcWE0bFJMRHFNVlRJVjE1NTVjV3l3SUxoUWlkM0pOMFFyTFhobHh2V3ZyNlJ0RjNBanlEYXphZk54VVJKTF9fM2pZUm03elF6MW5aelBRaXMtUzRDaHg2czFmbGY0Wk9Ua0c5dGFDWHN4eHNFTUZoNW1QdnVibk5iN2RuTkZOM2cxQkJmaHhidUROUjFsMGRZUEp1RjlpcG9RTFFUd3NtN0hzSGhSQQ?oc=5",
-      "source": "CNN Brasil",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-18T07:10:12+00:00",
-      "collected_at": "2026-11-18T18:51:55.725386+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 37.95
     }
   ]
 }
