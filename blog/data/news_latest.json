@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T16:26:06.957371+00:00",
+  "generated_at": "2026-12-27T16:58:24.165197+00:00",
   "lookback_hours": 72,
-  "selected_count": 20,
-  "new_count": 4,
+  "selected_count": 9,
+  "new_count": 3,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 12
+      "items": 7
     },
     {
       "name": "KrebsOnSecurity",
@@ -32,12 +32,12 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 6
+      "items": 1
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "Google News — GRC",
@@ -52,20 +52,68 @@
   ],
   "items": [
     {
+      "id": "1b8c657b5c27073214e8ff52",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-27T16:40:59+00:00",
+      "collected_at": "2026-12-27T16:58:22.514943+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 46.39
+    },
+    {
+      "id": "9da8f7ade20c0d059d78b3ae",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-27T15:37:46+00:00",
+      "collected_at": "2026-12-27T16:58:22.515461+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.98
+    },
+    {
       "id": "ddf328cbff35843f30e5f396",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-26T15:32:34+00:00",
-      "collected_at": "2026-12-26T16:26:05.265387+00:00",
+      "collected_at": "2026-12-27T16:58:22.516415+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 46.15
+      "score": 36.61
+    },
+    {
+      "id": "fc4259c6157d6f2996e5fa75",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-26T16:49:38+00:00",
+      "collected_at": "2026-12-27T16:58:22.515941+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 35.11
     },
     {
       "id": "7feac8092837dd6b2df03efd",
@@ -74,12 +122,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-26T14:31:40+00:00",
-      "collected_at": "2026-12-26T16:26:05.265955+00:00",
+      "collected_at": "2026-12-27T16:58:22.516870+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 42.26
+      "score": 32.72
     },
     {
       "id": "f56ab44c66196b5de2a8fc75",
@@ -88,12 +136,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-25T15:21:32+00:00",
-      "collected_at": "2026-12-26T16:26:05.266484+00:00",
+      "collected_at": "2026-12-27T16:58:22.517332+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 33.25
+      "score": 23.71
     },
     {
       "id": "27e1f717c8954ba6d897ea84",
@@ -102,7 +150,7 @@
       "source": "Ministério Público do Estado de Mato Grosso",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-25T02:30:47+00:00",
-      "collected_at": "2026-12-26T16:26:06.061391+00:00",
+      "collected_at": "2026-12-27T16:58:23.302982+00:00",
       "categories": [
         "Cyber"
       ],
@@ -110,7 +158,7 @@
         "ataque",
         "ransomware"
       ],
-      "score": 33.25
+      "score": 23.71
     },
     {
       "id": "5497a144956047a348a01b8e",
@@ -119,12 +167,12 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-25T12:33:46+00:00",
-      "collected_at": "2026-12-26T16:26:05.502498+00:00",
+      "collected_at": "2026-12-27T16:58:22.743372+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 32.16
+      "score": 22.62
     },
     {
       "id": "95b91ff20fe985caa84d98c8",
@@ -133,226 +181,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-24T20:35:45+00:00",
-      "collected_at": "2026-12-26T16:26:05.267104+00:00",
+      "collected_at": "2026-12-27T16:58:22.517781+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 29.45
-    },
-    {
-      "id": "b704b1406e2e034fd00cb8f5",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-24T14:00:43+00:00",
-      "collected_at": "2026-12-26T16:26:05.267607+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 26.89
-    },
-    {
-      "id": "63b412cf5fa0923ddf9c08e7",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-24T13:02:50+00:00",
-      "collected_at": "2026-12-26T16:26:05.268123+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 26.52
-    },
-    {
-      "id": "3e8facad1fbcf2a1a910a9d2",
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-24T12:34:14+00:00",
-      "collected_at": "2026-12-26T16:26:05.503110+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 26.33
-    },
-    {
-      "id": "de611eae35d5fe5d5bdb1e4d",
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-24T12:25:47+00:00",
-      "collected_at": "2026-12-26T16:26:05.503664+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 26.28
-    },
-    {
-      "id": "2fb9eaac49353cfbbb288cd2",
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-24T12:19:04+00:00",
-      "collected_at": "2026-12-26T16:26:05.504277+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 26.23
-    },
-    {
-      "id": "5249c45752eb54e45b3fb901",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-24T09:49:51+00:00",
-      "collected_at": "2026-12-26T16:26:05.269178+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 23.77
-    },
-    {
-      "id": "592d78ad85d7e0173b650a5d",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-24T10:50:25+00:00",
-      "collected_at": "2026-12-26T16:26:05.268610+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 22.16
-    },
-    {
-      "id": "59483fee58b3840fd1c8aaee",
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-24T08:59:53+00:00",
-      "collected_at": "2026-12-26T16:26:05.504871+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 21.44
-    },
-    {
-      "id": "d2903fe5aee1007e819eadc7",
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-24T06:29:15+00:00",
-      "collected_at": "2026-12-26T16:26:05.505451+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 20.46
-    },
-    {
-      "id": "c884caad4ff7ebfad7fdc535",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-23T20:56:29+00:00",
-      "collected_at": "2026-12-26T16:26:05.269685+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 20.25
-    },
-    {
-      "id": "711b1a2d5eb9169b1dc9cd9e",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-23T18:33:14+00:00",
-      "collected_at": "2026-12-26T16:26:05.270677+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 19.32
-    },
-    {
-      "id": "900121ef8f7186f0a6b6c38b",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-23T20:19:22+00:00",
-      "collected_at": "2026-12-26T16:26:05.270196+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 16.51
-    },
-    {
-      "id": "46ae8071ed485707593f2540",
-      "title": "Jensen Huang da Nvidia defende IA gratuita em 99% da cibersegurança corporativa para cortar custos - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0cwNnBKTUI2SlVJNko5M0p2bFRsQ1dYUDN4RUVCWmhPY2docnQ2NkxSX3RkNnlZakowMWZ6VGxGMy1WdlhwNnpEcEFpWlpZVXNaQzRta1dvUzBLdVdWMTdhT1lYSjQ3RklIZFdPbVBpTG11aW1IdVU3dy0xVXV0c2EwbVctUmlLZlVXWUZfS2tOb01EM2VRN19SaWlzMGJ6TnVwbW1ILW5uQVA0Wm9ucG5uTkxCcHh1aUJSVTM0bThLZElMTGhN?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-23T21:33:10+00:00",
-      "collected_at": "2026-12-26T16:26:06.062712+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 16.49
-    },
-    {
-      "id": "71349328119a9e8ec809bbf9",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-23T17:40:49+00:00",
-      "collected_at": "2026-12-26T16:26:05.271169+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 15.48
+      "score": 19.91
     }
   ]
 }

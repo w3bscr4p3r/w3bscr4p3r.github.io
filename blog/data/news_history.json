@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-26T16:26:06.957371+00:00",
+  "updated_at": "2026-12-27T16:58:24.165197+00:00",
   "items": [
+    {
+      "id": "1b8c657b5c27073214e8ff52",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-27T16:40:59+00:00",
+      "collected_at": "2026-12-27T16:58:22.514943+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 46.39
+    },
+    {
+      "id": "9da8f7ade20c0d059d78b3ae",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-27T15:37:46+00:00",
+      "collected_at": "2026-12-27T16:58:22.515461+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.98
+    },
+    {
+      "id": "fc4259c6157d6f2996e5fa75",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-26T16:49:38+00:00",
+      "collected_at": "2026-12-27T16:58:22.515941+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 35.11
+    },
     {
       "id": "ddf328cbff35843f30e5f396",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -9284,53 +9332,6 @@
       ],
       "tags": [],
       "score": 39.98
-    },
-    {
-      "id": "d98c97f196ca1ab84e81446f",
-      "title": "Critical Perforce Puppet RCE Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T10:37:08+00:00",
-      "collected_at": "2026-11-18T18:51:55.332204+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 45.29
-    },
-    {
-      "id": "4d1a488cbafd99bda319f581",
-      "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T10:35:05+00:00",
-      "collected_at": "2026-11-18T18:51:55.029174+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 44.78
-    },
-    {
-      "id": "93584e07d9df637d2a104796",
-      "title": "Microsoft announces Windows Server 2028 with hardened security",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T09:24:31+00:00",
-      "collected_at": "2026-11-18T18:51:55.029549+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.32
     }
   ]
 }
