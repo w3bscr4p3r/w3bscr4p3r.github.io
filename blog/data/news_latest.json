@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T16:58:24.165197+00:00",
+  "generated_at": "2026-12-28T20:50:00.055788+00:00",
   "lookback_hours": 72,
-  "selected_count": 9,
-  "new_count": 3,
+  "selected_count": 19,
+  "new_count": 14,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 7
+      "items": 11
     },
     {
       "name": "KrebsOnSecurity",
@@ -32,12 +32,12 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 1
+      "items": 6
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "name": "Google News — GRC",
@@ -52,20 +52,223 @@
   ],
   "items": [
     {
-      "id": "1b8c657b5c27073214e8ff52",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "id": "a44e3bfb0048320f55f7869e",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T09:04:53+00:00",
+      "collected_at": "2026-12-28T20:49:58.514778+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "board",
+        "breach"
+      ],
+      "score": 52.43
+    },
+    {
+      "id": "7dffa1aedcef5e3b90072083",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
-      "published_at": "2026-12-27T16:40:59+00:00",
-      "collected_at": "2026-12-27T16:58:22.514943+00:00",
+      "published_at": "2026-12-28T19:59:35+00:00",
+      "collected_at": "2026-12-28T20:49:58.275097+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "zero-day"
+      ],
+      "score": 46.17
+    },
+    {
+      "id": "9e9cffef61527892f71c9a96",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T07:27:09+00:00",
+      "collected_at": "2026-12-28T20:49:58.515923+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 44.8
+    },
+    {
+      "id": "78c1abcdf1969c4f67a99512",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T15:45:22+00:00",
+      "collected_at": "2026-12-28T20:49:58.275649+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 46.39
+      "score": 44.53
+    },
+    {
+      "id": "1801a0dbd5cdad017fe127b9",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T12:15:22+00:00",
+      "collected_at": "2026-12-28T20:49:58.513654+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.16
+    },
+    {
+      "id": "4ebfa92dc9cb2d60835bf632",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T12:23:41+00:00",
+      "collected_at": "2026-12-28T20:49:58.277664+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.22
+    },
+    {
+      "id": "536dec0e0d9d499c482c268f",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T15:23:54+00:00",
+      "collected_at": "2026-12-28T20:49:58.276179+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.89
+    },
+    {
+      "id": "420fca85e4ab576ce7f0e649",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T05:41:08+00:00",
+      "collected_at": "2026-12-28T20:49:58.516496+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.61
+    },
+    {
+      "id": "7e1ed8ca5034cefee110281c",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T14:39:18+00:00",
+      "collected_at": "2026-12-28T20:49:58.276681+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.6
+    },
+    {
+      "id": "3b2456e68985c6d58adb123d",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T09:57:23+00:00",
+      "collected_at": "2026-12-28T20:49:58.514272+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.27
+    },
+    {
+      "id": "a2b586a6d6b632828a2bbca5",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T13:28:56+00:00",
+      "collected_at": "2026-12-28T20:49:58.277180+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.14
+    },
+    {
+      "id": "6ae5d536f1cbb6cfd055d391",
+      "title": "Veja 6 brechas de cibersegurança que sua empresa precisa rever para 2027 - CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2xwNEdnWTUxMkptT0VqbEZVNW9vVTlqNXlyX25zQlZrUW5hSFBPdW5lcTYwdjc1R0c5OWdNZkRlc2JEd18xZmJld1Nvd0Y1emhvaUFyUHRYQl9Ta05yNEI3SGdkUVozMjh5dHVZVUNJZTlGVWFpN3lwOUY2WFRiM0FiaUpmN29jcFJNUXk4cnJiX00?oc=5",
+      "source": "CartaCapital",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "collected_at": "2026-12-28T20:49:59.117874+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 38.29
+    },
+    {
+      "id": "e2330701782c874710cdc8b9",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T07:50:08+00:00",
+      "collected_at": "2026-12-28T20:49:58.515365+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.95
+    },
+    {
+      "id": "1b8c657b5c27073214e8ff52",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-27T16:40:59+00:00",
+      "collected_at": "2026-12-28T20:49:58.278184+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 35.55
     },
     {
       "id": "9da8f7ade20c0d059d78b3ae",
@@ -74,14 +277,30 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-27T15:37:46+00:00",
-      "collected_at": "2026-12-27T16:58:22.515461+00:00",
+      "collected_at": "2026-12-28T20:49:58.278670+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.98
+      "score": 35.14
+    },
+    {
+      "id": "c7f570f5ffc3ec8b4aaaa0f1",
+      "title": "Cibersegurança estratégica torna-se pilar de sustentação para a expansão da saúde digital no Brasil - Saúde Digital News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLU5vZTdpUllRN2RRbXhIRkh3dGlrY3djQTYxNkc5N2JhUzhQRlVIU0ozMWNUZmIzamcxNFlMd05XQ3ZmdksxSVZEMTI4SXhJMnVlM1FOZEoyRktENmY0VkNCS1VoMC03ZWhlaU14VXgyY2xfZnpaTVg0QTlNRnRwQU0tV1NsRW9tRVZJREk5ZFFxU24tUkRYVG80RHExTHFpRmlXX3djVC1reG94ZUpyQ2Z4TEYtTDItOFNVcUJjNjVveVNJSWUtcmNCalJKN1FkSTVNWmduclhWckU?oc=5",
+      "source": "Saúde Digital News",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-27T12:00:59+00:00",
+      "collected_at": "2026-12-28T20:49:59.119426+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 29.74
     },
     {
       "id": "ddf328cbff35843f30e5f396",
@@ -90,14 +309,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-26T15:32:34+00:00",
-      "collected_at": "2026-12-27T16:58:22.516415+00:00",
+      "collected_at": "2026-12-28T20:49:58.279679+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 36.61
+      "score": 25.78
     },
     {
       "id": "fc4259c6157d6f2996e5fa75",
@@ -106,14 +325,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-26T16:49:38+00:00",
-      "collected_at": "2026-12-27T16:58:22.515941+00:00",
+      "collected_at": "2026-12-28T20:49:58.279174+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 35.11
+      "score": 24.28
     },
     {
       "id": "7feac8092837dd6b2df03efd",
@@ -122,73 +341,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-26T14:31:40+00:00",
-      "collected_at": "2026-12-27T16:58:22.516870+00:00",
+      "collected_at": "2026-12-28T20:49:58.280178+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 32.72
-    },
-    {
-      "id": "f56ab44c66196b5de2a8fc75",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-25T15:21:32+00:00",
-      "collected_at": "2026-12-27T16:58:22.517332+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 23.71
-    },
-    {
-      "id": "27e1f717c8954ba6d897ea84",
-      "title": "Brasil é o terceiro país mais afetado por ataques de ransomware em junho, aponta Ransomware.live - Ministério Público do Estado de Mato Grosso",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ0E5ck85YmsyMjNmSFl3SDNQOFNZV2trOXpEbE9YQ3NzNnQySmtMTU5wMUpwRkI1MUdzSEVDcW5YdzJYWktiZ3JpSC14Y1BFaUhwZlNlcHJvTHdFSDAwc1Q4bDlQaDYzckkzdkhFU3lPZTh2NnBBOENQc1REZndvdld1c19qWDBnQ0hhMDhZbWVKaTBGMmtGaV9od3FrNXBPel9vYTVyem5QblhxSlBGLUxGbGVJbS1tcnU3Y1hfQXJlYXhVSkRldVhCcFU5X2NUWGxmN1ZJbDU4amtCNXVLUg?oc=5",
-      "source": "Ministério Público do Estado de Mato Grosso",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-25T02:30:47+00:00",
-      "collected_at": "2026-12-27T16:58:23.302982+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ataque",
-        "ransomware"
-      ],
-      "score": 23.71
-    },
-    {
-      "id": "5497a144956047a348a01b8e",
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-25T12:33:46+00:00",
-      "collected_at": "2026-12-27T16:58:22.743372+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 22.62
-    },
-    {
-      "id": "95b91ff20fe985caa84d98c8",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-24T20:35:45+00:00",
-      "collected_at": "2026-12-27T16:58:22.517781+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 19.91
+      "score": 21.88
     }
   ]
 }

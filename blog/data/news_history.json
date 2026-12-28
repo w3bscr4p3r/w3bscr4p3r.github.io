@@ -1,6 +1,209 @@
 {
-  "updated_at": "2026-12-27T16:58:24.165197+00:00",
+  "updated_at": "2026-12-28T20:50:00.055788+00:00",
   "items": [
+    {
+      "id": "7dffa1aedcef5e3b90072083",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T19:59:35+00:00",
+      "collected_at": "2026-12-28T20:49:58.275097+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "zero-day"
+      ],
+      "score": 46.17
+    },
+    {
+      "id": "78c1abcdf1969c4f67a99512",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T15:45:22+00:00",
+      "collected_at": "2026-12-28T20:49:58.275649+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 44.53
+    },
+    {
+      "id": "536dec0e0d9d499c482c268f",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T15:23:54+00:00",
+      "collected_at": "2026-12-28T20:49:58.276179+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.89
+    },
+    {
+      "id": "7e1ed8ca5034cefee110281c",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T14:39:18+00:00",
+      "collected_at": "2026-12-28T20:49:58.276681+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.6
+    },
+    {
+      "id": "a2b586a6d6b632828a2bbca5",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T13:28:56+00:00",
+      "collected_at": "2026-12-28T20:49:58.277180+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.14
+    },
+    {
+      "id": "4ebfa92dc9cb2d60835bf632",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T12:23:41+00:00",
+      "collected_at": "2026-12-28T20:49:58.277664+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.22
+    },
+    {
+      "id": "1801a0dbd5cdad017fe127b9",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T12:15:22+00:00",
+      "collected_at": "2026-12-28T20:49:58.513654+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 43.16
+    },
+    {
+      "id": "6ae5d536f1cbb6cfd055d391",
+      "title": "Veja 6 brechas de cibersegurança que sua empresa precisa rever para 2027 - CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2xwNEdnWTUxMkptT0VqbEZVNW9vVTlqNXlyX25zQlZrUW5hSFBPdW5lcTYwdjc1R0c5OWdNZkRlc2JEd18xZmJld1Nvd0Y1emhvaUFyUHRYQl9Ta05yNEI3SGdkUVozMjh5dHVZVUNJZTlGVWFpN3lwOUY2WFRiM0FiaUpmN29jcFJNUXk4cnJiX00?oc=5",
+      "source": "CartaCapital",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "collected_at": "2026-12-28T20:49:59.117874+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 38.29
+    },
+    {
+      "id": "3b2456e68985c6d58adb123d",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T09:57:23+00:00",
+      "collected_at": "2026-12-28T20:49:58.514272+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.27
+    },
+    {
+      "id": "a44e3bfb0048320f55f7869e",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T09:04:53+00:00",
+      "collected_at": "2026-12-28T20:49:58.514778+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "board",
+        "breach"
+      ],
+      "score": 52.43
+    },
+    {
+      "id": "e2330701782c874710cdc8b9",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T07:50:08+00:00",
+      "collected_at": "2026-12-28T20:49:58.515365+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.95
+    },
+    {
+      "id": "9e9cffef61527892f71c9a96",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T07:27:09+00:00",
+      "collected_at": "2026-12-28T20:49:58.515923+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 44.8
+    },
+    {
+      "id": "420fca85e4ab576ce7f0e649",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T05:41:08+00:00",
+      "collected_at": "2026-12-28T20:49:58.516496+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.61
+    },
     {
       "id": "1b8c657b5c27073214e8ff52",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -32,6 +235,22 @@
         "breach"
       ],
       "score": 45.98
+    },
+    {
+      "id": "c7f570f5ffc3ec8b4aaaa0f1",
+      "title": "Cibersegurança estratégica torna-se pilar de sustentação para a expansão da saúde digital no Brasil - Saúde Digital News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLU5vZTdpUllRN2RRbXhIRkh3dGlrY3djQTYxNkc5N2JhUzhQRlVIU0ozMWNUZmIzamcxNFlMd05XQ3ZmdksxSVZEMTI4SXhJMnVlM1FOZEoyRktENmY0VkNCS1VoMC03ZWhlaU14VXgyY2xfZnpaTVg0QTlNRnRwQU0tV1NsRW9tRVZJREk5ZFFxU24tUkRYVG80RHExTHFpRmlXX3djVC1reG94ZUpyQ2Z4TEYtTDItOFNVcUJjNjVveVNJSWUtcmNCalJKN1FkSTVNWmduclhWckU?oc=5",
+      "source": "Saúde Digital News",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-27T12:00:59+00:00",
+      "collected_at": "2026-12-28T20:49:59.119426+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 29.74
     },
     {
       "id": "fc4259c6157d6f2996e5fa75",
@@ -9122,216 +9341,6 @@
         "ciber"
       ],
       "score": 37.8
-    },
-    {
-      "id": "7da6a148cf91e3320b1fe05a",
-      "title": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
-      "url": "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T23:08:33+00:00",
-      "collected_at": "2026-11-19T18:59:35.107143+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 38.78
-    },
-    {
-      "id": "ae4e56d7acd0cec72e3cce1e",
-      "title": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
-      "url": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T19:39:33+00:00",
-      "collected_at": "2026-11-19T18:59:35.108067+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 37.43
-    },
-    {
-      "id": "ccc9b9f79a6b8b295e1c4cc8",
-      "title": "Microsoft’s Agent Framework PyPI package compromised to steal credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T16:58:42+00:00",
-      "collected_at": "2026-11-18T18:51:55.027954+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.27
-    },
-    {
-      "id": "5514128121291326fe8a90a2",
-      "title": "VeroSecurity Raises $11 Million for AI Security Engineering Platform",
-      "url": "https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T15:30:42+00:00",
-      "collected_at": "2026-11-18T18:51:55.329140+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.7
-    },
-    {
-      "id": "d134ae9916a01f7475db05e4",
-      "title": "Grupo hacker ameaça divulgar supostos dados da Nvidia em 10 dias; empresa ainda não se pronunciou - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDM4ejllbWs0d2pPSEo2Y09OS0R4X0ZNUVh5c1dOdFdxajdDa0FtSU1JazFabnhaOVJBbnJOWjc0SXp3RmZSdGwwM2FJU1FIaFF5ZnhzeGpCbV9acGIwWXlJRlBXUUtwUkZVc19OdnhaczBQeVlVTjlRRVN3R25hTWJoelA0VFRoaFFpZEdrd1BEcHZyUXA1TjdVT2FTTWRGRXlrXzhlQTludmlqY1hMSWFRWlAyT2tuYlNEeFFUUXM2eGZ6WUw2VWVNWEJ3Y1lPWTg2UHl1OUdZaFBq?oc=5",
-      "source": "Times Brasil | CNBC",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-18T15:14:00+00:00",
-      "collected_at": "2026-11-18T18:51:55.726344+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ameaca"
-      ],
-      "score": 41.09
-    },
-    {
-      "id": "bacc026080d934ecb1f4b37a",
-      "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
-      "url": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T15:00:10+00:00",
-      "collected_at": "2026-11-18T18:51:55.028383+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.5
-    },
-    {
-      "id": "249db6e8b00e8bb2429fc66e",
-      "title": "Cibersegurança corporativa em 2027 exige governança sobre agentes de inteligência artificial e criptografia quântica, avalia consultoria - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQay05Vm12c1BJcjhnSWJIY2tWLUVLdVFqNzJ6N3E5NVdSeF84NkdBME9kVjdWTFZaZHN5d3hKaVRramI3X3BJN2d6UkFTTHdBMDhrQVRjdHZaLWo0dkdfNFA2NGZZc0dxOFVRcjlRWU9CUE9sbkZXY1ZSS21VWU9hRi0wMEVNZkxzOEFEVUZxcVJqSGNBWk0zLWY4UUFHSkJlNlJldU1Db1k2VHpRcVJrcDd6QVl4MGxrcm1PR0p0RTVnaVFmWERGVG9iRTlDZzRWNkJpWEZldnBKYzNOb1lFTG9wN1I2VXdCQ2VfZmJpbDRIajVFNXQ5UWdR?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-18T13:35:18+00:00",
-      "collected_at": "2026-11-18T18:51:55.725840+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "governanca"
-      ],
-      "score": 48.95
-    },
-    {
-      "id": "c2c1683b444f500bfa3b7e82",
-      "title": "Russian APT Poses as Employee of Hacked Firm to Breach Another US Organization",
-      "url": "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T13:33:47+00:00",
-      "collected_at": "2026-11-18T18:51:55.329610+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 44.44
-    },
-    {
-      "id": "7a4ff7124c01039045d019a2",
-      "title": "Last of Five Defendants Sentenced in US Scattered Spider Hacking Case",
-      "url": "https://www.securityweek.com/last-of-five-defendants-sentenced-in-us-scattered-spider-hacking-case/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T13:19:32+00:00",
-      "collected_at": "2026-11-18T18:51:55.330056+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.85
-    },
-    {
-      "id": "9f61996627ae44c0c4d9893e",
-      "title": "Microsoft Takes Perception Agentic Security Platform Out of Preview",
-      "url": "https://www.securityweek.com/microsoft-takes-perception-agentic-security-platform-out-of-preview/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T12:14:23+00:00",
-      "collected_at": "2026-11-18T18:51:55.330483+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.42
-    },
-    {
-      "id": "360ceb01c144f86538d816da",
-      "title": "CISO Conversations: Patti Degnan – Part of the Job Is Deciding What Not to Do",
-      "url": "https://www.securityweek.com/ciso-conversations-patti-degnan-part-of-the-job-is-deciding-what-not-to-do/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T12:00:00+00:00",
-      "collected_at": "2026-11-18T18:51:55.330952+00:00",
-      "categories": [
-        "CISO"
-      ],
-      "tags": [
-        "ciso"
-      ],
-      "score": 43.83
-    },
-    {
-      "id": "8a2fc6fb4dd8a70241b03518",
-      "title": "Dizigom illegal streaming service with 21M monthly visits shuts down",
-      "url": "https://www.bleepingcomputer.com/news/security/dizigom-illegal-streaming-service-with-21m-monthly-visits-shuts-down/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-18T11:50:25+00:00",
-      "collected_at": "2026-11-18T18:51:55.028769+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.27
-    },
-    {
-      "id": "00de3c424ef602b0245517fd",
-      "title": "Chrome 158 Patches 204 Vulnerabilities",
-      "url": "https://www.securityweek.com/chrome-158-patches-204-vulnerabilities/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T11:43:22+00:00",
-      "collected_at": "2026-11-18T18:51:55.331363+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.22
-    },
-    {
-      "id": "3feff58eaeefaca4c555a759",
-      "title": "Microsoft Agent Framework Releases Poisoned With Credential Stealer",
-      "url": "https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-18T11:05:39+00:00",
-      "collected_at": "2026-11-18T18:51:55.331774+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.98
     }
   ]
 }
