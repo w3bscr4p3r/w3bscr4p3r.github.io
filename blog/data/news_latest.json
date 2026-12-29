@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T20:50:00.055788+00:00",
+  "generated_at": "2026-12-29T18:02:57.892528+00:00",
   "lookback_hours": 72,
-  "selected_count": 19,
-  "new_count": 14,
+  "selected_count": 24,
+  "new_count": 20,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,7 +22,7 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 11
+      "items": 15
     },
     {
       "name": "KrebsOnSecurity",
@@ -32,33 +32,33 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 6
+      "items": 10
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 2
+      "items": 3
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "Google News — CISO",
       "status": "ok",
-      "items": 0
+      "items": 2
     }
   ],
   "items": [
     {
-      "id": "a44e3bfb0048320f55f7869e",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T09:04:53+00:00",
-      "collected_at": "2026-12-28T20:49:58.514778+00:00",
+      "id": "6b3573b2d25d8e9ece325d8d",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T21:37:41+00:00",
+      "collected_at": "2026-12-29T18:02:56.051709+00:00",
       "categories": [
         "CISO",
         "Cyber"
@@ -67,7 +67,327 @@
         "board",
         "breach"
       ],
-      "score": 52.43
+      "score": 49.06
+    },
+    {
+      "id": "c58e7bfd64b1b3be53e66b14",
+      "title": "Reforçar a cibersegurança: bancos globais redirecionam orçamentos tecnológicos - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN01FQzdma2VmbUxiOEhCa3NGQW5tLUFhZHNKUjM1SldXZHpiaXNyOHZUMDNKNUhiQTdHSWRJUVM1STMzbWpmUlkyUy1tVnp6eUpjOG1WZDl3MTFzdWt3aTA3UVBKSXN1UUU0TkRSRHR1NXZBZ2ZoTWJCZklIOXJsRkNEVnB3LUh1MTNNaWRaUFJYeGRVUGZ6N2ctZVVBTXcyWVdKcXl3QkI1alFDbjhrcTdBdFBrZWRYQThud2c0TXNPNlhuMGhmU09Mb1ZIQVI1ZjFuNGxvV3o?oc=5",
+      "source": "IDNFinancials",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "collected_at": "2026-12-29T18:02:57.889960+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "ciber",
+        "orcamento"
+      ],
+      "score": 49.04
+    },
+    {
+      "id": "40a4406671c097d91aeb5e3b",
+      "title": "Israelense de cibersegurança negocia compra de mineradora com terras raras em MG - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHh4c2M2cDRUeDhxa3lsRmRiRjhfdEpiWmk3N3ZzUHVnRjZqYTltajV1eEVnV3BtUS1yQnpwekpDVmlaclBqRm5Cc0htVmQxWVoyY01Fbm9jbk04UjBySmZGQ0tkeExtTmNVd1l2ODRGM2psbE5PdDFfMTlUSVRUSlY5QnotaUJnNXB5RlRUMkpBV0lFeDBHQno0Y3F5emRzZTJjTGRzZ1ZJWUJfb0JUbk0tT3dKdkE?oc=5",
+      "source": "CNN Brasil",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-29T06:00:39+00:00",
+      "collected_at": "2026-12-29T18:02:56.866894+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "dora"
+      ],
+      "score": 48.32
+    },
+    {
+      "id": "7b6459203ca93a31c9a0d984",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T10:25:43+00:00",
+      "collected_at": "2026-12-29T18:02:56.370124+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 47.04
+    },
+    {
+      "id": "398a7d5fb7c4e852689eeac5",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T08:42:00+00:00",
+      "collected_at": "2026-12-29T18:02:56.370696+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 46.36
+    },
+    {
+      "id": "8518dfc4dc22195311231494",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T15:00:16+00:00",
+      "collected_at": "2026-12-29T18:02:56.048096+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.32
+    },
+    {
+      "id": "da4b1a5e985f0a6d11e5192a",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T13:02:30+00:00",
+      "collected_at": "2026-12-29T18:02:56.368334+00:00",
+      "categories": [
+        "CISO"
+      ],
+      "tags": [
+        "ciso"
+      ],
+      "score": 44.55
+    },
+    {
+      "id": "30564ff33d07a27f860f978a",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T12:28:42+00:00",
+      "collected_at": "2026-12-29T18:02:56.049171+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 44.33
+    },
+    {
+      "id": "a44e3bfb0048320f55f7869e",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-28T09:04:53+00:00",
+      "collected_at": "2026-12-29T18:02:56.372964+00:00",
+      "categories": [
+        "CISO",
+        "Cyber"
+      ],
+      "tags": [
+        "board",
+        "breach"
+      ],
+      "score": 44.18
+    },
+    {
+      "id": "2463236978d62fc316d2a663",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T16:32:43+00:00",
+      "collected_at": "2026-12-29T18:02:56.047516+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.92
+    },
+    {
+      "id": "7b3ffdd8b618b2d49e2a6fe5",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T09:16:32+00:00",
+      "collected_at": "2026-12-29T18:02:56.050187+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 43.09
+    },
+    {
+      "id": "9e1f124da4558d83653badd6",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T17:58:28+00:00",
+      "collected_at": "2026-12-29T18:02:56.367666+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.97
+    },
+    {
+      "id": "118631f3992296095cf05dda",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T08:14:58+00:00",
+      "collected_at": "2026-12-29T18:02:56.050687+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.69
+    },
+    {
+      "id": "8ce1f0250c31fd14fe5d899c",
+      "title": "Brisa reforça medidas de cibersegurança na operação rodoviária e nas portagens - Dinheiro Vivo",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1VHRmlEY3FZX3Vnb0x1N0djTVE3cmgwakFfNFRKUTl4Z3cyUGVnYi1NbjlUWC1sTEE5bWhSYWFUQzlOV1hmdURMenF3VHpYbFd0Sl9PWUpYUkE1YjRBaWFublJTVkplNWNVZ2ZBTUxzQjRGRmQ2MDNSV3k0VGw2a1Jna25lMUdTcjRLX3dEUk5MMEx6OU9TYUcwU2h5ai04Ti1YcEF3X0s1VG1j?oc=5",
+      "source": "Dinheiro Vivo",
+      "feed": "Google News — CISO",
+      "published_at": "2026-12-29T17:34:40+00:00",
+      "collected_at": "2026-12-29T18:02:57.891301+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 42.32
+    },
+    {
+      "id": "d8e135b7d4429127e982391d",
+      "title": "Identidade vira o novo perímetro na era Zero Trust - TI INSIDE Online",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQTJzZldEaE81dDR5ZGdrRG9XemlBNGRlOFMybkxzYkNJQ1NpdzM5OHRtdlpWUWxWaXdWSnNTMkQxWE13aVJ6RXlSclpobnJER05kY0Z0UUNkcFJzTnN2a3J4R3JYX3ZVX2o2Q2otd2JXWEZQY0wyd2Z3cGdUQVpWMUN4alBkek5oR1E1U2Y5OA?oc=5",
+      "source": "TI INSIDE Online",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-29T17:00:31+00:00",
+      "collected_at": "2026-12-29T18:02:57.425833+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "identidade"
+      ],
+      "score": 42.1
+    },
+    {
+      "id": "21e0ea05a358db9c9b53b821",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T14:43:10+00:00",
+      "collected_at": "2026-12-29T18:02:56.048636+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.71
+    },
+    {
+      "id": "5d0d53ccb84d6934aca18b2f",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T10:50:00+00:00",
+      "collected_at": "2026-12-29T18:02:56.369505+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "score": 41.69
+    },
+    {
+      "id": "f8ee8c703aff9050670ecfb1",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T13:00:19+00:00",
+      "collected_at": "2026-12-29T18:02:56.368936+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 41.04
+    },
+    {
+      "id": "7468a380cd934aed80ca0185",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-29T08:22:46+00:00",
+      "collected_at": "2026-12-29T18:02:56.371293+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 40.74
+    },
+    {
+      "id": "cc1d083f5d237b5d9256b975",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T10:56:50+00:00",
+      "collected_at": "2026-12-29T18:02:56.049676+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.24
+    },
+    {
+      "id": "fb7dad47c0825b03cec9e2f5",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-28T22:51:08+00:00",
+      "collected_at": "2026-12-29T18:02:56.051203+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 39.03
     },
     {
       "id": "7dffa1aedcef5e3b90072083",
@@ -76,31 +396,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-28T19:59:35+00:00",
-      "collected_at": "2026-12-28T20:49:58.275097+00:00",
+      "collected_at": "2026-12-29T18:02:56.052230+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "zero-day"
       ],
-      "score": 46.17
-    },
-    {
-      "id": "9e9cffef61527892f71c9a96",
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T07:27:09+00:00",
-      "collected_at": "2026-12-28T20:49:58.515923+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 44.8
+      "score": 37.92
     },
     {
       "id": "78c1abcdf1969c4f67a99512",
@@ -109,14 +412,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-28T15:45:22+00:00",
-      "collected_at": "2026-12-28T20:49:58.275649+00:00",
+      "collected_at": "2026-12-29T18:02:56.052741+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 44.53
+      "score": 36.28
     },
     {
       "id": "1801a0dbd5cdad017fe127b9",
@@ -125,228 +428,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-28T12:15:22+00:00",
-      "collected_at": "2026-12-28T20:49:58.513654+00:00",
+      "collected_at": "2026-12-29T18:02:56.371845+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 43.16
-    },
-    {
-      "id": "4ebfa92dc9cb2d60835bf632",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T12:23:41+00:00",
-      "collected_at": "2026-12-28T20:49:58.277664+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 41.22
-    },
-    {
-      "id": "536dec0e0d9d499c482c268f",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T15:23:54+00:00",
-      "collected_at": "2026-12-28T20:49:58.276179+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.89
-    },
-    {
-      "id": "420fca85e4ab576ce7f0e649",
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T05:41:08+00:00",
-      "collected_at": "2026-12-28T20:49:58.516496+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 40.61
-    },
-    {
-      "id": "7e1ed8ca5034cefee110281c",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T14:39:18+00:00",
-      "collected_at": "2026-12-28T20:49:58.276681+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.6
-    },
-    {
-      "id": "3b2456e68985c6d58adb123d",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T09:57:23+00:00",
-      "collected_at": "2026-12-28T20:49:58.514272+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 40.27
-    },
-    {
-      "id": "a2b586a6d6b632828a2bbca5",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T13:28:56+00:00",
-      "collected_at": "2026-12-28T20:49:58.277180+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.14
-    },
-    {
-      "id": "6ae5d536f1cbb6cfd055d391",
-      "title": "Veja 6 brechas de cibersegurança que sua empresa precisa rever para 2027 - CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2xwNEdnWTUxMkptT0VqbEZVNW9vVTlqNXlyX25zQlZrUW5hSFBPdW5lcTYwdjc1R0c5OWdNZkRlc2JEd18xZmJld1Nvd0Y1emhvaUFyUHRYQl9Ta05yNEI3SGdkUVozMjh5dHVZVUNJZTlGVWFpN3lwOUY2WFRiM0FiaUpmN29jcFJNUXk4cnJiX00?oc=5",
-      "source": "CartaCapital",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "collected_at": "2026-12-28T20:49:59.117874+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 38.29
-    },
-    {
-      "id": "e2330701782c874710cdc8b9",
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T07:50:08+00:00",
-      "collected_at": "2026-12-28T20:49:58.515365+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 37.95
-    },
-    {
-      "id": "1b8c657b5c27073214e8ff52",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-27T16:40:59+00:00",
-      "collected_at": "2026-12-28T20:49:58.278184+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 35.55
-    },
-    {
-      "id": "9da8f7ade20c0d059d78b3ae",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-27T15:37:46+00:00",
-      "collected_at": "2026-12-28T20:49:58.278670+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 35.14
-    },
-    {
-      "id": "c7f570f5ffc3ec8b4aaaa0f1",
-      "title": "Cibersegurança estratégica torna-se pilar de sustentação para a expansão da saúde digital no Brasil - Saúde Digital News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLU5vZTdpUllRN2RRbXhIRkh3dGlrY3djQTYxNkc5N2JhUzhQRlVIU0ozMWNUZmIzamcxNFlMd05XQ3ZmdksxSVZEMTI4SXhJMnVlM1FOZEoyRktENmY0VkNCS1VoMC03ZWhlaU14VXgyY2xfZnpaTVg0QTlNRnRwQU0tV1NsRW9tRVZJREk5ZFFxU24tUkRYVG80RHExTHFpRmlXX3djVC1reG94ZUpyQ2Z4TEYtTDItOFNVcUJjNjVveVNJSWUtcmNCalJKN1FkSTVNWmduclhWckU?oc=5",
-      "source": "Saúde Digital News",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-27T12:00:59+00:00",
-      "collected_at": "2026-12-28T20:49:59.119426+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 29.74
-    },
-    {
-      "id": "ddf328cbff35843f30e5f396",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-26T15:32:34+00:00",
-      "collected_at": "2026-12-28T20:49:58.279679+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 25.78
-    },
-    {
-      "id": "fc4259c6157d6f2996e5fa75",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-26T16:49:38+00:00",
-      "collected_at": "2026-12-28T20:49:58.279174+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 24.28
-    },
-    {
-      "id": "7feac8092837dd6b2df03efd",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-26T14:31:40+00:00",
-      "collected_at": "2026-12-28T20:49:58.280178+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 21.88
+      "score": 34.91
     }
   ]
 }
