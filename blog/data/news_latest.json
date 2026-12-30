@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T18:02:57.892528+00:00",
+  "generated_at": "2026-12-30T23:00:25.384134+00:00",
   "lookback_hours": 72,
   "selected_count": 24,
-  "new_count": 20,
+  "new_count": 18,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,12 +22,12 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "name": "KrebsOnSecurity",
       "status": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "SecurityWeek",
@@ -37,64 +37,28 @@
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "name": "Google News — GRC",
       "status": "ok",
-      "items": 1
+      "items": 3
     },
     {
       "name": "Google News — CISO",
       "status": "ok",
-      "items": 2
+      "items": 1
     }
   ],
   "items": [
     {
-      "id": "6b3573b2d25d8e9ece325d8d",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T21:37:41+00:00",
-      "collected_at": "2026-12-29T18:02:56.051709+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "board",
-        "breach"
-      ],
-      "score": 49.06
-    },
-    {
-      "id": "c58e7bfd64b1b3be53e66b14",
-      "title": "Reforçar a cibersegurança: bancos globais redirecionam orçamentos tecnológicos - IDNFinancials",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN01FQzdma2VmbUxiOEhCa3NGQW5tLUFhZHNKUjM1SldXZHpiaXNyOHZUMDNKNUhiQTdHSWRJUVM1STMzbWpmUlkyUy1tVnp6eUpjOG1WZDl3MTFzdWt3aTA3UVBKSXN1UUU0TkRSRHR1NXZBZ2ZoTWJCZklIOXJsRkNEVnB3LUh1MTNNaWRaUFJYeGRVUGZ6N2ctZVVBTXcyWVdKcXl3QkI1alFDbjhrcTdBdFBrZWRYQThud2c0TXNPNlhuMGhmU09Mb1ZIQVI1ZjFuNGxvV3o?oc=5",
-      "source": "IDNFinancials",
-      "feed": "Google News — CISO",
-      "published_at": "2026-12-29T13:00:00+00:00",
-      "collected_at": "2026-12-29T18:02:57.889960+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "ciber",
-        "orcamento"
-      ],
-      "score": 49.04
-    },
-    {
-      "id": "40a4406671c097d91aeb5e3b",
-      "title": "Israelense de cibersegurança negocia compra de mineradora com terras raras em MG - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHh4c2M2cDRUeDhxa3lsRmRiRjhfdEpiWmk3N3ZzUHVnRjZqYTltajV1eEVnV3BtUS1yQnpwekpDVmlaclBqRm5Cc0htVmQxWVoyY01Fbm9jbk04UjBySmZGQ0tkeExtTmNVd1l2ODRGM2psbE5PdDFfMTlUSVRUSlY5QnotaUJnNXB5RlRUMkpBV0lFeDBHQno0Y3F5emRzZTJjTGRzZ1ZJWUJfb0JUbk0tT3dKdkE?oc=5",
-      "source": "CNN Brasil",
+      "id": "6cbadf264172ddee128dfb60",
+      "title": "Cibersegurança no BaaS e as responsabilidades de prestadoras e tomadoras - Finsiders Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUZfay1obDB1YTI2eEFKVC15ZEF4WmxBQk9aRHpqeGswN01aN21UYUs5akh3WnU5aU1kblBPM1lSd2o5Y2ZoWWJldG9VODRSbFRsUnBCLWRES1VmUlZIeFh1VFg4d3ptejhMSS0xdkdRX0szd1lYaVpoQnJ1RDQxWnRZRU5GWVg0ZTd4ZGF0clhpRWRKOThOcXNqRk1MWU5hbk9KNFpORkN1T0xseW44dUlYX1BlREtNN0wxVFBKZUNkS0QzTjZqN1l6Q1VzcS1DMzUwdGxZV0JydzdFLWRQUGVlNA?oc=5",
+      "source": "Finsiders Brasil",
       "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-29T06:00:39+00:00",
-      "collected_at": "2026-12-29T18:02:56.866894+00:00",
+      "published_at": "2026-12-30T16:45:00+00:00",
+      "collected_at": "2026-12-30T23:00:24.645877+00:00",
       "categories": [
         "Cyber",
         "GRC"
@@ -103,7 +67,274 @@
         "ciber",
         "dora"
       ],
-      "score": 48.32
+      "score": 50.57
+    },
+    {
+      "id": "30d4978b52bbf57245f60902",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T17:34:33+00:00",
+      "collected_at": "2026-12-30T23:00:24.205417+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 44.39
+    },
+    {
+      "id": "a7c8e7ac551516a34e6a7e9b",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T08:22:42+00:00",
+      "collected_at": "2026-12-30T23:00:24.206660+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 44.31
+    },
+    {
+      "id": "6f2645ffa67948488b70c0ab",
+      "title": "IA não substitui o responsável legal na conformidade à LGPD - TI INSIDE Online",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOWkxMGJuVnBqYXljbVhhTVlSM3c4aENyb3p2LXd2Nzhvd19tdjRCYldzQUVQbFg4ODEtekJ2cUw3RDNhdktaUlhHTVQxcmxoLVRJN2JDaVQxY0t4X3VtTFp0WE5lVUNHamR2SG9fRkY4MlM0ejN1NFVKZGFnZ0k3dDdaeWo5clpiUlI1TmtXM21OTnNYem9EZzRRSQ?oc=5",
+      "source": "TI INSIDE Online",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-30T18:00:24+00:00",
+      "collected_at": "2026-12-30T23:00:25.029903+00:00",
+      "categories": [
+        "GRC"
+      ],
+      "tags": [
+        "conformidade",
+        "lgpd"
+      ],
+      "score": 44.06
+    },
+    {
+      "id": "7314b24e08700ad2a0f44559",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T13:58:29+00:00",
+      "collected_at": "2026-12-30T23:00:23.881682+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.99
+    },
+    {
+      "id": "05dd7de512e12e9e8ec6607a",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T22:47:28+00:00",
+      "collected_at": "2026-12-30T23:00:23.880573+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.92
+    },
+    {
+      "id": "a664fb50a6c26f680ab7b06b",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T16:31:42+00:00",
+      "collected_at": "2026-12-30T23:00:23.880951+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "phishing"
+      ],
+      "score": 41.98
+    },
+    {
+      "id": "248b0acf476d185231d4f754",
+      "title": "FC Partners aponta recorde de fusões e aquisições em cibersegurança com 336 transações - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjVnM0tLcUhZaXRxWEU4ZmlIMEVaUENwcGx1bXRXZFU1UmN4XzRGVlNXcDUtNW84OTk2Rk1tblBaRkZtWk4xeFZyQ09wZGZKN2RObVVWSHVoQkc3elp1NEFWcnBLcjkxX1cwSURMY0JhaHVGY2gzOWluUnlIM1BFN05nSVQwTTIwdi1FS3R1TTcxVEtNZTA5Z0tSV19jcTFyNzVFYy1nVWd6UnNWMWpqRWpfaVJLamRZ?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-30T19:45:09+00:00",
+      "collected_at": "2026-12-30T23:00:24.646267+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 41.23
+    },
+    {
+      "id": "239f432d5e86e76f68ee2621",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T09:06:43+00:00",
+      "collected_at": "2026-12-30T23:00:24.205848+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.1
+    },
+    {
+      "id": "08f2ab0012932ff5dc106871",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T07:23:20+00:00",
+      "collected_at": "2026-12-30T23:00:24.207058+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.43
+    },
+    {
+      "id": "a924c392debeba956f6b65e4",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T15:26:18+00:00",
+      "collected_at": "2026-12-30T23:00:23.881320+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.06
+    },
+    {
+      "id": "d9b5eea36f9a42578a9899a8",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T20:36:45+00:00",
+      "collected_at": "2026-12-30T23:00:23.883104+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 39.74
+    },
+    {
+      "id": "3387a468ba3e6ae9de135d2e",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T09:03:21+00:00",
+      "collected_at": "2026-12-30T23:00:24.206251+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.07
+    },
+    {
+      "id": "fdb844bf8d49cb292d496bdb",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T12:51:52+00:00",
+      "collected_at": "2026-12-30T23:00:23.882059+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.06
+    },
+    {
+      "id": "b37185c62d34fe9825d7a300",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T19:17:32+00:00",
+      "collected_at": "2026-12-30T23:00:23.883486+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 37.72
+    },
+    {
+      "id": "5f8ea9c6bdf30228e1814d06",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T09:16:32+00:00",
+      "collected_at": "2026-12-30T23:00:23.882409+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.66
+    },
+    {
+      "id": "f2f49113783dfa7595c75053",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T08:14:11+00:00",
+      "collected_at": "2026-12-30T23:00:23.882760+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.26
+    },
+    {
+      "id": "40a4406671c097d91aeb5e3b",
+      "title": "Israelense de cibersegurança negocia compra de mineradora com terras raras em MG - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHh4c2M2cDRUeDhxa3lsRmRiRjhfdEpiWmk3N3ZzUHVnRjZqYTltajV1eEVnV3BtUS1yQnpwekpDVmlaclBqRm5Cc0htVmQxWVoyY01Fbm9jbk04UjBySmZGQ0tkeExtTmNVd1l2ODRGM2psbE5PdDFfMTlUSVRUSlY5QnotaUJnNXB5RlRUMkpBV0lFeDBHQno0Y3F5emRzZTJjTGRzZ1ZJWUJfb0JUbk0tT3dKdkE?oc=5",
+      "source": "CNN Brasil",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-29T06:00:39+00:00",
+      "collected_at": "2026-12-30T23:00:24.646656+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "dora"
+      ],
+      "score": 37.06
     },
     {
       "id": "7b6459203ca93a31c9a0d984",
@@ -112,7 +343,7 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-29T10:25:43+00:00",
-      "collected_at": "2026-12-29T18:02:56.370124+00:00",
+      "collected_at": "2026-12-30T23:00:24.209053+00:00",
       "categories": [
         "Cyber"
       ],
@@ -120,24 +351,7 @@
         "exploit",
         "zero-day"
       ],
-      "score": 47.04
-    },
-    {
-      "id": "398a7d5fb7c4e852689eeac5",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-29T08:42:00+00:00",
-      "collected_at": "2026-12-29T18:02:56.370696+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 46.36
+      "score": 35.78
     },
     {
       "id": "8518dfc4dc22195311231494",
@@ -146,14 +360,28 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-29T15:00:16+00:00",
-      "collected_at": "2026-12-29T18:02:56.048096+00:00",
+      "collected_at": "2026-12-30T23:00:23.884180+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 45.32
+      "score": 34.05
+    },
+    {
+      "id": "ca8f056465b9b3d794cc9a19",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "KrebsOnSecurity",
+      "feed": "KrebsOnSecurity",
+      "published_at": "2026-12-29T23:17:21+00:00",
+      "collected_at": "2026-12-30T23:00:24.074469+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 33.78
     },
     {
       "id": "da4b1a5e985f0a6d11e5192a",
@@ -162,14 +390,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-29T13:02:30+00:00",
-      "collected_at": "2026-12-29T18:02:56.368334+00:00",
+      "collected_at": "2026-12-30T23:00:24.207870+00:00",
       "categories": [
         "CISO"
       ],
       "tags": [
         "ciso"
       ],
-      "score": 44.55
+      "score": 33.29
     },
     {
       "id": "30564ff33d07a27f860f978a",
@@ -178,32 +406,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-29T12:28:42+00:00",
-      "collected_at": "2026-12-29T18:02:56.049171+00:00",
+      "collected_at": "2026-12-30T23:00:23.884871+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 44.33
-    },
-    {
-      "id": "a44e3bfb0048320f55f7869e",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T09:04:53+00:00",
-      "collected_at": "2026-12-29T18:02:56.372964+00:00",
-      "categories": [
-        "CISO",
-        "Cyber"
-      ],
-      "tags": [
-        "board",
-        "breach"
-      ],
-      "score": 44.18
+      "score": 33.07
     },
     {
       "id": "2463236978d62fc316d2a663",
@@ -212,230 +422,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-29T16:32:43+00:00",
-      "collected_at": "2026-12-29T18:02:56.047516+00:00",
+      "collected_at": "2026-12-30T23:00:23.883838+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 43.92
-    },
-    {
-      "id": "7b3ffdd8b618b2d49e2a6fe5",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-29T09:16:32+00:00",
-      "collected_at": "2026-12-29T18:02:56.050187+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 43.09
-    },
-    {
-      "id": "9e1f124da4558d83653badd6",
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-29T17:58:28+00:00",
-      "collected_at": "2026-12-29T18:02:56.367666+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.97
-    },
-    {
-      "id": "118631f3992296095cf05dda",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-29T08:14:58+00:00",
-      "collected_at": "2026-12-29T18:02:56.050687+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 42.69
-    },
-    {
-      "id": "8ce1f0250c31fd14fe5d899c",
-      "title": "Brisa reforça medidas de cibersegurança na operação rodoviária e nas portagens - Dinheiro Vivo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1VHRmlEY3FZX3Vnb0x1N0djTVE3cmgwakFfNFRKUTl4Z3cyUGVnYi1NbjlUWC1sTEE5bWhSYWFUQzlOV1hmdURMenF3VHpYbFd0Sl9PWUpYUkE1YjRBaWFublJTVkplNWNVZ2ZBTUxzQjRGRmQ2MDNSV3k0VGw2a1Jna25lMUdTcjRLX3dEUk5MMEx6OU9TYUcwU2h5ai04Ti1YcEF3X0s1VG1j?oc=5",
-      "source": "Dinheiro Vivo",
-      "feed": "Google News — CISO",
-      "published_at": "2026-12-29T17:34:40+00:00",
-      "collected_at": "2026-12-29T18:02:57.891301+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 42.32
-    },
-    {
-      "id": "d8e135b7d4429127e982391d",
-      "title": "Identidade vira o novo perímetro na era Zero Trust - TI INSIDE Online",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQTJzZldEaE81dDR5ZGdrRG9XemlBNGRlOFMybkxzYkNJQ1NpdzM5OHRtdlpWUWxWaXdWSnNTMkQxWE13aVJ6RXlSclpobnJER05kY0Z0UUNkcFJzTnN2a3J4R3JYX3ZVX2o2Q2otd2JXWEZQY0wyd2Z3cGdUQVpWMUN4alBkek5oR1E1U2Y5OA?oc=5",
-      "source": "TI INSIDE Online",
-      "feed": "Google News — GRC",
-      "published_at": "2026-12-29T17:00:31+00:00",
-      "collected_at": "2026-12-29T18:02:57.425833+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "identidade"
-      ],
-      "score": 42.1
-    },
-    {
-      "id": "21e0ea05a358db9c9b53b821",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-29T14:43:10+00:00",
-      "collected_at": "2026-12-29T18:02:56.048636+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.71
-    },
-    {
-      "id": "5d0d53ccb84d6934aca18b2f",
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-29T10:50:00+00:00",
-      "collected_at": "2026-12-29T18:02:56.369505+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "vulnerability"
-      ],
-      "score": 41.69
-    },
-    {
-      "id": "f8ee8c703aff9050670ecfb1",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-29T13:00:19+00:00",
-      "collected_at": "2026-12-29T18:02:56.368936+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.04
-    },
-    {
-      "id": "7468a380cd934aed80ca0185",
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-29T08:22:46+00:00",
-      "collected_at": "2026-12-29T18:02:56.371293+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 40.74
-    },
-    {
-      "id": "cc1d083f5d237b5d9256b975",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-29T10:56:50+00:00",
-      "collected_at": "2026-12-29T18:02:56.049676+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.24
-    },
-    {
-      "id": "fb7dad47c0825b03cec9e2f5",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T22:51:08+00:00",
-      "collected_at": "2026-12-29T18:02:56.051203+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 39.03
-    },
-    {
-      "id": "7dffa1aedcef5e3b90072083",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T19:59:35+00:00",
-      "collected_at": "2026-12-29T18:02:56.052230+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 37.92
-    },
-    {
-      "id": "78c1abcdf1969c4f67a99512",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-28T15:45:22+00:00",
-      "collected_at": "2026-12-29T18:02:56.052741+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 36.28
-    },
-    {
-      "id": "1801a0dbd5cdad017fe127b9",
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-28T12:15:22+00:00",
-      "collected_at": "2026-12-29T18:02:56.371845+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 34.91
+      "score": 32.65
     }
   ]
 }

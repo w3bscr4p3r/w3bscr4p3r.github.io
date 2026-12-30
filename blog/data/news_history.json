@@ -1,6 +1,287 @@
 {
-  "updated_at": "2026-12-29T18:02:57.892528+00:00",
+  "updated_at": "2026-12-30T23:00:25.384134+00:00",
   "items": [
+    {
+      "id": "05dd7de512e12e9e8ec6607a",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T22:47:28+00:00",
+      "collected_at": "2026-12-30T23:00:23.880573+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.92
+    },
+    {
+      "id": "248b0acf476d185231d4f754",
+      "title": "FC Partners aponta recorde de fusões e aquisições em cibersegurança com 336 transações - Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjVnM0tLcUhZaXRxWEU4ZmlIMEVaUENwcGx1bXRXZFU1UmN4XzRGVlNXcDUtNW84OTk2Rk1tblBaRkZtWk4xeFZyQ09wZGZKN2RObVVWSHVoQkc3elp1NEFWcnBLcjkxX1cwSURMY0JhaHVGY2gzOWluUnlIM1BFN05nSVQwTTIwdi1FS3R1TTcxVEtNZTA5Z0tSV19jcTFyNzVFYy1nVWd6UnNWMWpqRWpfaVJLamRZ?oc=5",
+      "source": "Brasil Inovador",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-30T19:45:09+00:00",
+      "collected_at": "2026-12-30T23:00:24.646267+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ciber"
+      ],
+      "score": 41.23
+    },
+    {
+      "id": "6f2645ffa67948488b70c0ab",
+      "title": "IA não substitui o responsável legal na conformidade à LGPD - TI INSIDE Online",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOWkxMGJuVnBqYXljbVhhTVlSM3c4aENyb3p2LXd2Nzhvd19tdjRCYldzQUVQbFg4ODEtekJ2cUw3RDNhdktaUlhHTVQxcmxoLVRJN2JDaVQxY0t4X3VtTFp0WE5lVUNHamR2SG9fRkY4MlM0ejN1NFVKZGFnZ0k3dDdaeWo5clpiUlI1TmtXM21OTnNYem9EZzRRSQ?oc=5",
+      "source": "TI INSIDE Online",
+      "feed": "Google News — GRC",
+      "published_at": "2026-12-30T18:00:24+00:00",
+      "collected_at": "2026-12-30T23:00:25.029903+00:00",
+      "categories": [
+        "GRC"
+      ],
+      "tags": [
+        "conformidade",
+        "lgpd"
+      ],
+      "score": 44.06
+    },
+    {
+      "id": "30d4978b52bbf57245f60902",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T17:34:33+00:00",
+      "collected_at": "2026-12-30T23:00:24.205417+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 44.39
+    },
+    {
+      "id": "6cbadf264172ddee128dfb60",
+      "title": "Cibersegurança no BaaS e as responsabilidades de prestadoras e tomadoras - Finsiders Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUZfay1obDB1YTI2eEFKVC15ZEF4WmxBQk9aRHpqeGswN01aN21UYUs5akh3WnU5aU1kblBPM1lSd2o5Y2ZoWWJldG9VODRSbFRsUnBCLWRES1VmUlZIeFh1VFg4d3ptejhMSS0xdkdRX0szd1lYaVpoQnJ1RDQxWnRZRU5GWVg0ZTd4ZGF0clhpRWRKOThOcXNqRk1MWU5hbk9KNFpORkN1T0xseW44dUlYX1BlREtNN0wxVFBKZUNkS0QzTjZqN1l6Q1VzcS1DMzUwdGxZV0JydzdFLWRQUGVlNA?oc=5",
+      "source": "Finsiders Brasil",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2026-12-30T16:45:00+00:00",
+      "collected_at": "2026-12-30T23:00:24.645877+00:00",
+      "categories": [
+        "Cyber",
+        "GRC"
+      ],
+      "tags": [
+        "ciber",
+        "dora"
+      ],
+      "score": 50.57
+    },
+    {
+      "id": "a664fb50a6c26f680ab7b06b",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T16:31:42+00:00",
+      "collected_at": "2026-12-30T23:00:23.880951+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "phishing"
+      ],
+      "score": 41.98
+    },
+    {
+      "id": "a924c392debeba956f6b65e4",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T15:26:18+00:00",
+      "collected_at": "2026-12-30T23:00:23.881320+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 40.06
+    },
+    {
+      "id": "7314b24e08700ad2a0f44559",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T13:58:29+00:00",
+      "collected_at": "2026-12-30T23:00:23.881682+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 42.99
+    },
+    {
+      "id": "fdb844bf8d49cb292d496bdb",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T12:51:52+00:00",
+      "collected_at": "2026-12-30T23:00:23.882059+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.06
+    },
+    {
+      "id": "5f8ea9c6bdf30228e1814d06",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T09:16:32+00:00",
+      "collected_at": "2026-12-30T23:00:23.882409+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.66
+    },
+    {
+      "id": "239f432d5e86e76f68ee2621",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T09:06:43+00:00",
+      "collected_at": "2026-12-30T23:00:24.205848+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 41.1
+    },
+    {
+      "id": "3387a468ba3e6ae9de135d2e",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T09:03:21+00:00",
+      "collected_at": "2026-12-30T23:00:24.206251+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 39.07
+    },
+    {
+      "id": "a7c8e7ac551516a34e6a7e9b",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T08:22:42+00:00",
+      "collected_at": "2026-12-30T23:00:24.206660+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "vulnerability"
+      ],
+      "score": 44.31
+    },
+    {
+      "id": "f2f49113783dfa7595c75053",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-30T08:14:11+00:00",
+      "collected_at": "2026-12-30T23:00:23.882760+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 37.26
+    },
+    {
+      "id": "08f2ab0012932ff5dc106871",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-30T07:23:20+00:00",
+      "collected_at": "2026-12-30T23:00:24.207058+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 40.43
+    },
+    {
+      "id": "ca8f056465b9b3d794cc9a19",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "KrebsOnSecurity",
+      "feed": "KrebsOnSecurity",
+      "published_at": "2026-12-29T23:17:21+00:00",
+      "collected_at": "2026-12-30T23:00:24.074469+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 33.78
+    },
+    {
+      "id": "d9b5eea36f9a42578a9899a8",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T20:36:45+00:00",
+      "collected_at": "2026-12-30T23:00:23.883104+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit",
+        "zero-day"
+      ],
+      "score": 39.74
+    },
+    {
+      "id": "b37185c62d34fe9825d7a300",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-29T19:17:32+00:00",
+      "collected_at": "2026-12-30T23:00:23.883486+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 37.72
+    },
     {
       "id": "9e1f124da4558d83653badd6",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -9075,281 +9356,6 @@
       ],
       "tags": [],
       "score": 41.99
-    },
-    {
-      "id": "cef10f9850b40a5f5b59be7f",
-      "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T15:58:06+00:00",
-      "collected_at": "2026-11-20T18:37:31.121757+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 45.47
-    },
-    {
-      "id": "8eaed8f6ce3b594fa4fb870b",
-      "title": "Still tracking company passwords in spreadsheets? You’re flying blind.",
-      "url": "https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T15:00:10+00:00",
-      "collected_at": "2026-11-20T18:37:31.122184+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.59
-    },
-    {
-      "id": "3cab1e1eb3c242ec7d7a9f50",
-      "title": "In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit",
-      "url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T14:56:23+00:00",
-      "collected_at": "2026-11-20T18:37:31.365374+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber",
-        "exploit"
-      ],
-      "score": 46.57
-    },
-    {
-      "id": "0b522444b33942aa92e18de4",
-      "title": "N-able says recent security breach led to major service outage",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T13:18:36+00:00",
-      "collected_at": "2026-11-20T18:37:31.122583+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 44.43
-    },
-    {
-      "id": "b1481991d708f94504447a8c",
-      "title": "Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday",
-      "url": "https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T12:38:55+00:00",
-      "collected_at": "2026-11-20T18:37:31.365821+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.68
-    },
-    {
-      "id": "71d2d9ee634345ab34a24e55",
-      "title": "Microsoft now automatically installs Windows 11 26H2 on unmanaged devices",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T12:14:28+00:00",
-      "collected_at": "2026-11-20T18:37:31.122979+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.52
-    },
-    {
-      "id": "263cb711f0afdbd75e21e2e1",
-      "title": "SBC Medical Group Data Breach Impacts Over 2 Million",
-      "url": "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T11:36:51+00:00",
-      "collected_at": "2026-11-20T18:37:31.366267+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 43.77
-    },
-    {
-      "id": "b49286d4f547ad7fc6780306",
-      "title": "F5 releases emergency patches for critical BIG-IP RCE flaws",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T10:57:43+00:00",
-      "collected_at": "2026-11-20T18:37:31.123360+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 42.02
-    },
-    {
-      "id": "04138c9d0e0e052b7e3dfc9d",
-      "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
-      "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T10:51:42+00:00",
-      "collected_at": "2026-11-20T18:37:31.366723+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 41.48
-    },
-    {
-      "id": "beff9445c2d13521292bbbb2",
-      "title": "Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE",
-      "url": "https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T10:34:10+00:00",
-      "collected_at": "2026-11-20T18:37:31.367180+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "vulnerability"
-      ],
-      "score": 41.37
-    },
-    {
-      "id": "61dfcc8a42e7cedebac67314",
-      "title": "Windows 11 KB5132057 update released with 28 changes and fixes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T09:25:35+00:00",
-      "collected_at": "2026-11-20T18:37:31.123721+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 39.42
-    },
-    {
-      "id": "a2888813ece759bceb53eaff",
-      "title": "N-able Blames Service Disruption on Cyberattack",
-      "url": "https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T09:08:35+00:00",
-      "collected_at": "2026-11-20T18:37:31.367611+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 40.81
-    },
-    {
-      "id": "92881561e7b73f2b1f391ce4",
-      "title": "JPMorgan, Visa, Mastercard Cite Third-Party Incidents Amid Data Leak",
-      "url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T07:35:46+00:00",
-      "collected_at": "2026-11-20T18:37:31.368053+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 40.71
-    },
-    {
-      "id": "9fea0276f26b83c47b5c2ea3",
-      "title": "Casa Branca demite diretor de cibersegurança após falhas nos EUA - TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHNFbUs4UmxlSHllTEZxM3FyY2YtSVU4a3czdmFmaVU0Tzg5aElSUzUtX0pRb2dNLVU5Z1VKSkRYTU9kc1RKaG8tSy1JelJiR1paRHZhdDRWcVJJSXF1WHpqLU1FSWxJVjROWkFVZ2xjMWxtbzRPTTVMb0pCdC1IWFc0SXlRLXFWcnd1cmVNbnd0Yk5URFdYdGlXTlc3OEh6R3BJQXFYaDJlNnk1aWs4aXZaQXlwdw?oc=5",
-      "source": "TV Sim Brasil",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-20T03:44:44+00:00",
-      "collected_at": "2026-11-21T17:33:44.247425+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 27.79
-    },
-    {
-      "id": "64bddef7e04910d7783eb12b",
-      "title": "VMware patches vCenter zero-day exploited in attacks since September",
-      "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T00:26:25+00:00",
-      "collected_at": "2026-11-20T18:37:31.124100+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 42.93
-    },
-    {
-      "id": "57f0915a01d99edbe7c5de01",
-      "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-19T22:25:42+00:00",
-      "collected_at": "2026-11-20T18:37:31.124472+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 35.15
-    },
-    {
-      "id": "141db074bb252480784bdc74",
-      "title": "ASUS warns of critical hard-coded key flaw in Control Center Express",
-      "url": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-19T21:15:59+00:00",
-      "collected_at": "2026-11-20T18:37:31.124838+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 36.69
-    },
-    {
-      "id": "fa06ac44a3c1d09182340448",
-      "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
-      "url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-19T19:21:06+00:00",
-      "collected_at": "2026-11-20T18:37:31.368487+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 40.95
     }
   ]
 }
