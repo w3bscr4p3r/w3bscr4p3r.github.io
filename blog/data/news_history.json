@@ -1,6 +1,133 @@
 {
-  "updated_at": "2026-12-30T23:00:25.384134+00:00",
+  "updated_at": "2026-12-31T17:55:03.462561+00:00",
   "items": [
+    {
+      "id": "ea4d632830942b6312be31ea",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-31T16:14:11+00:00",
+      "collected_at": "2026-12-31T17:55:02.069596+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach",
+        "cyber"
+      ],
+      "score": 47.35
+    },
+    {
+      "id": "aefb58f5cf8b998c9ac77e7b",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-31T15:49:47+00:00",
+      "collected_at": "2026-12-31T17:55:02.070037+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.69
+    },
+    {
+      "id": "8b82c1581d70d626c2d14357",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-31T14:45:30+00:00",
+      "collected_at": "2026-12-31T17:55:02.070427+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "breach"
+      ],
+      "score": 45.27
+    },
+    {
+      "id": "1aeb4f0e86ad9d96868e8564",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-31T10:47:21+00:00",
+      "collected_at": "2026-12-31T17:55:02.298824+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 41.73
+    },
+    {
+      "id": "1acb5e6e21488320150577c8",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-31T10:30:44+00:00",
+      "collected_at": "2026-12-31T17:55:02.299284+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 43.62
+    },
+    {
+      "id": "9bb5aec8369323de175064a5",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-31T10:11:07+00:00",
+      "collected_at": "2026-12-31T17:55:02.299704+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "soc"
+      ],
+      "score": 41.49
+    },
+    {
+      "id": "815f6373fb50b1f469c7e3d7",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "source": "SecurityWeek",
+      "feed": "SecurityWeek",
+      "published_at": "2026-12-31T08:33:19+00:00",
+      "collected_at": "2026-12-31T17:55:02.300233+00:00",
+      "categories": [
+        "GRC"
+      ],
+      "tags": [
+        "risk"
+      ],
+      "score": 40.86
+    },
+    {
+      "id": "c9a94a0461e1cda2d5787a94",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-31T08:15:23+00:00",
+      "collected_at": "2026-12-31T17:55:02.070804+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 39.24
+    },
     {
       "id": "05dd7de512e12e9e8ec6607a",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -9233,129 +9360,6 @@
         "botnet"
       ],
       "score": 43.62
-    },
-    {
-      "id": "147a1575937569c45b1220d1",
-      "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-21T14:26:04+00:00",
-      "collected_at": "2026-11-21T17:33:43.509732+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.78
-    },
-    {
-      "id": "b4c8192dcc025e6d12e712b0",
-      "title": "President Trump Taps Kirsten Davies as National Cyber Director",
-      "url": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-21T13:00:00+00:00",
-      "collected_at": "2026-11-22T17:50:05.353128+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "cyber"
-      ],
-      "score": 33.29
-    },
-    {
-      "id": "863423ce7393c8c3ac039b2e",
-      "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-      "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-21T12:08:50+00:00",
-      "collected_at": "2026-11-21T17:33:43.812223+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 47.89
-    },
-    {
-      "id": "533ac7a1f4b6bf28f782072a",
-      "title": "Avanço da robótica industrial no Brasil exige nova abordagem de segurança e cibersegurança fabril - Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNmxOSWZTZm5UQTIxUllBckRNZnB1Vml2N0piT3hua0RfZDk0elh4bE9JcXRmSWxqOF9KdEZ2Qy12TG5Ic281YjRRY2VWWXV3QlVRZTN4c0JvSmo3MXN5ejVyRnlnOEpidEhsODM4OTRQWmpVcXlrQlVENFF1Y3BWUWhoaUZFRTJqNGtKNnNTQTdsV3doZUUwYWZ6X2M5V01YbEt2N0JidTdEYnVCdldLbkM3blhSQ1Zxd0QtcUNLVVA0aXFjQ3RR?oc=5",
-      "source": "Brasil Inovador",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-11-21T08:35:09+00:00",
-      "collected_at": "2026-11-22T17:50:05.832195+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ciber"
-      ],
-      "score": 29.57
-    },
-    {
-      "id": "16da546560bffd64337cded9",
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "source": "KrebsOnSecurity",
-      "feed": "KrebsOnSecurity",
-      "published_at": "2026-11-21T00:36:39+00:00",
-      "collected_at": "2026-11-21T17:33:43.721099+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "ransomware"
-      ],
-      "score": 39.91
-    },
-    {
-      "id": "6ac529efa2234a80758b55c6",
-      "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T18:51:43+00:00",
-      "collected_at": "2026-11-21T17:33:43.510235+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 34.17
-    },
-    {
-      "id": "f6d639cc93d206f9f6b8641a",
-      "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-20T17:30:00+00:00",
-      "collected_at": "2026-11-20T18:37:31.121340+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "zero-day"
-      ],
-      "score": 46.06
-    },
-    {
-      "id": "c59ca03d2c8e2f57b0293c93",
-      "title": "WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign",
-      "url": "https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-20T16:01:02+00:00",
-      "collected_at": "2026-11-20T18:37:31.364886+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 41.99
     }
   ]
 }

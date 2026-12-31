@@ -4,8 +4,56 @@
 <link>https://w3bscr4p3r.github.io/blog/</link>
 <description>Curadoria automatizada de notícias sobre cibersegurança, GRC e liderança CISO.</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 30 Dec 2026 23:00:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 17:55:03 +0000</lastBuildDate>
 <item>
+<title>Anthropic confirms failed cyberattacks amid Google AI breach</title>
+<link>https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/</link>
+<guid isPermaLink="false">ea4d632830942b6312be31ea</guid>
+<pubDate>Thu, 31 Dec 2026 16:14:11 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Vail Resorts data breach exposed personal info of 8.9 million guests</title>
+<link>https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/</link>
+<guid isPermaLink="false">aefb58f5cf8b998c9ac77e7b</guid>
+<pubDate>Thu, 31 Dec 2026 15:49:47 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>Zoho confirms data breach after hackers compromise employee accounts</title>
+<link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
+<guid isPermaLink="false">8b82c1581d70d626c2d14357</guid>
+<pubDate>Thu, 31 Dec 2026 14:45:30 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
+<title>In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</title>
+<link>https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/</link>
+<guid isPermaLink="false">1aeb4f0e86ad9d96868e8564</guid>
+<pubDate>Thu, 31 Dec 2026 10:47:21 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Third VMware vCenter Flaw Flagged as Exploited in Two Months</title>
+<link>https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/</link>
+<guid isPermaLink="false">1acb5e6e21488320150577c8</guid>
+<pubDate>Thu, 31 Dec 2026 10:30:44 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>Zoho Customer Data Exfiltrated in Social Engineering Attack</title>
+<link>https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/</link>
+<guid isPermaLink="false">9bb5aec8369323de175064a5</guid>
+<pubDate>Thu, 31 Dec 2026 10:11:07 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
+</item><item>
+<title>US Government Names Crypto Algorithms at Risk From AI Discoveries</title>
+<link>https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/</link>
+<guid isPermaLink="false">815f6373fb50b1f469c7e3d7</guid>
+<pubDate>Thu, 31 Dec 2026 08:33:19 +0000</pubDate>
+<description>Categorias: GRC. Fonte: SecurityWeek.</description>
+</item><item>
+<title>New Vim flaw allows Linux, macOS command execution when opening files</title>
+<link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</link>
+<guid isPermaLink="false">c9a94a0461e1cda2d5787a94</guid>
+<pubDate>Thu, 31 Dec 2026 08:15:23 +0000</pubDate>
+<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
+</item><item>
 <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
 <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
 <guid isPermaLink="false">05dd7de512e12e9e8ec6607a</guid>
@@ -196,54 +244,6 @@
 <link>https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/</link>
 <guid isPermaLink="false">7b3ffdd8b618b2d49e2a6fe5</guid>
 <pubDate>Tue, 29 Dec 2026 09:16:32 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>PaperCut Rolls Out Patches for Exploited Zero-Days</title>
-<link>https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/</link>
-<guid isPermaLink="false">398a7d5fb7c4e852689eeac5</guid>
-<pubDate>Tue, 29 Dec 2026 08:42:00 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Industrial Automation Giant Phoenix Contact Hit by Cyberattack</title>
-<link>https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/</link>
-<guid isPermaLink="false">7468a380cd934aed80ca0185</guid>
-<pubDate>Tue, 29 Dec 2026 08:22:46 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: SecurityWeek.</description>
-</item><item>
-<title>Citrix discloses breach, urges customers to rotate credentials</title>
-<link>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</link>
-<guid isPermaLink="false">118631f3992296095cf05dda</guid>
-<pubDate>Tue, 29 Dec 2026 08:14:58 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Israelense de cibersegurança negocia compra de mineradora com terras raras em MG - CNN Brasil</title>
-<link>https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHh4c2M2cDRUeDhxa3lsRmRiRjhfdEpiWmk3N3ZzUHVnRjZqYTltajV1eEVnV3BtUS1yQnpwekpDVmlaclBqRm5Cc0htVmQxWVoyY01Fbm9jbk04UjBySmZGQ0tkeExtTmNVd1l2ODRGM2psbE5PdDFfMTlUSVRUSlY5QnotaUJnNXB5RlRUMkpBV0lFeDBHQno0Y3F5emRzZTJjTGRzZ1ZJWUJfb0JUbk0tT3dKdkE?oc=5</link>
-<guid isPermaLink="false">40a4406671c097d91aeb5e3b</guid>
-<pubDate>Tue, 29 Dec 2026 06:00:39 +0000</pubDate>
-<description>Categorias: Cyber, GRC. Fonte: CNN Brasil.</description>
-</item><item>
-<title>Japan suspends some online services after My Number Portal breach</title>
-<link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
-<guid isPermaLink="false">fb7dad47c0825b03cec9e2f5</guid>
-<pubDate>Mon, 28 Dec 2026 22:51:08 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Blackboard confirms security breach behind global LMS outage</title>
-<link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
-<guid isPermaLink="false">6b3573b2d25d8e9ece325d8d</guid>
-<pubDate>Mon, 28 Dec 2026 21:37:41 +0000</pubDate>
-<description>Categorias: CISO, Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
-<guid isPermaLink="false">7dffa1aedcef5e3b90072083</guid>
-<pubDate>Mon, 28 Dec 2026 19:59:35 +0000</pubDate>
-<description>Categorias: Cyber. Fonte: BleepingComputer.</description>
-</item><item>
-<title>Mistral AI discloses breach, asks users to rotate credentials</title>
-<link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
-<guid isPermaLink="false">78c1abcdf1969c4f67a99512</guid>
-<pubDate>Mon, 28 Dec 2026 15:45:22 +0000</pubDate>
 <description>Categorias: Cyber. Fonte: BleepingComputer.</description>
 </item>
 </channel></rss>
