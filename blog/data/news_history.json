@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-31T17:55:03.462561+00:00",
+  "updated_at": "2027-01-01T18:13:40.012376+00:00",
   "items": [
+    {
+      "id": "567f0887b432d5d3b13f2059",
+      "title": "Salário de chefe de cibersegurança sobe 50% com ameaça de IA - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkNDdUV5UzFJZUdCRjQwQTVXMGxack1Nc200cjFhVUdLNWpzczQ2VVplX2JuQklUX21RZFUtdElsSG5ibjBSVmhZODhJMHo0ZzBodmMxblZ0R0M0ckFJVXZlYl9BUVRtRWFhT1lKLUJGRTNEVndDc0ZGUXFIbFBiUTdYNDlZNFhaSy1fSVpuTWZrSklITTV4cUFGazFQbmE0VkxLLUYtc1hXZ0dza29Ka2g4dw?oc=5",
+      "source": "TV Sim Brasil",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2027-01-01T16:26:52+00:00",
+      "collected_at": "2027-01-01T18:13:39.058032+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ameaca",
+        "ciber"
+      ],
+      "score": 43.31
+    },
+    {
+      "id": "a8f0d9fcb0bc53066367718d",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2027-01-01T13:31:39+00:00",
+      "collected_at": "2027-01-01T18:13:38.228351+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": 44.67
+    },
+    {
+      "id": "f078ba524d767917bfd26b63",
+      "title": "Brasil é o terceiro país mais afetado por ataques de ransomware em junho, aponta Ransomware.live - Ministério Público do Estado de Mato Grosso",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFg5NVJFV0U4LVZZbFpFX01xd3VBSFFEVmozZEdJdXRJRzE5bG9EYjdrQTRSV0xMWFN2Z0xuZkZvTExFVHVsREk4Mmd5WDhoOTJ0S0pWNlBsUk1zMFpWb0hCNHF2ZVF2cjl2dHhHdEpGSVZBX1o2WDlKZXlES1QtSmoyOWlYS0xFQ0hGUENVQmEwaGYyODMzeDNERF8xRjJUMFljVGtFUXQyWl9ZeC1SVVdCV2p2VzNxRlJVUUNxYVRSNFY5QzJwNzBuV245b0N2aXZOX1BmWUZ4MlJVbVpNd1JR?oc=5",
+      "source": "Ministério Público do Estado de Mato Grosso",
+      "feed": "Google News — Cyber Brasil",
+      "published_at": "2027-01-01T03:58:36+00:00",
+      "collected_at": "2027-01-01T18:13:39.056590+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "ataque",
+        "ransomware"
+      ],
+      "score": 42.46
+    },
+    {
+      "id": "c3e4f5d07fd6423340244072",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2026-12-31T20:56:54+00:00",
+      "collected_at": "2027-01-01T18:13:38.229098+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 36.22
+    },
     {
       "id": "ea4d632830942b6312be31ea",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -9298,68 +9364,6 @@
         "ransomware"
       ],
       "score": 41.46
-    },
-    {
-      "id": "d691c6b598472e920671e30c",
-      "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-      "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-11-22T00:53:02+00:00",
-      "collected_at": "2026-11-22T17:50:05.352502+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 36.41
-    },
-    {
-      "id": "7aa2a83b386cec09916365cc",
-      "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-      "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-21T22:59:58+00:00",
-      "collected_at": "2026-11-22T17:50:05.112986+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 39.18
-    },
-    {
-      "id": "c7ef7cf533892a4b96193d98",
-      "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-21T18:01:58+00:00",
-      "collected_at": "2026-11-22T17:50:05.113482+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit"
-      ],
-      "score": 37.24
-    },
-    {
-      "id": "473714e95d97213d7b378059",
-      "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-      "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-11-21T15:17:27+00:00",
-      "collected_at": "2026-11-21T17:33:43.509218+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "botnet"
-      ],
-      "score": 43.62
     }
   ]
 }
