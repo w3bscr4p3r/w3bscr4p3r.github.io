@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T18:13:40.012376+00:00",
+  "generated_at": "2027-01-02T16:55:10.628059+00:00",
   "lookback_hours": 72,
-  "selected_count": 24,
-  "new_count": 4,
+  "selected_count": 18,
+  "new_count": 2,
   "sources": [
     {
       "name": "CISO Advisor",
@@ -22,22 +22,22 @@
     {
       "name": "BleepingComputer",
       "status": "ok",
-      "items": 14
+      "items": 9
     },
     {
       "name": "KrebsOnSecurity",
       "status": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "items": 9
+      "items": 5
     },
     {
       "name": "Google News — Cyber Brasil",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "name": "Google News — GRC",
@@ -52,20 +52,50 @@
   ],
   "items": [
     {
+      "id": "b3d5b95ba678c326e30230a9",
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2027-01-02T15:11:21+00:00",
+      "collected_at": "2027-01-02T16:55:08.940144+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [
+        "cyber"
+      ],
+      "score": 43.83
+    },
+    {
+      "id": "ac69791e975a7b3b8be90ab9",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "source": "BleepingComputer",
+      "feed": "BleepingComputer",
+      "published_at": "2027-01-02T16:04:44+00:00",
+      "collected_at": "2027-01-02T16:55:08.939455+00:00",
+      "categories": [
+        "Cyber"
+      ],
+      "tags": [],
+      "score": 42.67
+    },
+    {
       "id": "a8f0d9fcb0bc53066367718d",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2027-01-01T13:31:39+00:00",
-      "collected_at": "2027-01-01T18:13:38.228351+00:00",
+      "collected_at": "2027-01-02T16:55:08.940841+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 44.67
+      "score": 35.85
     },
     {
       "id": "567f0887b432d5d3b13f2059",
@@ -74,7 +104,7 @@
       "source": "TV Sim Brasil",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2027-01-01T16:26:52+00:00",
-      "collected_at": "2027-01-01T18:13:39.058032+00:00",
+      "collected_at": "2027-01-02T16:55:09.815563+00:00",
       "categories": [
         "Cyber"
       ],
@@ -82,7 +112,7 @@
         "ameaca",
         "ciber"
       ],
-      "score": 43.31
+      "score": 34.48
     },
     {
       "id": "f078ba524d767917bfd26b63",
@@ -91,7 +121,7 @@
       "source": "Ministério Público do Estado de Mato Grosso",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2027-01-01T03:58:36+00:00",
-      "collected_at": "2027-01-01T18:13:39.056590+00:00",
+      "collected_at": "2027-01-02T16:55:09.813626+00:00",
       "categories": [
         "Cyber"
       ],
@@ -99,7 +129,7 @@
         "ataque",
         "ransomware"
       ],
-      "score": 42.46
+      "score": 33.63
     },
     {
       "id": "ea4d632830942b6312be31ea",
@@ -108,7 +138,7 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-31T16:14:11+00:00",
-      "collected_at": "2027-01-01T18:13:38.229770+00:00",
+      "collected_at": "2027-01-02T16:55:08.942210+00:00",
       "categories": [
         "Cyber"
       ],
@@ -116,7 +146,7 @@
         "breach",
         "cyber"
       ],
-      "score": 37.89
+      "score": 29.07
     },
     {
       "id": "aefb58f5cf8b998c9ac77e7b",
@@ -125,14 +155,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-31T15:49:47+00:00",
-      "collected_at": "2027-01-01T18:13:38.230467+00:00",
+      "collected_at": "2027-01-02T16:55:08.942898+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 36.23
+      "score": 27.41
     },
     {
       "id": "c3e4f5d07fd6423340244072",
@@ -141,14 +171,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-31T20:56:54+00:00",
-      "collected_at": "2027-01-01T18:13:38.229098+00:00",
+      "collected_at": "2027-01-02T16:55:08.941521+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 36.22
+      "score": 27.4
     },
     {
       "id": "8b82c1581d70d626c2d14357",
@@ -157,14 +187,14 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-31T14:45:30+00:00",
-      "collected_at": "2027-01-01T18:13:38.231138+00:00",
+      "collected_at": "2027-01-02T16:55:08.943854+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "breach"
       ],
-      "score": 35.82
+      "score": 26.99
     },
     {
       "id": "1acb5e6e21488320150577c8",
@@ -173,32 +203,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-31T10:30:44+00:00",
-      "collected_at": "2027-01-01T18:13:38.468514+00:00",
+      "collected_at": "2027-01-02T16:55:09.212550+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 34.17
-    },
-    {
-      "id": "6cbadf264172ddee128dfb60",
-      "title": "Cibersegurança no BaaS e as responsabilidades de prestadoras e tomadoras - Finsiders Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUZfay1obDB1YTI2eEFKVC15ZEF4WmxBQk9aRHpqeGswN01aN21UYUs5akh3WnU5aU1kblBPM1lSd2o5Y2ZoWWJldG9VODRSbFRsUnBCLWRES1VmUlZIeFh1VFg4d3ptejhMSS0xdkdRX0szd1lYaVpoQnJ1RDQxWnRZRU5GWVg0ZTd4ZGF0clhpRWRKOThOcXNqRk1MWU5hbk9KNFpORkN1T0xseW44dUlYX1BlREtNN0wxVFBKZUNkS0QzTjZqN1l6Q1VzcS1DMzUwdGxZV0JydzdFLWRQUGVlNA?oc=5",
-      "source": "Finsiders Brasil",
-      "feed": "Google News — Cyber Brasil",
-      "published_at": "2026-12-30T16:45:00+00:00",
-      "collected_at": "2027-01-01T18:13:39.057324+00:00",
-      "categories": [
-        "Cyber",
-        "GRC"
-      ],
-      "tags": [
-        "ciber",
-        "dora"
-      ],
-      "score": 33.76
+      "score": 25.34
     },
     {
       "id": "1aeb4f0e86ad9d96868e8564",
@@ -207,14 +219,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-31T10:47:21+00:00",
-      "collected_at": "2027-01-01T18:13:38.467726+00:00",
+      "collected_at": "2027-01-02T16:55:09.211781+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "cyber"
       ],
-      "score": 32.27
+      "score": 23.45
     },
     {
       "id": "9bb5aec8369323de175064a5",
@@ -223,14 +235,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-31T10:11:07+00:00",
-      "collected_at": "2027-01-01T18:13:38.469277+00:00",
+      "collected_at": "2027-01-02T16:55:09.213291+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "soc"
       ],
-      "score": 32.04
+      "score": 23.21
     },
     {
       "id": "815f6373fb50b1f469c7e3d7",
@@ -239,14 +251,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-31T08:33:19+00:00",
-      "collected_at": "2027-01-01T18:13:38.470190+00:00",
+      "collected_at": "2027-01-02T16:55:09.214145+00:00",
       "categories": [
         "GRC"
       ],
       "tags": [
         "risk"
       ],
-      "score": 31.41
+      "score": 22.58
     },
     {
       "id": "c9a94a0461e1cda2d5787a94",
@@ -255,12 +267,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-31T08:15:23+00:00",
-      "collected_at": "2027-01-01T18:13:38.231801+00:00",
+      "collected_at": "2027-01-02T16:55:08.944921+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 29.79
+      "score": 20.96
     },
     {
       "id": "30d4978b52bbf57245f60902",
@@ -269,31 +281,14 @@
       "source": "SecurityWeek",
       "feed": "SecurityWeek",
       "published_at": "2026-12-30T17:34:33+00:00",
-      "collected_at": "2027-01-01T18:13:38.470949+00:00",
+      "collected_at": "2027-01-02T16:55:09.214886+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "exploit"
       ],
-      "score": 27.58
-    },
-    {
-      "id": "a7c8e7ac551516a34e6a7e9b",
-      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-30T08:22:42+00:00",
-      "collected_at": "2027-01-01T18:13:38.473174+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "vulnerability"
-      ],
-      "score": 27.5
+      "score": 18.76
     },
     {
       "id": "6f2645ffa67948488b70c0ab",
@@ -302,7 +297,7 @@
       "source": "TI INSIDE Online",
       "feed": "Google News — GRC",
       "published_at": "2026-12-30T18:00:24+00:00",
-      "collected_at": "2027-01-01T18:13:39.535889+00:00",
+      "collected_at": "2027-01-02T16:55:10.212377+00:00",
       "categories": [
         "GRC"
       ],
@@ -310,23 +305,7 @@
         "conformidade",
         "lgpd"
       ],
-      "score": 27.25
-    },
-    {
-      "id": "7314b24e08700ad2a0f44559",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-30T13:58:29+00:00",
-      "collected_at": "2027-01-01T18:13:38.234398+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 26.18
+      "score": 18.42
     },
     {
       "id": "05dd7de512e12e9e8ec6607a",
@@ -335,28 +314,12 @@
       "source": "BleepingComputer",
       "feed": "BleepingComputer",
       "published_at": "2026-12-30T22:47:28+00:00",
-      "collected_at": "2027-01-01T18:13:38.232445+00:00",
+      "collected_at": "2027-01-02T16:55:08.945948+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [],
-      "score": 26.11
-    },
-    {
-      "id": "a664fb50a6c26f680ab7b06b",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-30T16:31:42+00:00",
-      "collected_at": "2027-01-01T18:13:38.233100+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "phishing"
-      ],
-      "score": 25.17
+      "score": 17.28
     },
     {
       "id": "248b0acf476d185231d4f754",
@@ -365,77 +328,14 @@
       "source": "Brasil Inovador",
       "feed": "Google News — Cyber Brasil",
       "published_at": "2026-12-30T19:45:09+00:00",
-      "collected_at": "2027-01-01T18:13:39.058909+00:00",
+      "collected_at": "2027-01-02T16:55:09.814527+00:00",
       "categories": [
         "Cyber"
       ],
       "tags": [
         "ciber"
       ],
-      "score": 24.43
-    },
-    {
-      "id": "239f432d5e86e76f68ee2621",
-      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-30T09:06:43+00:00",
-      "collected_at": "2027-01-01T18:13:38.471680+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 24.29
-    },
-    {
-      "id": "08f2ab0012932ff5dc106871",
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "source": "SecurityWeek",
-      "feed": "SecurityWeek",
-      "published_at": "2026-12-30T07:23:20+00:00",
-      "collected_at": "2027-01-01T18:13:38.473911+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "breach"
-      ],
-      "score": 23.62
-    },
-    {
-      "id": "a924c392debeba956f6b65e4",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-30T15:26:18+00:00",
-      "collected_at": "2027-01-01T18:13:38.233742+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [],
-      "score": 23.25
-    },
-    {
-      "id": "d9b5eea36f9a42578a9899a8",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "feed": "BleepingComputer",
-      "published_at": "2026-12-29T20:36:45+00:00",
-      "collected_at": "2027-01-01T18:13:38.237344+00:00",
-      "categories": [
-        "Cyber"
-      ],
-      "tags": [
-        "exploit",
-        "zero-day"
-      ],
-      "score": 22.93
+      "score": 15.6
     }
   ]
 }
